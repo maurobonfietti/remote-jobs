@@ -1,26 +1,164 @@
 # REMOTE JOBS:
 
-## Total: 1402 jobs found.
+## Total: 1411 jobs found.
 
-### Last updated: December 03, 2026.
+### Last updated: December 04, 2026.
 
 I would love to maintain this list up-to-date. Keep me motivated :star_struck: by supporting the project with a star :star:.
 
 | Company | Position | Location | Published.Date. |
 | --- | --- | --- | --- |
 |  :medal_sports:  Rula | [Manager, Partner Success](https://www.opentoworkremote.com/view/1508324?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-21 |
+|  :office:  Laravel | [Technical Support Engineer (Pacific Time)](https://www.opentoworkremote.com/view/1512124?utm_source=github.com&ref=github.com&) | Remote, Mexico | :spiral_calendar: ️2026-12-04 |
+|  :office:  Laravel | [Technical Support Engineer (Pacific Time)](https://www.opentoworkremote.com/view/1512125?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Ashby | [Community Lead & Talent Acquisition Advisor - DACH](https://www.opentoworkremote.com/view/1512491?utm_source=github.com&ref=github.com&) | Remote - European Union | :spiral_calendar: ️2026-12-04 |
+|  :office:  Codeminders | [Senior Full-Stack Software Engineer](https://www.opentoworkremote.com/view/1512401?utm_source=github.com&ref=github.com&) | Remote, Europe | :spiral_calendar: ️2026-12-04 |
+|  :office:  OPSWAT | [AI Native Senior SDET (Test Automation)](https://www.opentoworkremote.com/view/1512167?utm_source=github.com&ref=github.com&) | Veszprém, Veszprém, Hungary | :spiral_calendar: ️2026-12-04 |
+|  :office:  Rubrik | [Account Executive, Product Sales Specialist - Unstructured Data](https://www.opentoworkremote.com/view/1512294?utm_source=github.com&ref=github.com&) | Paris, France | :spiral_calendar: ️2026-12-04 |
+|  :office:  Qualtrics | [Account Executive - DACH](https://www.opentoworkremote.com/view/1512233?utm_source=github.com&ref=github.com&) | Dublin, Ireland | :spiral_calendar: ️2026-12-04 |
+|  :office:  Smartsheet | [Customer Success Manager](https://www.opentoworkremote.com/view/1512357?utm_source=github.com&ref=github.com&) | Bangalore, INDIA | :spiral_calendar: ️2026-12-04 |
+|  :office:  Docker | [Principal Software Engineer, Runtime (Seattle Preferred)](https://www.opentoworkremote.com/view/1512501?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Sardine | [Device Fingerprint - Researcher](https://www.opentoworkremote.com/view/1512508?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Docker | [[CONTRACT] Part-Time Finance Data Analyst](https://www.opentoworkremote.com/view/1512502?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Hunatek | [Sr. Proposal Manager](https://www.opentoworkremote.com/view/1512095?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Reflect Health | [Lead IT Systems Engineer - REMOTE](https://www.opentoworkremote.com/view/1512096?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  MANTECH | [Principal Cyber Security Engineer](https://www.opentoworkremote.com/view/1512097?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Shadow Objects | [Enterprise Tier 2 Service Ops & Data Analyst](https://www.opentoworkremote.com/view/1512098?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Barn2 | [Partnerships & Outbound Growth Specialist](https://www.opentoworkremote.com/view/1512094?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-04 |
+|  :office:  Lifelancer | [Sr. Oversight Director - Respiratory Diseases Team - Remote based in the US](https://www.opentoworkremote.com/view/1512387?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Arise App | [Mobile App Head of Growth & Monetization (Remote - M/F/D)](https://www.opentoworkremote.com/view/1512388?utm_source=github.com&ref=github.com&) | Turkey | :spiral_calendar: ️2026-12-04 |
+|  :office:  Motorola Solutions | [Senior Lead Business Operations](https://www.opentoworkremote.com/view/1512399?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  NielsenIQ | [Associate Client Manager - Retail](https://www.opentoworkremote.com/view/1512390?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Ochsner Health | [Snowflake Architect](https://www.opentoworkremote.com/view/1512393?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Huntington National Bank | [IAM Manager](https://www.opentoworkremote.com/view/1512397?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Immuno-Mycologics, Inc. | [Key Account Manager - Delhi, India](https://www.opentoworkremote.com/view/1512389?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-12-04 |
+|  :office:  Academy of Art University | [Art and Design Instructors (part-time)](https://www.opentoworkremote.com/view/1512395?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  SafetyChain Software, Inc. | [Senior Enterprise Account Executive](https://www.opentoworkremote.com/view/1512400?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Hunt St | [Head of AI & Data (AI Architect / Data Engineer) (005-1548)](https://www.opentoworkremote.com/view/1512392?utm_source=github.com&ref=github.com&) | Philippines | :spiral_calendar: ️2026-12-04 |
+|  :office:  GE Vernova | [GA Cyber Security Product Manager](https://www.opentoworkremote.com/view/1512396?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  CapTech Consulting | [Contract Technical Lead](https://www.opentoworkremote.com/view/1512386?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Nestlé Foods | [Procurement Category Management Manager - Marketing (Holbrook, NY, US, 11741)](https://www.opentoworkremote.com/view/1512398?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Team Carney | [Deputy Instructional Systems Designer / Course Production Lead](https://www.opentoworkremote.com/view/1512394?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  Grüns | [CX Operations Manager](https://www.opentoworkremote.com/view/1512402?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-04 |
+|  :office:  WorldVia | [Group Cruise Sales Specialist](https://www.opentoworkremote.com/view/1512123?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Alliance Animal Health | [Performance Creative Manager (Remote)](https://www.opentoworkremote.com/view/1512451?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-03 |
+|  :office:  Docker | [Cloud Alliances Director](https://www.opentoworkremote.com/view/1512504?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  AECOM | [Senior ICT Designer, Remote (US)](https://www.opentoworkremote.com/view/1512452?utm_source=github.com&ref=github.com&) | Arlington, VA | :spiral_calendar: ️2026-12-03 |
+|  :office:  Docker | [Senior Security Engineer, Detection and Response](https://www.opentoworkremote.com/view/1512503?utm_source=github.com&ref=github.com&) | England | :spiral_calendar: ️2026-12-03 |
+|  :office:  Coder | [Senior Customer Success Manager (US)](https://www.opentoworkremote.com/view/1512511?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Mindbody | [Senior Customer Marketing and Advocacy Manager](https://www.opentoworkremote.com/view/1512518?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Hadley Designs | [Director of Ecommerce](https://www.opentoworkremote.com/view/1512127?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-03 |
+|  :office:  Privia Health | [Operations Consultant I](https://www.opentoworkremote.com/view/1512453?utm_source=github.com&ref=github.com&) | Remote, OH | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sourcegraph | [People Operations Specialist (IC2–IC3)](https://www.opentoworkremote.com/view/1512385?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-04 |
+|  :office:  Skillsoft | [Commercial Operations Manager](https://www.opentoworkremote.com/view/1512350?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-04 |
+|  :office:  SupportYourApp | [Creator Sourcing & Onboarding Specialist (LATAM, remotely)](https://www.opentoworkremote.com/view/1512126?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-03 |
+|  :office:  Skydropx | [Quality Assurance (Support)](https://www.opentoworkremote.com/view/1512493?utm_source=github.com&ref=github.com&) | Curitiba | :spiral_calendar: ️2026-12-03 |
+|  :office:  XBOW | [Product Manager, Core](https://www.opentoworkremote.com/view/1512514?utm_source=github.com&ref=github.com&) | Europe (Remote) | :spiral_calendar: ️2026-12-03 |
+|  :office:  Lovable | [Product Marketing Manager, Growth](https://www.opentoworkremote.com/view/1512487?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-12-03 |
+|  :office:  Socket | [Commercial Account Executive](https://www.opentoworkremote.com/view/1512510?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Raptive | [Sr. Software Engineer, Raptive Intelligence](https://www.opentoworkremote.com/view/1512496?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Raptive | [Sr. Data Engineer, Raptive Intelligence](https://www.opentoworkremote.com/view/1512497?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  ElevenLabs | [Legal Operations Lead ](https://www.opentoworkremote.com/view/1512498?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  PagerDuty | [Senior Developer Marketing Specialist  ](https://www.opentoworkremote.com/view/1512175?utm_source=github.com&ref=github.com&) | San Francisco | :spiral_calendar: ️2026-12-03 |
+|  :office:  Tailscale | [Global Benefits Specialist](https://www.opentoworkremote.com/view/1512335?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Shopmy | [Senior Manager, Social Strategy](https://www.opentoworkremote.com/view/1512343?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-03 |
+|  :office:  SmithRx | [Vice President, Consultant Relations](https://www.opentoworkremote.com/view/1512365?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SquareSpace | [Staff Product Manager, Internal Developer Experience](https://www.opentoworkremote.com/view/1512326?utm_source=github.com&ref=github.com&) | New York City | :spiral_calendar: ️2026-12-03 |
+|  :office:  Socket | [Enterprise Account Executive](https://www.opentoworkremote.com/view/1512509?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Covista | [Sr. Manager of Clinical Development](https://www.opentoworkremote.com/view/1512454?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  Render | [Software Engineer, Build Performance](https://www.opentoworkremote.com/view/1512512?utm_source=github.com&ref=github.com&) | SF or Remote (US/Canada) | :spiral_calendar: ️2026-12-03 |
+|  :office:  Mindbody | [Senior Partnerships Manager, AI Search and Content AEO](https://www.opentoworkremote.com/view/1512517?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Prokidney | [VP, Product Quality](https://www.opentoworkremote.com/view/1512224?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Aleph | [PE Partnerships, West Coast](https://www.opentoworkremote.com/view/1512489?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Bertoni Solutions | [Solutions Analyst - Clinical Trials Payments Integration - 100% remote (Mexico)](https://www.opentoworkremote.com/view/1512455?utm_source=github.com&ref=github.com&) | Remote, Mexico | :spiral_calendar: ️2026-12-03 |
+|  :office:  Aleph | [PE Partnerships, Northeast](https://www.opentoworkremote.com/view/1512488?utm_source=github.com&ref=github.com&) | US | Northeast | :spiral_calendar: ️2026-12-03 |
+|  :office:  Bertoni Solutions | [Solutions Analyst - Clinical Trials Payments Integration - 100% remote (Argentina)](https://www.opentoworkremote.com/view/1512456?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-03 |
+|  :office:  Bertoni Solutions | [Solutions Analyst - Clinical Trials Payments Integration - 100% remote (Colombia)](https://www.opentoworkremote.com/view/1512457?utm_source=github.com&ref=github.com&) | Remote, Colombia | :spiral_calendar: ️2026-12-03 |
+|  :office:  Endava | [IAM DevOps Engineer - Ping Identity Engineer / PingFederate](https://www.opentoworkremote.com/view/1512458?utm_source=github.com&ref=github.com&) | Remote, undefined | :spiral_calendar: ️2026-12-03 |
+|  :office:  Rula | [Sr. Product Marketing Manager, Patient](https://www.opentoworkremote.com/view/1512513?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  OpenRouter | [Product Manager, Developer Experience](https://www.opentoworkremote.com/view/1512485?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Qualtrics | [Account Executive - Munich](https://www.opentoworkremote.com/view/1457221?utm_source=github.com&ref=github.com&) | Munich, Germany | :spiral_calendar: ️2026-12-03 |
+|  :office:  Qualtrics | [Account Executive ](https://www.opentoworkremote.com/view/1472198?utm_source=github.com&ref=github.com&) | Munich, Germany | :spiral_calendar: ️2026-12-03 |
+|  :office:  Qualtrics | [Account Executive - Higher Education Mid-Market ](https://www.opentoworkremote.com/view/1479755?utm_source=github.com&ref=github.com&) | Provo, Utah, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Qualtrics | [Accountant](https://www.opentoworkremote.com/view/1512231?utm_source=github.com&ref=github.com&) | Provo, Utah, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Qualtrics | [Account Executive - SLG](https://www.opentoworkremote.com/view/1512234?utm_source=github.com&ref=github.com&) | Provo, Utah, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Mindbody | [Senior Marketing Project Manager](https://www.opentoworkremote.com/view/1512519?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  project44 | [Senior Director, Global Tax](https://www.opentoworkremote.com/view/1512222?utm_source=github.com&ref=github.com&) | Chicago | :spiral_calendar: ️2026-12-03 |
+|  :office:  Allegis Global Solutions | [Senior Consultant, HR Advisory (Talent Pool) ](https://www.opentoworkremote.com/view/1512459?utm_source=github.com&ref=github.com&) | Remote, OR | :spiral_calendar: ️2026-12-03 |
+|  :office:  PagerDuty | [Senior Principal Customer Success Manager ](https://www.opentoworkremote.com/view/1512176?utm_source=github.com&ref=github.com&) | Lisbon | :spiral_calendar: ️2026-12-03 |
+|  :office:  Orchard | [Brightwater Title - Business Development Manager](https://www.opentoworkremote.com/view/1448241?utm_source=github.com&ref=github.com&) | Dallas, Texas, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SquareSpace | [Senior Security Analyst](https://www.opentoworkremote.com/view/1512324?utm_source=github.com&ref=github.com&) | Dublin | :spiral_calendar: ️2026-12-03 |
+|  :office:  Bertoni Solutions | [HFM Decommissioning Lead (Oracle Hyperion) - 100% remote (Mexico)](https://www.opentoworkremote.com/view/1512460?utm_source=github.com&ref=github.com&) | Remote, Mexico | :spiral_calendar: ️2026-12-03 |
+|  :office:  Orchard | [Brightwater Title - Escrow Officer w/ Book](https://www.opentoworkremote.com/view/1448246?utm_source=github.com&ref=github.com&) | Dallas, Texas, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Orchard | [Brightwater Title - Escrow Officer w/ Book](https://www.opentoworkremote.com/view/1495877?utm_source=github.com&ref=github.com&) | Houston, Texas, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SmithRx | [Patient Access Programs Operations Specialist](https://www.opentoworkremote.com/view/1512363?utm_source=github.com&ref=github.com&) | Lehi, UT; Plano, TX | :spiral_calendar: ️2026-12-03 |
+|  :office:  Bertoni Solutions | [HFM Decommissioning Lead (Oracle Hyperion) - 100% remote (USA)](https://www.opentoworkremote.com/view/1512461?utm_source=github.com&ref=github.com&) | Dallas, Texas | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sourceability | [Operations Project Coordinator](https://www.opentoworkremote.com/view/1512317?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-12-03 |
+|  :office:  SmithRx | [Strategic Finance Manager](https://www.opentoworkremote.com/view/1501479?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  SmithRx | [Forecasting & Trend Analytics Director](https://www.opentoworkremote.com/view/1512362?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SmithRx | [Senior Staff Software Engineer](https://www.opentoworkremote.com/view/1512364?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Clifford Chance | [Paralegal - Remote](https://www.opentoworkremote.com/view/1512462?utm_source=github.com&ref=github.com&) | Newcastle, United Kingdom | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sony | [Ad Tech & Operations Manager](https://www.opentoworkremote.com/view/1512318?utm_source=github.com&ref=github.com&) | United States, San Mateo, CA | :spiral_calendar: ️2026-12-03 |
+|  :office:  SimplePractice | [Associate Creative Director, Design](https://www.opentoworkremote.com/view/1512345?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Place | [Director of Growth Marketing, BRANDco. & Inked](https://www.opentoworkremote.com/view/1512203?utm_source=github.com&ref=github.com&) | Orlando, FL | :spiral_calendar: ️2026-12-03 |
+|  :office:  Privia Health | [AI Engineer](https://www.opentoworkremote.com/view/1512463?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Smartsheet | [Benefits and Leave Partner](https://www.opentoworkremote.com/view/1493652?utm_source=github.com&ref=github.com&) | Bellevue, WA, USA | :spiral_calendar: ️2026-12-03 |
+|  :office:  Rithum | [Manager, Global Payroll](https://www.opentoworkremote.com/view/1512269?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Tailscale | [Director of People Operations, Systems & Governance ](https://www.opentoworkremote.com/view/1512330?utm_source=github.com&ref=github.com&) | Remote (Canada) | :spiral_calendar: ️2026-12-03 |
+|  :office:  Tailscale | [ Director of People Operations, Systems & Governance ](https://www.opentoworkremote.com/view/1512329?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SquareSpace | [Senior Product Manager, Acuity Scheduling, Commerce & Checkout](https://www.opentoworkremote.com/view/1502248?utm_source=github.com&ref=github.com&) | New York City | :spiral_calendar: ️2026-12-03 |
+|  :office:  PingCAP | [Chief Information Security Officer ](https://www.opentoworkremote.com/view/1512200?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  ElevenLabs | [Head of Revenue Operations](https://www.opentoworkremote.com/view/1512499?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SimplePractice | [Compensation Manager ](https://www.opentoworkremote.com/view/1512346?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Shift5 | [Senior Procurement & Supply Chain Specialist](https://www.opentoworkremote.com/view/1497770?utm_source=github.com&ref=github.com&) | Rosslyn, VA or Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  SmartRent | [Field Project Manager](https://www.opentoworkremote.com/view/1512355?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Rebag | [Client Advisor - WTC](https://www.opentoworkremote.com/view/1512243?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-03 |
+|  :office:  PagerDuty | [Executive Assistant (GTM)](https://www.opentoworkremote.com/view/1512174?utm_source=github.com&ref=github.com&) | Atlanta | :spiral_calendar: ️2026-12-03 |
+|  :office:  PivotBio | [Inside Sales Representative](https://www.opentoworkremote.com/view/1512202?utm_source=github.com&ref=github.com&) | Minnetonka, MN | :spiral_calendar: ️2026-12-03 |
+|  :office:  SonicWall | [Renewals Inside Sales Rep](https://www.opentoworkremote.com/view/1512381?utm_source=github.com&ref=github.com&) | Costa Rica - Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Setpoint | [Senior Professional Services Manager](https://www.opentoworkremote.com/view/1512315?utm_source=github.com&ref=github.com&) | New York, NY (Hybrid) | :spiral_calendar: ️2026-12-03 |
+|  :office:  SquareSpace | [Director of Enterprise Technology](https://www.opentoworkremote.com/view/1512323?utm_source=github.com&ref=github.com&) | New York City | :spiral_calendar: ️2026-12-03 |
+|  :office:  Tide | [Account Executive](https://www.opentoworkremote.com/view/1512339?utm_source=github.com&ref=github.com&) | United Kingdom | :spiral_calendar: ️2026-12-03 |
+|  :office:  Shopmy | [Account Director - Enterprise](https://www.opentoworkremote.com/view/1411687?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-03 |
+|  :office:  Precisionaq | [Copy Supervisor - Healthcare Advertising](https://www.opentoworkremote.com/view/1512206?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Pathward | [Credit Support Specialist II](https://www.opentoworkremote.com/view/1512180?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  Salsify | [Senior Enterprise Account Executive II](https://www.opentoworkremote.com/view/1512302?utm_source=github.com&ref=github.com&) | Remote - UK | :spiral_calendar: ️2026-12-03 |
 |  :office:  Snyk | [Manager, GTM Systems Engineering](https://www.opentoworkremote.com/view/1512071?utm_source=github.com&ref=github.com&) | Romania - Cluj Local | :spiral_calendar: ️2026-12-03 |
+|  :office:  SquareSpace | [Senior Software Engineer, Business Systems](https://www.opentoworkremote.com/view/1512325?utm_source=github.com&ref=github.com&) | Dublin | :spiral_calendar: ️2026-12-03 |
 |  :office:  Neo Group | [LATAM Operations & Expansion Lead](https://www.opentoworkremote.com/view/1511826?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-03 |
 |  :office:  Neo Group | [LATAM Operations & Expansion Lead](https://www.opentoworkremote.com/view/1511827?utm_source=github.com&ref=github.com&) | Remote, Peru | :spiral_calendar: ️2026-12-03 |
+|  :office:  Pendo | [Sr. Customer Engineer, Enterprise (Pre & Post Sales)](https://www.opentoworkremote.com/view/1493024?utm_source=github.com&ref=github.com&) | London, UK | :spiral_calendar: ️2026-12-03 |
 |  :office:  Chemin | [Project Delivery Executive (LATAM)](https://www.opentoworkremote.com/view/1511825?utm_source=github.com&ref=github.com&) | Remote, Malaysia | :spiral_calendar: ️2026-12-03 |
+|  :office:  UX Empresa Jobs | [Abogado/a](https://www.opentoworkremote.com/view/1512128?utm_source=github.com&ref=github.com&) | Barcelona, Spain | :spiral_calendar: ️2026-12-03 |
+|  :office:  SimilarWeb | [B2C Product Manager](https://www.opentoworkremote.com/view/1493583?utm_source=github.com&ref=github.com&) | Prague | :spiral_calendar: ️2026-12-03 |
 |  :office:  Broadpin | [WE JD Edwards CNC Engineer - Managed Services (Medior/Senior)](https://www.opentoworkremote.com/view/1511830?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-03 |
+|  :office:  Riskified | [Data Scientist](https://www.opentoworkremote.com/view/1512265?utm_source=github.com&ref=github.com&) | Tel Aviv | :spiral_calendar: ️2026-12-03 |
+|  :office:  Nagarro | [Associate Staff Engineer, ServiceNow (GRC)](https://www.opentoworkremote.com/view/1512464?utm_source=github.com&ref=github.com&) | Remote, India | :spiral_calendar: ️2026-12-03 |
+|  :office:  Readdle70 | [Senior Product Designer - Documents Team](https://www.opentoworkremote.com/view/1512240?utm_source=github.com&ref=github.com&) | Warsaw, Kyiv | :spiral_calendar: ️2026-12-03 |
+|  :office:  Smartsheet | [AI ML Ops- Senior Engineer I](https://www.opentoworkremote.com/view/1512356?utm_source=github.com&ref=github.com&) | Bangalore, INDIA | :spiral_calendar: ️2026-12-03 |
 |  :office:  NICE | [Account Executive, Agentic AI ](https://www.opentoworkremote.com/view/1483959?utm_source=github.com&ref=github.com&) | Japan - Tokyo | :spiral_calendar: ️2026-12-03 |
 |  :office:  Kenny Habetz Injury Law | [Case Manager (Personal Injury) - Latin America](https://www.opentoworkremote.com/view/1511831?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-03 |
+|  :office:  Proton | [Engineering Manager](https://www.opentoworkremote.com/view/1512227?utm_source=github.com&ref=github.com&) | Barcelona; Geneva; Paris; | :spiral_calendar: ️2026-12-03 |
 |  :office:  Open AI | [Applied AI Engineer](https://www.opentoworkremote.com/view/1512041?utm_source=github.com&ref=github.com&) | Delhi, India | :spiral_calendar: ️2026-12-03 |
 |  :office:  OpenSesame | [Data Engineering Manager](https://www.opentoworkremote.com/view/1481032?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  AECOM | [Structural Practice Lead, Data Centers - Remote (U.S.)](https://www.opentoworkremote.com/view/1512465?utm_source=github.com&ref=github.com&) | Arlington, VA | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sentinellabs | [Deal Desk Senior Manager](https://www.opentoworkremote.com/view/1512312?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-12-03 |
 |  :office:  Oklo | [Senior Process Controls Engineer](https://www.opentoworkremote.com/view/1511968?utm_source=github.com&ref=github.com&) | Santa Clara, CA or Remote | :spiral_calendar: ️2026-12-03 |
 |  :office:  Pallet | [Enterprise Agent Product Manager - Ocean or Air Logistics Lead](https://www.opentoworkremote.com/view/1511939?utm_source=github.com&ref=github.com&) | San Francisco or New York | :spiral_calendar: ️2026-12-03 |
+|  :office:  Viseven | [AI Solutions Architect](https://www.opentoworkremote.com/view/1512444?utm_source=github.com&ref=github.com&) | Remote, Ukraine | :spiral_calendar: ️2026-12-03 |
+|  :office:  Manara | [Technical Support Specialist](https://www.opentoworkremote.com/view/1512100?utm_source=github.com&ref=github.com&) | Africa Only | :spiral_calendar: ️2026-12-03 |
+|  :office:  Netrix Global | [Service Desk Analyst, I](https://www.opentoworkremote.com/view/1512101?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-03 |
+|  :office:  Assignar | [Customer Solutions Manager](https://www.opentoworkremote.com/view/1512102?utm_source=github.com&ref=github.com&) | Oceania Only | :spiral_calendar: ️2026-12-03 |
+|  :office:  Ruvixx | [BRA - Anti-Piracy Associate](https://www.opentoworkremote.com/view/1512103?utm_source=github.com&ref=github.com&) | Latin America Only | :spiral_calendar: ️2026-12-03 |
+|  :office:  TRM Labs | [Threat Intelligence Analyst, Money Laundering Networks](https://www.opentoworkremote.com/view/1512104?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Juniper Square | [Principal Engineer - India](https://www.opentoworkremote.com/view/1512105?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-03 |
+|  :office:  SentiLink | [Founding Mobile Software Engineer](https://www.opentoworkremote.com/view/1512106?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  DuckDuckGo | [Senior Legal Counsel, Privacy](https://www.opentoworkremote.com/view/1512107?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Snowflake | [Solution Engineer](https://www.opentoworkremote.com/view/1512108?utm_source=github.com&ref=github.com&) | Latin America Only | :spiral_calendar: ️2026-12-03 |
+|  :office:  Bounteous | [Lead Forward Deployed Engineer](https://www.opentoworkremote.com/view/1512109?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Authenticom | [Human Resources Manager](https://www.opentoworkremote.com/view/1511794?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Revelation Pharma | [Vice President of Engineering](https://www.opentoworkremote.com/view/1512110?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  HYERTEK INC | [Engineering Lead – Cloud & Software (Active Secret)](https://www.opentoworkremote.com/view/1512111?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Provision Living | [Marketing Intern](https://www.opentoworkremote.com/view/1511778?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  BCA Financial Services | [Remote Account Representative](https://www.opentoworkremote.com/view/1511810?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Lifelancer | [Clinical Data Specialist](https://www.opentoworkremote.com/view/1511981?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-12-03 |
@@ -37,6 +175,30 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Zappts | [Faça parte da nossa rede de talentos - Deixe seu currículo aqui! 😉](https://www.opentoworkremote.com/view/1511988?utm_source=github.com&ref=github.com&) | Remote, Brazil | :spiral_calendar: ️2026-12-03 |
 |  :office:  NIMBL | [JEFE/A DE PROYECTO SAP](https://www.opentoworkremote.com/view/1511985?utm_source=github.com&ref=github.com&) | Chile | :spiral_calendar: ️2026-12-03 |
 |  :office:  Eaton | [Senior Engineering Manager - Data Center Products](https://www.opentoworkremote.com/view/1511990?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Raya | [Senior Backend Engineer, Core Engagement](https://www.opentoworkremote.com/view/1512479?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  Percona | [Product Marketing Manager - MongoDB (Remote)](https://www.opentoworkremote.com/view/1512480?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  Percona | [Product Marketing Manager, MySQL](https://www.opentoworkremote.com/view/1512481?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  CloudLinux | [Sales Engineer (Remote, APAC)](https://www.opentoworkremote.com/view/1512482?utm_source=github.com&ref=github.com&) | Remote, APAC | :spiral_calendar: ️2026-12-03 |
+|  :office:  EcoVadis | [Product Director](https://www.opentoworkremote.com/view/1512142?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-12-03 |
+|  :office:  cargo-partner | [Teamleiter:in Air Cargo Export (m/w/d)](https://www.opentoworkremote.com/view/1512129?utm_source=github.com&ref=github.com&) | Graz | :spiral_calendar: ️2026-12-03 |
+|  :office:  Cosuno | [Senior Product Designer](https://www.opentoworkremote.com/view/1512143?utm_source=github.com&ref=github.com&) | Berlin | :spiral_calendar: ️2026-12-03 |
+|  :office:  Pure Storage | [Senior Manager, Technical Programs](https://www.opentoworkremote.com/view/1512140?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  DigitalOcean | [Senior Software Engineer I-DigitalOcean Kubernetes (DOKS)](https://www.opentoworkremote.com/view/1512130?utm_source=github.com&ref=github.com&) | Hyderabad | :spiral_calendar: ️2026-12-03 |
+|  :office:  JYSK | [Sales Assistant 24-30 h - Feroleto Antico](https://www.opentoworkremote.com/view/1512136?utm_source=github.com&ref=github.com&) | Feroleto Antico | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sierra | [Strategist Lead, Agent Development](https://www.opentoworkremote.com/view/1512145?utm_source=github.com&ref=github.com&) | Sydney | :spiral_calendar: ️2026-12-03 |
+|  :office:  ERGOMED | [Pharmacovigilance Associate (Chinese Speaking ability and Veeva Vault experience)](https://www.opentoworkremote.com/view/1512141?utm_source=github.com&ref=github.com&) | Pune | :spiral_calendar: ️2026-12-03 |
+|  :office:  Ripple | [Manager, IT Support](https://www.opentoworkremote.com/view/1512131?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-12-03 |
+|  :office:  Eurofins | [Mitarbeiter (m/w/d) Probenregistrierung, Tagschicht](https://www.opentoworkremote.com/view/1512132?utm_source=github.com&ref=github.com&) | On-site | :spiral_calendar: ️2026-12-03 |
+|  :office:  Eurofins | [Quereinsteiger (m/w/d) im Labor](https://www.opentoworkremote.com/view/1512133?utm_source=github.com&ref=github.com&) | On-site | :spiral_calendar: ️2026-12-03 |
+|  :office:  Eurofins | [Quereinsteiger (m/w/d) im Labor](https://www.opentoworkremote.com/view/1512134?utm_source=github.com&ref=github.com&) | On-site | :spiral_calendar: ️2026-12-03 |
+|  :office:  Eurofins | [Mitarbeiter (m/w/d) Probenregistrierung](https://www.opentoworkremote.com/view/1512135?utm_source=github.com&ref=github.com&) | Germany | :spiral_calendar: ️2026-12-03 |
+|  :office:  Eurofins | [Logistikmitarbeiter (m/w/d)](https://www.opentoworkremote.com/view/1512137?utm_source=github.com&ref=github.com&) | Germany | :spiral_calendar: ️2026-12-03 |
+|  :office:  Eurofins | [Quereinsteiger (m/w/d) Lager und Logistik](https://www.opentoworkremote.com/view/1512138?utm_source=github.com&ref=github.com&) | Germany | :spiral_calendar: ️2026-12-03 |
+|  :office:  SGS | [FP&Aスペシャリスト](https://www.opentoworkremote.com/view/1512146?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  SGS | [Coal Technician](https://www.opentoworkremote.com/view/1512147?utm_source=github.com&ref=github.com&) | On-site | :spiral_calendar: ️2026-12-03 |
+|  :office:  Muon Space | [Senior Executive Assistant](https://www.opentoworkremote.com/view/1512149?utm_source=github.com&ref=github.com&) | San Jose | :spiral_calendar: ️2026-12-03 |
+|  :office:  Experian | [Operations Engineer - SailPoint Identity Security Cloud (ISC)](https://www.opentoworkremote.com/view/1512148?utm_source=github.com&ref=github.com&) | Hyderabad | :spiral_calendar: ️2026-12-03 |
+|  :office:  Weekday | [Sales Head (Real Estate Mandate)](https://www.opentoworkremote.com/view/1512139?utm_source=github.com&ref=github.com&) | Remote, Panvel and Navi Mumbai | :spiral_calendar: ️2026-12-03 |
 |  :office:  Better Collective | [Account Analyst, Client Services](https://www.opentoworkremote.com/view/1511995?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Better Collective | [Brand Creative Lead](https://www.opentoworkremote.com/view/1511996?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Equip | [Lead Admissions Inquiry Representative](https://www.opentoworkremote.com/view/1511997?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
@@ -44,16 +206,67 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Commure | [Commercial Counsel](https://www.opentoworkremote.com/view/1511999?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Nourish | [Customer Experience Lead](https://www.opentoworkremote.com/view/1512000?utm_source=github.com&ref=github.com&) | New York, NY or Remote | :spiral_calendar: ️2026-12-03 |
 |  :office:  Crossfit | [Sr. Manager, Affiliate Operations](https://www.opentoworkremote.com/view/1512001?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-03 |
+|  :office:  Outside | [Creator Marketing Manager, Audience](https://www.opentoworkremote.com/view/1512403?utm_source=github.com&ref=github.com&) | Remote, United States, Canada | :spiral_calendar: ️2026-12-03 |
+|  :office:  RVO Health | [Data Analyst, People Analytics](https://www.opentoworkremote.com/view/1512404?utm_source=github.com&ref=github.com&) | Remote- US | :spiral_calendar: ️2026-12-03 |
+|  :office:  Better Collective | [Account Manager, Client Services](https://www.opentoworkremote.com/view/1512405?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Scoreplay | [Senior Customer Success Manager, DACH](https://www.opentoworkremote.com/view/1512406?utm_source=github.com&ref=github.com&) | Western Europe - Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Commure | [Director, Revenue Operations (Mid-Market)](https://www.opentoworkremote.com/view/1512407?utm_source=github.com&ref=github.com&) | Lehi, UT or Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Oura | [Senior IT Controls & Compliance Analyst](https://www.opentoworkremote.com/view/1512408?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  DAZN | [Freelance Platform Editor](https://www.opentoworkremote.com/view/1512409?utm_source=github.com&ref=github.com&) | Home/Remote, US - Home/Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Tonal | [Customer Support Specialist, B2B and Healthcare](https://www.opentoworkremote.com/view/1512410?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Tonal | [Customer Support Specialist, B2B and Healthcare](https://www.opentoworkremote.com/view/1512411?utm_source=github.com&ref=github.com&) | Canada, Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Oura | [Senior Integration Engineer](https://www.opentoworkremote.com/view/1512412?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Healthie | [Staff Engineer, Mobile](https://www.opentoworkremote.com/view/1512413?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Rush Street Interactive | [Manager, Identity and Access Management](https://www.opentoworkremote.com/view/1512414?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Hello Heart | [Director, Consultant Relations](https://www.opentoworkremote.com/view/1512415?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Nex | [Senior Product Designer](https://www.opentoworkremote.com/view/1512416?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Nex | [QA Manager](https://www.opentoworkremote.com/view/1512417?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Nex | [Director of IT](https://www.opentoworkremote.com/view/1512418?utm_source=github.com&ref=github.com&) | San Jose, California or Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Nex | [3D Game Environment Artist](https://www.opentoworkremote.com/view/1512419?utm_source=github.com&ref=github.com&) | Hong Kong or Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Nex | [ML Researcher](https://www.opentoworkremote.com/view/1512420?utm_source=github.com&ref=github.com&) | Hong Kong or Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sporty Group | [Associate Legal Counsel](https://www.opentoworkremote.com/view/1512421?utm_source=github.com&ref=github.com&) | Global - Remote | :spiral_calendar: ️2026-12-03 |
+|  :office:  Practice Better | [Senior Developer, Payments](https://www.opentoworkremote.com/view/1512422?utm_source=github.com&ref=github.com&) | Remote - Canada | :spiral_calendar: ️2026-12-03 |
+|  :office:  Outside | [QA Automation Engineer](https://www.opentoworkremote.com/view/1512423?utm_source=github.com&ref=github.com&) | Remote, United States, Canada | :spiral_calendar: ️2026-12-03 |
+|  :office:  Outside | [Director of Public Relations](https://www.opentoworkremote.com/view/1512424?utm_source=github.com&ref=github.com&) | Remote, United States, Canada | :spiral_calendar: ️2026-12-03 |
+|  :office:  Modern Health | [Senior Product Marketing Manager](https://www.opentoworkremote.com/view/1512425?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  AlayaCare | [Customer Success Manager (U.S. Home Care)](https://www.opentoworkremote.com/view/1512426?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  GameTime | [Staff Security Engineer (Security & IT Lead)](https://www.opentoworkremote.com/view/1512427?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Expert Product Designer](https://www.opentoworkremote.com/view/1512428?utm_source=github.com&ref=github.com&) | Remote - Portugal | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [RVP, Enterprise Sales - Southeast](https://www.opentoworkremote.com/view/1512429?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Alabama Remote Licensed Therapist, Headspace (1099 Contractor)](https://www.opentoworkremote.com/view/1512430?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [California Remote Licensed Therapist, Headspace (W2 Part Time)](https://www.opentoworkremote.com/view/1512431?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Deal Desk & Contracts Manager](https://www.opentoworkremote.com/view/1512432?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Deal Desk & Contracts Manager](https://www.opentoworkremote.com/view/1512433?utm_source=github.com&ref=github.com&) | Remote - Europe | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Director Commercial Ops](https://www.opentoworkremote.com/view/1512434?utm_source=github.com&ref=github.com&) | Remote - Europe | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Kentucky Remote Licensed Therapist, Headspace (1099 Contractor)](https://www.opentoworkremote.com/view/1512435?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Pediatrician (Contractor)](https://www.opentoworkremote.com/view/1512436?utm_source=github.com&ref=github.com&) | Remote - Portugal | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Pelvic Health Physiotherapist (Full-time)](https://www.opentoworkremote.com/view/1512437?utm_source=github.com&ref=github.com&) | Remote - Portugal | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Physiotherapist (Contractor)](https://www.opentoworkremote.com/view/1512438?utm_source=github.com&ref=github.com&) | Remote - Portugal | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Physiotherapist (Full-time)](https://www.opentoworkremote.com/view/1512439?utm_source=github.com&ref=github.com&) | Remote - Portugal | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [RVP, Enterprise Sales - Northeast](https://www.opentoworkremote.com/view/1512440?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Senior AI Engineer (Greek-speaking)](https://www.opentoworkremote.com/view/1512441?utm_source=github.com&ref=github.com&) | Remote - Greece | :spiral_calendar: ️2026-12-03 |
+|  :office:  Sword Health | [Washington DC Remote Licensed Therapist, Headspace (1099 Contractor)](https://www.opentoworkremote.com/view/1512442?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Pallet | [Enterprise Agent Product Manager - Shippers & Manufacturers Lead](https://www.opentoworkremote.com/view/1511940?utm_source=github.com&ref=github.com&) | San Francisco or New York | :spiral_calendar: ️2026-12-03 |
 |  :office:  Zapier | [Sr. Backend Engineer](https://www.opentoworkremote.com/view/1512076?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-12-02 |
+|  :office:  Profound | [Member of Technical Staff, iOS Design Engineer](https://www.opentoworkremote.com/view/1512521?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-12-02 |
 |  :office:  Replit | [Cloud Marketplace Lead](https://www.opentoworkremote.com/view/1512057?utm_source=github.com&ref=github.com&) | Foster City, CA | :spiral_calendar: ️2026-12-02 |
 |  :office:  Replit | [Managing Director, National Security (MDNS)](https://www.opentoworkremote.com/view/1512056?utm_source=github.com&ref=github.com&) | Foster City, CA | :spiral_calendar: ️2026-12-02 |
 |  :office:  Aleph | [Engagement Associate, Partnerships](https://www.opentoworkremote.com/view/1512050?utm_source=github.com&ref=github.com&) | Americas | :spiral_calendar: ️2026-12-02 |
 |  :office:  Movable Ink | [Data Engineer, Event Data](https://www.opentoworkremote.com/view/1477542?utm_source=github.com&ref=github.com&) | Movable Ink - Toronto (Remote) | :spiral_calendar: ️2026-12-03 |
 |  :office:  LiveKit | [Growth Marketing Manager](https://www.opentoworkremote.com/view/1512053?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  AECOM | [Civil/Structural CAD Specialist (Remote)](https://www.opentoworkremote.com/view/1512466?utm_source=github.com&ref=github.com&) | Austin, TX | :spiral_calendar: ️2026-12-02 |
 |  :office:  Snyk | [Director, People Programs & Experience](https://www.opentoworkremote.com/view/1512070?utm_source=github.com&ref=github.com&) | United States - Boston Office | :spiral_calendar: ️2026-12-02 |
 |  :office:  Slash | [Staff Risk Engineer](https://www.opentoworkremote.com/view/1512052?utm_source=github.com&ref=github.com&) | San Francisco Office | :spiral_calendar: ️2026-12-02 |
 |  :office:  Litify | [Product Marketing Manager, Corporate Legal](https://www.opentoworkremote.com/view/1511900?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [AML UAT Data Monitoring Specialist](https://www.opentoworkremote.com/view/1512367?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Influencer Strategist](https://www.opentoworkremote.com/view/1512378?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Home Equity Processor](https://www.opentoworkremote.com/view/1512376?utm_source=github.com&ref=github.com&) | Charlotte, NC  | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Controls Testing IT Senior Analyst](https://www.opentoworkremote.com/view/1512368?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Director, Compensation](https://www.opentoworkremote.com/view/1512370?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [EWS Credit Disputes Governance Analyst](https://www.opentoworkremote.com/view/1512371?utm_source=github.com&ref=github.com&) | UT - Cottonwood Heights | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Home Equity Loan Closer](https://www.opentoworkremote.com/view/1512375?utm_source=github.com&ref=github.com&) | Charlotte, NC or Frisco, TX  | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Home Equity Underwriter](https://www.opentoworkremote.com/view/1512377?utm_source=github.com&ref=github.com&) | Frisco, TX | :spiral_calendar: ️2026-12-03 |
+|  :office:  SoFi | [Financial Services Strategic Sourcing Analyst](https://www.opentoworkremote.com/view/1501483?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-03 |
 |  :office:  Vertu Agent | [Senior Legal Assistant / Paralegal](https://www.opentoworkremote.com/view/1511832?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-02 |
 |  :office:  Vertu Agent | [Senior Property Management / Leasing Coordinator](https://www.opentoworkremote.com/view/1511833?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-02 |
 |  :office:  Vertu Agent | [Senior Med Spa Front Desk / Patient Coordinator](https://www.opentoworkremote.com/view/1511834?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-02 |
@@ -61,50 +274,98 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Liftoff | [Senior Accountant, Corporate Accounting](https://www.opentoworkremote.com/view/1511892?utm_source=github.com&ref=github.com&) | Canada (Remote) | :spiral_calendar: ️2026-12-02 |
 |  :office:  Liftoff | [Staff Software Engineer, Analytics Platform](https://www.opentoworkremote.com/view/1511893?utm_source=github.com&ref=github.com&) | San Francisco Bay Area  | :spiral_calendar: ️2026-12-02 |
 |  :office:  Jump | [Strategic Account Manager ](https://www.opentoworkremote.com/view/1512079?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-02 |
+|  :office:  Privia Health | [Sr. Credentialing Data & Operations Analyst](https://www.opentoworkremote.com/view/1512467?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  OKX | [Chief Compliance Officer, OKX's Planned Trust Charter Bank](https://www.opentoworkremote.com/view/1511969?utm_source=github.com&ref=github.com&) | New York, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Nutrafol | [Media Analyst](https://www.opentoworkremote.com/view/1511962?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  pubGENIUS | [Freelance Project Manager (Software Consulting)](https://www.opentoworkremote.com/view/1511835?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-02 |
+|  :office:  Rithum | [Senior Human Resources Business Partner - Technology & Product](https://www.opentoworkremote.com/view/1512270?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Pantheon | [Principal Software Engineer, Collaborative Web Platform](https://www.opentoworkremote.com/view/1485334?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  AECOM | [Gas to Power Engineering Design Manager (Remote U.S.)](https://www.opentoworkremote.com/view/1512468?utm_source=github.com&ref=github.com&) | Houston, TX | :spiral_calendar: ️2026-12-02 |
 |  :office:  Supabase | [Commercial Counsel](https://www.opentoworkremote.com/view/1512058?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Carwow | [Senior Executive Assistant for C-Suite](https://www.opentoworkremote.com/view/1512494?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-12-02 |
 |  :office:  Learneo | [Senior Associate, Investment Strategy & Market Intelligence](https://www.opentoworkremote.com/view/1486749?utm_source=github.com&ref=github.com&) | Canada - Remote; US - Remote | :spiral_calendar: ️2026-12-02 |
 |  :office:  Life360 | [Mid Market Platform Partner](https://www.opentoworkremote.com/view/1511890?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
-|  :office:  Life360 | [Senior Decision Scientist, Core Experiences](https://www.opentoworkremote.com/view/1504035?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Life360 | [Commercial Counsel, Advertising](https://www.opentoworkremote.com/view/1504032?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Life360 | [Senior Decision Scientist, Core Experiences](https://www.opentoworkremote.com/view/1504035?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Customer Experience Specialist](https://www.opentoworkremote.com/view/1512321?utm_source=github.com&ref=github.com&) | United States, San Mateo, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  AECOM | [ Project Manager –Transmission & Distribution (Remote)](https://www.opentoworkremote.com/view/1512469?utm_source=github.com&ref=github.com&) | Houston, TX | :spiral_calendar: ️2026-12-02 |
 |  :office:  Render | [Technical Recruiter](https://www.opentoworkremote.com/view/1512075?utm_source=github.com&ref=github.com&) | Remote: United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Docker | [Manager, Engineering, Infrastructure & Platform (West Coast Preferred)](https://www.opentoworkremote.com/view/1512062?utm_source=github.com&ref=github.com&) | Canada | :spiral_calendar: ️2026-12-02 |
 |  :office:  Cohere | [Manager of Technical Writing](https://www.opentoworkremote.com/view/1512063?utm_source=github.com&ref=github.com&) | Canada | :spiral_calendar: ️2026-12-02 |
+|  :office:  ClassPass | [Lead Product Manager, Search & Discovery](https://www.opentoworkremote.com/view/1512515?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  ClassPass | [Manager,  Field Account Managers - US ](https://www.opentoworkremote.com/view/1512080?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  WPT Global | [Country Manager (Poker) - LATAM](https://www.opentoworkremote.com/view/1511828?utm_source=github.com&ref=github.com&) | Remote, Peru | :spiral_calendar: ️2026-12-02 |
 |  :office:  WPT Global | [Country Manager (Poker) - LATAM](https://www.opentoworkremote.com/view/1511829?utm_source=github.com&ref=github.com&) | Remote, Costa Rica | :spiral_calendar: ️2026-12-02 |
+|  :office:  Turnitin, LLC | [Sales Development Representative (USA Remote)](https://www.opentoworkremote.com/view/1512470?utm_source=github.com&ref=github.com&) | Dallas, TX | :spiral_calendar: ️2026-12-02 |
+|  :office:  Turnitin, LLC | [Sales Development Representative (USA Remote)](https://www.opentoworkremote.com/view/1512471?utm_source=github.com&ref=github.com&) | Atlanta, GA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Vanta | [Group Product Marketing Manager, Enterprise](https://www.opentoworkremote.com/view/1512490?utm_source=github.com&ref=github.com&) | Remote U.S. | :spiral_calendar: ️2026-12-02 |
 |  :office:  Inetum | [Développeur PHP / Symfony - Flutter (H/F)](https://www.opentoworkremote.com/view/1512035?utm_source=github.com&ref=github.com&) | Nancy, France | :spiral_calendar: ️2026-12-02 |
+|  :office:  Pathward | [Data Platform Analyst Sr.](https://www.opentoworkremote.com/view/1512182?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-02 |
+|  :office:  Relocity | [Relocation Consultant (1099) - San Juan, PR](https://www.opentoworkremote.com/view/1512264?utm_source=github.com&ref=github.com&) | San Juan, PR | :spiral_calendar: ️2026-12-02 |
+|  :office:  Relocity | [Relocation Consultant (1099) - Albany, NY](https://www.opentoworkremote.com/view/1512263?utm_source=github.com&ref=github.com&) | Albany, NY | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Head of Data Platform & AI](https://www.opentoworkremote.com/view/1492727?utm_source=github.com&ref=github.com&) | Virtual (Remote) | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Clinician (Contract) - Washington, D.C. (In-Person)](https://www.opentoworkremote.com/view/1486562?utm_source=github.com&ref=github.com&) | Washington, D.C | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Clinician (Contract) - Virginia, (In-Person, Richmond)](https://www.opentoworkremote.com/view/1501355?utm_source=github.com&ref=github.com&) | Richmond, Virginia | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - Pennsylvania, Pittsburgh Area (In-Person)](https://www.opentoworkremote.com/view/1492732?utm_source=github.com&ref=github.com&) | Pittsburgh, PA  | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - Pennsylvania (In-Person, Philadelphia Area)](https://www.opentoworkremote.com/view/1492731?utm_source=github.com&ref=github.com&) | Philadelphia, PA  | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - Oregon](https://www.opentoworkremote.com/view/1492730?utm_source=github.com&ref=github.com&) | Salem, OR | :spiral_calendar: ️2026-12-02 |
+|  :office:  Rithum | [Implementation Specialist](https://www.opentoworkremote.com/view/1512268?utm_source=github.com&ref=github.com&) | United Kingdom - Remote | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - New York, New York City - Flatiron Clinic](https://www.opentoworkremote.com/view/1483351?utm_source=github.com&ref=github.com&) | New York City, New York | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - New York, New York City](https://www.opentoworkremote.com/view/1483350?utm_source=github.com&ref=github.com&) | New York City, New York | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - Massachusetts, Springfield Area](https://www.opentoworkremote.com/view/1473650?utm_source=github.com&ref=github.com&) | Springfield, MA | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - Massachusetts, Boston Area](https://www.opentoworkremote.com/view/1492729?utm_source=github.com&ref=github.com&) | Boston, MA | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Clinician (Contract) - Maryland, (In-Person, Baltimore)](https://www.opentoworkremote.com/view/1486561?utm_source=github.com&ref=github.com&) | Baltimore, Maryland | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octave | [Mental Health Therapist, 1099 - Georgia, Atlanta Area](https://www.opentoworkremote.com/view/1492728?utm_source=github.com&ref=github.com&) | Atlanta, Georgia | :spiral_calendar: ️2026-12-02 |
+|  :office:  Privia Health | [Medical Claims Billing Specialist (Connecticut)](https://www.opentoworkremote.com/view/1512472?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Nutrafol | [Apply here to join Nutrafol's Talent Community!](https://www.opentoworkremote.com/view/1262989?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Nutrafol | [Director, Brand Marketing](https://www.opentoworkremote.com/view/1488270?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Nutrafol | [Product Development & Marketing Manager](https://www.opentoworkremote.com/view/1499006?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Snyk | [Channel Solutions Engineer](https://www.opentoworkremote.com/view/1512074?utm_source=github.com&ref=github.com&) | United States - TX Remote | :spiral_calendar: ️2026-12-02 |
 |  :office:  RevenueCat | [Site Reliability Engineer - SWE](https://www.opentoworkremote.com/view/1512048?utm_source=github.com&ref=github.com&) | EMEA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Rithum | [Content Marketing Manager](https://www.opentoworkremote.com/view/1512267?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Snyk | [Senior Software Engineer](https://www.opentoworkremote.com/view/1512073?utm_source=github.com&ref=github.com&) | United States - Boston Local | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Contract IT Support Specialist](https://www.opentoworkremote.com/view/1512320?utm_source=github.com&ref=github.com&) | United States, Bellevue, WA | :spiral_calendar: ️2026-12-02 |
+|  :office:  PSI CRO | [Senior Clinical Research Associate (CRA) – Site Selection](https://www.opentoworkremote.com/view/1512473?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  99x Brazil | [Application Support Developer (Ruby on Rails)](https://www.opentoworkremote.com/view/1511840?utm_source=github.com&ref=github.com&) | Remote, Brazil | :spiral_calendar: ️2026-12-02 |
 |  :office:  NEXTON | [Developpeur PHP Symfony H/F ](https://www.opentoworkremote.com/view/1512036?utm_source=github.com&ref=github.com&) | Paris, France | :spiral_calendar: ️2026-12-02 |
+|  :office:  Relocity | [Relocation Consultant (1099) - Tucson, AZ](https://www.opentoworkremote.com/view/1495923?utm_source=github.com&ref=github.com&) | Tucson, AZ | :spiral_calendar: ️2026-12-02 |
 |  :office:  Snyk | [Senior Sales Development Representative (Japanese Speaking)](https://www.opentoworkremote.com/view/1512072?utm_source=github.com&ref=github.com&) | Australia - Sydney Office | :spiral_calendar: ️2026-12-02 |
 |  :office:  LINK | [Strategist](https://www.opentoworkremote.com/view/1501961?utm_source=github.com&ref=github.com&) | Washington, DC | :spiral_calendar: ️2026-12-02 |
+|  :office:  Santex | [Senior Back-End Engineer (Must: Python + Elasticsearch)](https://www.opentoworkremote.com/view/1512308?utm_source=github.com&ref=github.com&) | Argentina / Perú | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [AI Software Engineer](https://www.opentoworkremote.com/view/1474093?utm_source=github.com&ref=github.com&) | Belgium, Zaventem | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Commercial Manager, D2C - Change & Go-To-Market](https://www.opentoworkremote.com/view/1478596?utm_source=github.com&ref=github.com&) | United States, San Mateo, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [COUPA Technical/Functional Lead](https://www.opentoworkremote.com/view/1494220?utm_source=github.com&ref=github.com&) | United Kingdom, London | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Animation Tools Programmer](https://www.opentoworkremote.com/view/1501444?utm_source=github.com&ref=github.com&) | United States, San Diego, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Community/Player Support Specialist](https://www.opentoworkremote.com/view/1502243?utm_source=github.com&ref=github.com&) | United States, San Diego, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Contract Software Development Engineer in Test - Subscription Platform](https://www.opentoworkremote.com/view/1502244?utm_source=github.com&ref=github.com&) | United States, San Diego, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Contract Software Development Engineer in Test - Subscription Platform](https://www.opentoworkremote.com/view/1502245?utm_source=github.com&ref=github.com&) | United States, Aliso Viejo, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sony | [Community Experience (CXT) Tech Support (CONTRACT)](https://www.opentoworkremote.com/view/1512319?utm_source=github.com&ref=github.com&) | United States, San Diego, CA | :spiral_calendar: ️2026-12-02 |
+|  :office:  Reformation | [Assistant Store Manager Operations, Full-Time - Boston](https://www.opentoworkremote.com/view/1512245?utm_source=github.com&ref=github.com&) | Boston | :spiral_calendar: ️2026-12-02 |
+|  :office:  SmartRecruiters Inc | [Senior Engineering Operations Specialist (Delivery Coaching)](https://www.opentoworkremote.com/view/1512474?utm_source=github.com&ref=github.com&) | Poland, Poland | :spiral_calendar: ️2026-12-02 |
+|  :office:  Revalize | [Manager, Professional Services Operations](https://www.opentoworkremote.com/view/1512475?utm_source=github.com&ref=github.com&) | Remote, UNITED STATES | :spiral_calendar: ️2026-12-02 |
+|  :office:  Revalize | [Director, Global Delivery](https://www.opentoworkremote.com/view/1512476?utm_source=github.com&ref=github.com&) | Remote, UNITED STATES | :spiral_calendar: ️2026-12-02 |
 |  :office:  MariaDB | [Regional Manager, Customer Success ](https://www.opentoworkremote.com/view/1511904?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  DHIS2 | [Senior Software Engineer, Backend](https://www.opentoworkremote.com/view/1512037?utm_source=github.com&ref=github.com&) | Oslo, Norway | :spiral_calendar: ️2026-12-02 |
+|  :office:  Preply | [Sales Development Representative (Italian and Spanish) ](https://www.opentoworkremote.com/view/1512520?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-12-02 |
+|  :office:  Orchard | [Brokerage Growth Associate](https://www.opentoworkremote.com/view/1512170?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Prizepicks | [Data Science Internship - Spring 2027](https://www.opentoworkremote.com/view/1512219?utm_source=github.com&ref=github.com&) | Atlanta, GA preferred, Remote | :spiral_calendar: ️2026-12-02 |
+|  :office:  Pendo | [Director of Engineering, Data Platform](https://www.opentoworkremote.com/view/1504189?utm_source=github.com&ref=github.com&) | Raleigh, NC | :spiral_calendar: ️2026-12-02 |
+|  :office:  Pathward | [Data Platform Analyst Mgr.](https://www.opentoworkremote.com/view/1512181?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-02 |
+|  :office:  Reformation | [Ecommerce Site Merchandising Associate](https://www.opentoworkremote.com/view/1502209?utm_source=github.com&ref=github.com&) | Culver City, CA | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octus | [Customer Fulfilment Team Lead](https://www.opentoworkremote.com/view/1511963?utm_source=github.com&ref=github.com&) | Pakistan | :spiral_calendar: ️2026-12-02 |
 |  :office:  Mozilla | [Principal Security Architect](https://www.opentoworkremote.com/view/1511923?utm_source=github.com&ref=github.com&) | Remote France | :spiral_calendar: ️2026-12-02 |
 |  :office:  Mozilla | [Principal Security Architect](https://www.opentoworkremote.com/view/1511922?utm_source=github.com&ref=github.com&) | Remote UK | :spiral_calendar: ️2026-12-02 |
+|  :office:  PrecisionMedicineGroup | [Clinical Data Manager II](https://www.opentoworkremote.com/view/1512215?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Octus | [Customer Support Specialist ](https://www.opentoworkremote.com/view/1511964?utm_source=github.com&ref=github.com&) | Pakistan | :spiral_calendar: ️2026-12-02 |
+|  :office:  Public | [Counsel](https://www.opentoworkremote.com/view/1497724?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-12-02 |
+|  :office:  SimplePractice | [Strategic Finance Associate](https://www.opentoworkremote.com/view/1512347?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Nagarro | [Senior Staff Engineer, Generative AI](https://www.opentoworkremote.com/view/1512477?utm_source=github.com&ref=github.com&) | Remote, India | :spiral_calendar: ️2026-12-02 |
+|  :office:  Nagarro | [Associate Principal Engineer, AI Architect](https://www.opentoworkremote.com/view/1512478?utm_source=github.com&ref=github.com&) | Remote, India | :spiral_calendar: ️2026-12-02 |
 |  :office:  saas.group | [Account Executive - Outbound Partnership Integrations ](https://www.opentoworkremote.com/view/1511942?utm_source=github.com&ref=github.com&) | Remote, EST | :spiral_calendar: ️2026-12-02 |
+|  :office:  Samsara | [Account Development Representative II - Toronto](https://www.opentoworkremote.com/view/1504918?utm_source=github.com&ref=github.com&) | Remote - Ontario | :spiral_calendar: ️2026-12-02 |
+|  :office:  Samsara | [Account Development Representative - DACH](https://www.opentoworkremote.com/view/1512303?utm_source=github.com&ref=github.com&) | Remote - Germany | :spiral_calendar: ️2026-12-02 |
+|  :office:  Samsara | [Account Executive, Mid-Market - DACH](https://www.opentoworkremote.com/view/1512304?utm_source=github.com&ref=github.com&) | Remote - Germany | :spiral_calendar: ️2026-12-02 |
+|  :office:  Samsara | [Account Executive, Mid Market (Midwest)](https://www.opentoworkremote.com/view/1512305?utm_source=github.com&ref=github.com&) | Remote - OH | :spiral_calendar: ️2026-12-02 |
 |  :office:  Zable | [Engineering Manager (Superapp - Platform)](https://www.opentoworkremote.com/view/1511709?utm_source=github.com&ref=github.com&) | London, United Kingdom | :spiral_calendar: ️2026-12-02 |
 |  :office:  LogicGate | [Solutions Engineer/Senior Solutions Engineer](https://www.opentoworkremote.com/view/1511903?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  LogicGate | [Senior Strategic Finance Manager (Bellevue, WA)](https://www.opentoworkremote.com/view/1511902?utm_source=github.com&ref=github.com&) | Bellevue, WA | :spiral_calendar: ️2026-12-02 |
@@ -118,16 +379,28 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Experian | [Engenheiro(a) Fullstack Java & Angular Júnior ](https://www.opentoworkremote.com/view/1512038?utm_source=github.com&ref=github.com&) | São Paulo, Brazil | :spiral_calendar: ️2026-12-02 |
 |  :office:  Later | [Influencer Marketing Account Lead](https://www.opentoworkremote.com/view/1511885?utm_source=github.com&ref=github.com&) | Remote, Canada | :spiral_calendar: ️2026-12-02 |
 |  :office:  Mixtiles | [Creative Director, Oasis](https://www.opentoworkremote.com/view/1492427?utm_source=github.com&ref=github.com&) | Tel-Aviv | :spiral_calendar: ️2026-12-02 |
+|  :office:  Skillsoft | [Sr Solutions Partner](https://www.opentoworkremote.com/view/1493626?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Nagarro | [Staff Engineer, ServiceNow ATF](https://www.opentoworkremote.com/view/1511622?utm_source=github.com&ref=github.com&) | Remote, India | :spiral_calendar: ️2026-12-02 |
+|  :office:  Shakepay | [Senior Talent Partner](https://www.opentoworkremote.com/view/1502239?utm_source=github.com&ref=github.com&) | Remote, Canada | :spiral_calendar: ️2026-12-02 |
+|  :office:  SimilarWeb | [Customer Success Manager - Enterprise](https://www.opentoworkremote.com/view/1512344?utm_source=github.com&ref=github.com&) | Tel Aviv | :spiral_calendar: ️2026-12-02 |
+|  :office:  trivago | [Product Manager - Decision Intelligence & Experimentation](https://www.opentoworkremote.com/view/1476671?utm_source=github.com&ref=github.com&) | Düsseldorf | :spiral_calendar: ️2026-12-02 |
+|  :office:  Simscale | [Account Executive North America (m/f/d)](https://www.opentoworkremote.com/view/1512349?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Tide | [Business Development - Finance Sales Specialist ](https://www.opentoworkremote.com/view/1512340?utm_source=github.com&ref=github.com&) | India, Delhi NCR | :spiral_calendar: ️2026-12-02 |
 |  :office:  NICE | [Application Security Lead ](https://www.opentoworkremote.com/view/1511960?utm_source=github.com&ref=github.com&) | Israel - Raanana | :spiral_calendar: ️2026-12-02 |
 |  :office:  FreeNow | [Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Hamburg](https://www.opentoworkremote.com/view/1511530?utm_source=github.com&ref=github.com&) | Hamburg, Germany | :spiral_calendar: ️2026-12-02 |
 |  :office:  FreeNow | [Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Berlin](https://www.opentoworkremote.com/view/1511529?utm_source=github.com&ref=github.com&) | Berlin, Germany | :spiral_calendar: ️2026-12-02 |
 |  :office:  FreeNow | [Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Barcelona](https://www.opentoworkremote.com/view/1511528?utm_source=github.com&ref=github.com&) | Barcelona, Spain | :spiral_calendar: ️2026-12-02 |
+|  :office:  Pfm | [Clinical Research Associate II/ Senior Clinical Research Associate ](https://www.opentoworkremote.com/view/1512194?utm_source=github.com&ref=github.com&) | Remote, France | :spiral_calendar: ️2026-12-02 |
+|  :office:  Riskified | [Application Security Architect](https://www.opentoworkremote.com/view/1497735?utm_source=github.com&ref=github.com&) | Tel Aviv | :spiral_calendar: ️2026-12-02 |
 |  :office:  Notion | [Business Development Manager, Japan](https://www.opentoworkremote.com/view/1512042?utm_source=github.com&ref=github.com&) | Tokyo, Japan  | :spiral_calendar: ️2026-12-02 |
+|  :office:  SingleStore | [Staff Platform Engineer](https://www.opentoworkremote.com/view/1470934?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-12-02 |
 |  :office:  GiveDirectly | [Grants Manager](https://www.opentoworkremote.com/view/1511540?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  NICE | [ Associate Professional Services Engineer](https://www.opentoworkremote.com/view/1511961?utm_source=github.com&ref=github.com&) | India - Pune | :spiral_calendar: ️2026-12-02 |
+|  :office:  Public | [Senior Brand Designer (Contract)](https://www.opentoworkremote.com/view/1512228?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-12-02 |
+|  :office:  Public | [Social Video Producer & Editor (Contract)](https://www.opentoworkremote.com/view/1512229?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-12-02 |
 |  :office:  Jfrog | [DevOps Tech Lead](https://www.opentoworkremote.com/view/1511873?utm_source=github.com&ref=github.com&) | Bengaluru | :spiral_calendar: ️2026-12-02 |
 |  :office:  Phantom | [Growth Marketing Manager (Lifecycle)](https://www.opentoworkremote.com/view/1511652?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Skillsoft | [Video & Motion Graphics Specialist](https://www.opentoworkremote.com/view/1512351?utm_source=github.com&ref=github.com&) | India - Hyderabad | :spiral_calendar: ️2026-12-02 |
 |  :office:  Ensono | [Applications Support Specialist](https://www.opentoworkremote.com/view/1511481?utm_source=github.com&ref=github.com&) | Pune, India | :spiral_calendar: ️2026-12-02 |
 |  :office:  Slash | [Staff Software Engineer (IOS React Native)](https://www.opentoworkremote.com/view/1511646?utm_source=github.com&ref=github.com&) | San Francisco Office | :spiral_calendar: ️2026-12-02 |
 |  :office:  GiveDirectly | [Field Officer, Research (5 Positions)](https://www.opentoworkremote.com/view/1511539?utm_source=github.com&ref=github.com&) | Mwanza and Neno, Malawi | :spiral_calendar: ️2026-12-02 |
@@ -142,6 +415,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Protective Life | [Auto Protection Claims Adjuster II](https://www.opentoworkremote.com/view/1511820?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  TTEC Digital | [Microsoft Business Applications Support Engineer](https://www.opentoworkremote.com/view/1511811?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Veeva Systems | [Consultant - Master Data Management](https://www.opentoworkremote.com/view/1511812?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Z1 Tech | [Director/Vice President, App-Install Campaigns](https://www.opentoworkremote.com/view/1512112?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Illumio | [Managing Partner Account Director](https://www.opentoworkremote.com/view/1511795?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-02 |
 |  :office:  Commence | [Project Coordinator](https://www.opentoworkremote.com/view/1511796?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  8am | [Enablement Program Manager - Learning Strategy, Design & Effectiveness](https://www.opentoworkremote.com/view/1511798?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
@@ -149,16 +423,23 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Iron Mountain | [Collections Analyst / English / French / Hybrid](https://www.opentoworkremote.com/view/1511801?utm_source=github.com&ref=github.com&) | Latin America Only | :spiral_calendar: ️2026-12-02 |
 |  :office:  Holon Health | [Clinical Talent Acquisition Specialist](https://www.opentoworkremote.com/view/1511821?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Strongpoint Partners | [Retirement Plan Administrator, (HSR)](https://www.opentoworkremote.com/view/1511802?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Accora | [Senior DevSecOps Engineer - DLA DeVSecOps](https://www.opentoworkremote.com/view/1512113?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  SafelyYou | [Senior API Engineer](https://www.opentoworkremote.com/view/1512114?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  The On Demand Company | [Enterprise Account Manager (Fully remote, U.S. Based )](https://www.opentoworkremote.com/view/1511780?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Third Bridge | [Associate, Content Compliance (US Hours)](https://www.opentoworkremote.com/view/1511781?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-02 |
 |  :office:  Mercier Consultancy Group | [German Speaking Customer Agent For Booking.com - Work Remote In Greece](https://www.opentoworkremote.com/view/1511813?utm_source=github.com&ref=github.com&) | Europe Only | :spiral_calendar: ️2026-12-02 |
 |  :office:  Geiger | [Customer Advocate-REMOTE- Hours 11](https://www.opentoworkremote.com/view/1511815?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Viamo | [Senior Full Stack Engineer](https://www.opentoworkremote.com/view/1512115?utm_source=github.com&ref=github.com&) | Canada Only | :spiral_calendar: ️2026-12-02 |
+|  :office:  Zact Inc. | [Project Manager - Software Development (Fintech)](https://www.opentoworkremote.com/view/1512116?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-02 |
+|  :office:  Anovia | [Process Trainer ( Service Desk)](https://www.opentoworkremote.com/view/1512117?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-02 |
+|  :office:  VetsEZ | [Senior Backend Engineer (Remote Opportunity)](https://www.opentoworkremote.com/view/1512118?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Veta Virtual | [Digital Marketing Specialist](https://www.opentoworkremote.com/view/1511782?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-02 |
 |  :office:  EULER | [Founding Product Marketing Manager](https://www.opentoworkremote.com/view/1511783?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-02 |
 |  :office:  Plan Left | [Digital Content Marketer](https://www.opentoworkremote.com/view/1511784?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  SPRCHRGR | [Senior Controller (technical accounting)](https://www.opentoworkremote.com/view/1511803?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Doma Technology LLC | [Recruiting Coordinator](https://www.opentoworkremote.com/view/1511822?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Cadence Solutions | [Senior/Staff GRC Manager](https://www.opentoworkremote.com/view/1511804?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Think Academy US | [Early Childhood Math Teacher](https://www.opentoworkremote.com/view/1512119?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  X/Celerant | [Business Development Associate](https://www.opentoworkremote.com/view/1511786?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Nine-67 | [AI Product Engineer – Forward Deployed Engineer](https://www.opentoworkremote.com/view/1511437?utm_source=github.com&ref=github.com&) | Remote, LATAM | :spiral_calendar: ️2026-12-02 |
 |  :office:  EVEN | [Semi Senior Product Manager](https://www.opentoworkremote.com/view/1511845?utm_source=github.com&ref=github.com&) | Remote, LATAM | :spiral_calendar: ️2026-12-02 |
@@ -194,11 +475,6 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  SIXT | [Werkstudent Autovermietung Van & Truck (m/w/d)](https://www.opentoworkremote.com/view/1511847?utm_source=github.com&ref=github.com&) | Dresden | :spiral_calendar: ️2026-12-02 |
 |  :office:  SIXT | [Werkstudent Autovermietung Van & Truck (m/w/d)](https://www.opentoworkremote.com/view/1511851?utm_source=github.com&ref=github.com&) | Leipzig | :spiral_calendar: ️2026-12-02 |
 |  :office:  Weekday | [Australian Tax Accountant](https://www.opentoworkremote.com/view/1511862?utm_source=github.com&ref=github.com&) | Ahmedabad | :spiral_calendar: ️2026-12-02 |
-|  :office:  The Athletic | [Business Development and Partnerships Director (Remote)](https://www.opentoworkremote.com/view/1511592?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
-|  :office:  Sport Alliance GmbH | [AI-native Digital Designer - Part-time I 12-months contract (m/f/d)](https://www.opentoworkremote.com/view/1511593?utm_source=github.com&ref=github.com&) | Remote (Germany) | :spiral_calendar: ️2026-12-02 |
-|  :office:  Sport Alliance GmbH | [AI-native Digital Designer - Part-time I 12-months contract (m/f/d)](https://www.opentoworkremote.com/view/1511594?utm_source=github.com&ref=github.com&) | Remote (Poland) | :spiral_calendar: ️2026-12-02 |
-|  :office:  Sport Alliance GmbH | [(Senior) Product Manager Payments – Finion Pay (m/f/d)](https://www.opentoworkremote.com/view/1511595?utm_source=github.com&ref=github.com&) | Remote (Germany) | :spiral_calendar: ️2026-12-02 |
-|  :office:  Tonal | [Account Executive, Healthcare](https://www.opentoworkremote.com/view/1511596?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Parsley Health | [Telemedicine Clinician (Full-Time)](https://www.opentoworkremote.com/view/1512002?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Playstation | [Director, Technology Sourcing](https://www.opentoworkremote.com/view/1512004?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Rush Street Interactive | [Payroll Specialist](https://www.opentoworkremote.com/view/1512005?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
@@ -226,10 +502,16 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Modern Health | [Staff Analytics Engineer](https://www.opentoworkremote.com/view/1511589?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Modern Health | [Provider Experience Associate](https://www.opentoworkremote.com/view/1511590?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  The Athletic | [Head of Social (Remote)](https://www.opentoworkremote.com/view/1511591?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  The Athletic | [Business Development and Partnerships Director (Remote)](https://www.opentoworkremote.com/view/1511592?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sport Alliance GmbH | [AI-native Digital Designer - Part-time I 12-months contract (m/f/d)](https://www.opentoworkremote.com/view/1511593?utm_source=github.com&ref=github.com&) | Remote (Germany) | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sport Alliance GmbH | [AI-native Digital Designer - Part-time I 12-months contract (m/f/d)](https://www.opentoworkremote.com/view/1511594?utm_source=github.com&ref=github.com&) | Remote (Poland) | :spiral_calendar: ️2026-12-02 |
+|  :office:  Sport Alliance GmbH | [(Senior) Product Manager Payments – Finion Pay (m/f/d)](https://www.opentoworkremote.com/view/1511595?utm_source=github.com&ref=github.com&) | Remote (Germany) | :spiral_calendar: ️2026-12-02 |
+|  :office:  Tonal | [Account Executive, Healthcare](https://www.opentoworkremote.com/view/1511596?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-02 |
 |  :office:  Siena | [Head of Product](https://www.opentoworkremote.com/view/1511647?utm_source=github.com&ref=github.com&) | North America - East Coast | :spiral_calendar: ️2026-12-01 |
 |  :office:  Phantom | [Junior Brand Designer](https://www.opentoworkremote.com/view/1511653?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  WorldVia | [Strategic Account Manager, Cruise Partners](https://www.opentoworkremote.com/view/1511425?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Pallet | [Lead Product Marketing Manager](https://www.opentoworkremote.com/view/1511941?utm_source=github.com&ref=github.com&) | San Francisco | :spiral_calendar: ️2026-12-02 |
+|  :office:  StockX | [Seasonal Operations Specialist - Night Shift](https://www.opentoworkremote.com/view/1501445?utm_source=github.com&ref=github.com&) | Douglasville, GA | :spiral_calendar: ️2026-12-02 |
 |  :office:  Shameless Foods | [Email Retention Analyst](https://www.opentoworkremote.com/view/1511431?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-01 |
 |  :office:  Shameless Foods | [Email Retention Designer](https://www.opentoworkremote.com/view/1511432?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-01 |
 |  :office:  Netskope | [HR Business Partner ](https://www.opentoworkremote.com/view/1480102?utm_source=github.com&ref=github.com&) | Japan | :spiral_calendar: ️2026-12-02 |
@@ -264,12 +546,15 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Fastly | [Senior Contracts Manager](https://www.opentoworkremote.com/view/1511522?utm_source=github.com&ref=github.com&) | San Francisco, CA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Covista | [BSN Online Program Mentor](https://www.opentoworkremote.com/view/1511635?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  SGS | [Senior Auditor, Certification Audit Forestry ](https://www.opentoworkremote.com/view/1511636?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  SanMar | [ 3rd Shift Equipment Operator-NP](https://www.opentoworkremote.com/view/1512307?utm_source=github.com&ref=github.com&) | Jacksonville, FL | :spiral_calendar: ️2026-12-01 |
 |  :office:  Lastpass | [Staff GTM Process Analyst](https://www.opentoworkremote.com/view/1501261?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  GoFundMe | [Data Science Intern, Summer 2027](https://www.opentoworkremote.com/view/1511548?utm_source=github.com&ref=github.com&) | San Francisco, CA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Nextiva | [Accounts Receivable Specialist (Temporary, 4-5 Months)](https://www.opentoworkremote.com/view/1511958?utm_source=github.com&ref=github.com&) | Scottsdale, Onsite | :spiral_calendar: ️2026-12-01 |
 |  :office:  FanDuel | [Commercial Manager](https://www.opentoworkremote.com/view/1511494?utm_source=github.com&ref=github.com&) | New York City | :spiral_calendar: ️2026-12-01 |
+|  :office:  SanMar | [ 1st Shift  Equipment Operator.](https://www.opentoworkremote.com/view/1512306?utm_source=github.com&ref=github.com&) | Jacksonville, FL | :spiral_calendar: ️2026-12-01 |
 |  :office:  Grupo Hasten | [Azure Cloud & Networking Architect](https://www.opentoworkremote.com/view/1511843?utm_source=github.com&ref=github.com&) | Madrid, Spain | :spiral_calendar: ️2026-12-01 |
 |  :office:  Oteemo, Inc | [Observability Platform Architect (East Coast /Remote)](https://www.opentoworkremote.com/view/1511637?utm_source=github.com&ref=github.com&) | Reston, Virginia | :spiral_calendar: ️2026-12-01 |
+|  :office:  Setpoint | [Professional Services Manager](https://www.opentoworkremote.com/view/1512314?utm_source=github.com&ref=github.com&) | New York, NY (Hybrid) | :spiral_calendar: ️2026-12-01 |
 |  :office:  360dialog GmbH | [Support Specialist (LATAM) - Remote](https://www.opentoworkremote.com/view/1511428?utm_source=github.com&ref=github.com&) | Remote, Peru | :spiral_calendar: ️2026-12-01 |
 |  :office:  360dialog GmbH | [Support Specialist (LATAM) - Remote](https://www.opentoworkremote.com/view/1511429?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-01 |
 |  :office:  Esri | [Contractor Program Security Officer (CPSO) – TS/SCI](https://www.opentoworkremote.com/view/1511491?utm_source=github.com&ref=github.com&) | St. Louis, MO - Globe | :spiral_calendar: ️2026-12-01 |
@@ -278,6 +563,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Hootsuite | [Co-op/Intern, Product Management - Winter 2027](https://www.opentoworkremote.com/view/1511565?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-12-01 |
 |  :office:  FanDuel | [Games Specialist](https://www.opentoworkremote.com/view/1511497?utm_source=github.com&ref=github.com&) | New York City | :spiral_calendar: ️2026-12-01 |
 |  :office:  Duolingo | [Director of Learning Design, Language Learning](https://www.opentoworkremote.com/view/1511457?utm_source=github.com&ref=github.com&) | New York, NY; Pittsburgh, PA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rithum | [Client Success Manager](https://www.opentoworkremote.com/view/1512266?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Fictiv | [AI Ops Manager](https://www.opentoworkremote.com/view/1511501?utm_source=github.com&ref=github.com&) | Oakland, CA Office | :spiral_calendar: ️2026-12-01 |
 |  :office:  Preply | [ Engagement Operations Specialist](https://www.opentoworkremote.com/view/1511667?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-12-01 |
 |  :office:  SGS | [CORE Auditor (ISO9001, 14001, 45001)](https://www.opentoworkremote.com/view/1511638?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
@@ -285,7 +571,11 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  LaunchDarkly | [EMEA Partner & Alliances Lead](https://www.opentoworkremote.com/view/1511888?utm_source=github.com&ref=github.com&) | Remote - EMEA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Netskope | [Director, Regional Sales - Healthcare West ](https://www.opentoworkremote.com/view/1511953?utm_source=github.com&ref=github.com&) | Washington, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Puzzle Consulting Services | [Technical Support Specialist - Remote Honduras](https://www.opentoworkremote.com/view/1511655?utm_source=github.com&ref=github.com&) | Honduras | :spiral_calendar: ️2026-12-01 |
+|  :office:  Ora | [Director of Global Project Management and Regional Lead (Latin America)](https://www.opentoworkremote.com/view/1512169?utm_source=github.com&ref=github.com&) | Remote-LATAM | :spiral_calendar: ️2026-12-01 |
+|  :office:  Ora | [Senior Clinical Project Manager/ Clinical Project Manager](https://www.opentoworkremote.com/view/1492957?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Glossier | [Creative Director](https://www.opentoworkremote.com/view/1454502?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-01 |
+|  :office:  Proof | [Product Design Lead (Canada)](https://www.opentoworkremote.com/view/1499050?utm_source=github.com&ref=github.com&) | Remote - Canada | :spiral_calendar: ️2026-12-01 |
+|  :office:  Proof | [Security and Compliance Lead (Canada)](https://www.opentoworkremote.com/view/1512226?utm_source=github.com&ref=github.com&) | Remote - Canada | :spiral_calendar: ️2026-12-01 |
 |  :office:  Vertu Agent | [Senior Transaction Coordinator (Real Estate)](https://www.opentoworkremote.com/view/1511434?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-01 |
 |  :office:  Vertu Agent | [Senior Medical Administrative Assistant](https://www.opentoworkremote.com/view/1511435?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-01 |
 |  :office:  EVB | [Member of Technical Staff, Infrastructure](https://www.opentoworkremote.com/view/1511639?utm_source=github.com&ref=github.com&) | Remote, OTHER | :spiral_calendar: ️2026-12-01 |
@@ -295,19 +585,52 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  GeneDx | [Inside Sales Representative ](https://www.opentoworkremote.com/view/1511535?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
 |  :office:  Guidepoint | [Analyst, Healthcare Focus(Ph.D preferred)](https://www.opentoworkremote.com/view/1468504?utm_source=github.com&ref=github.com&) | Shanghai Shi, China | :spiral_calendar: ️2026-12-01 |
 |  :office:  Guidepoint | [Analyst, Insights](https://www.opentoworkremote.com/view/1484900?utm_source=github.com&ref=github.com&) | Shanghai Shi, China | :spiral_calendar: ️2026-12-01 |
+|  :office:  Slice | [Video Editor](https://www.opentoworkremote.com/view/1512354?utm_source=github.com&ref=github.com&) | Pristina, Kosovo | :spiral_calendar: ️2026-12-01 |
+|  :office:  Slice | [Video Editor](https://www.opentoworkremote.com/view/1512353?utm_source=github.com&ref=github.com&) | Debar, Ohrid, Skopje | :spiral_calendar: ️2026-12-01 |
+|  :office:  PandaDoc | [Senior Business Systems Analyst, GTM](https://www.opentoworkremote.com/view/1512178?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Product Sales Specialist - Identity Resilience](https://www.opentoworkremote.com/view/1512292?utm_source=github.com&ref=github.com&) | Germany, Remote | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Sales Specialist (Cloud) - DACH ](https://www.opentoworkremote.com/view/1512296?utm_source=github.com&ref=github.com&) | Germany, Remote | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Sales Specialist - Identity Resilience ](https://www.opentoworkremote.com/view/1512297?utm_source=github.com&ref=github.com&) | Paris, France | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Product Sales Specialist (SAAS) - DACH](https://www.opentoworkremote.com/view/1512293?utm_source=github.com&ref=github.com&) | Germany, Remote | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Product Sales Specialist (Unstructured Data) - DACH ](https://www.opentoworkremote.com/view/1512295?utm_source=github.com&ref=github.com&) | Germany, Remote | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Sales Specialist Unstructured Data - UK](https://www.opentoworkremote.com/view/1512298?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, M365 Product Specialist](https://www.opentoworkremote.com/view/1502217?utm_source=github.com&ref=github.com&) | Central  US | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, NAS Product Specialist](https://www.opentoworkremote.com/view/1502219?utm_source=github.com&ref=github.com&) | Remote Central US | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive - France](https://www.opentoworkremote.com/view/1502215?utm_source=github.com&ref=github.com&) | Paris, France | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, NAS Product Specialist](https://www.opentoworkremote.com/view/1504246?utm_source=github.com&ref=github.com&) | Remote Western US | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Denmark  ](https://www.opentoworkremote.com/view/1512288?utm_source=github.com&ref=github.com&) | Denmark | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Finland   ](https://www.opentoworkremote.com/view/1512289?utm_source=github.com&ref=github.com&) | Finland | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive - Rubrik Agent Cloud](https://www.opentoworkremote.com/view/1477556?utm_source=github.com&ref=github.com&) | Southeast, U.S. | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive, Named - Germany](https://www.opentoworkremote.com/view/1502218?utm_source=github.com&ref=github.com&) | Frankfurt, Hesse, Germany | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rubrik | [Account Executive](https://www.opentoworkremote.com/view/1488808?utm_source=github.com&ref=github.com&) | Paris, France  | :spiral_calendar: ️2026-12-01 |
+|  :office:  Tailscale | [Manager, Support Engineering](https://www.opentoworkremote.com/view/1512336?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Santex | [Senior Machine Learning Engineer](https://www.opentoworkremote.com/view/1512309?utm_source=github.com&ref=github.com&) | Argentina / Perú | :spiral_calendar: ️2026-12-01 |
 |  :office:  HugeInc | [Senior Project Manager- Managed Services](https://www.opentoworkremote.com/view/1511567?utm_source=github.com&ref=github.com&) | Colombia | :spiral_calendar: ️2026-12-01 |
 |  :office:  Netskope | [Distinguished Machine Learning Scientist, LLM Post-Training](https://www.opentoworkremote.com/view/1511954?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Director, Global Customer Support (Remote Eligible - Costa Rica)](https://www.opentoworkremote.com/view/1512359?utm_source=github.com&ref=github.com&) | San Jose, CR | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Director, Revenue Enablement - Technical Skills Enablement (Remote Eligible) ](https://www.opentoworkremote.com/view/1512360?utm_source=github.com&ref=github.com&) | Bellevue, WA, USA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Employee Data Analyst (Hybrid Eligible - Costa Rica)](https://www.opentoworkremote.com/view/1512361?utm_source=github.com&ref=github.com&) | San Jose, CR | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [AI ML Ops Software Engineer (Bangalore Hybrid)](https://www.opentoworkremote.com/view/1493651?utm_source=github.com&ref=github.com&) | Bangalore, INDIA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Commercial GRC Engineer - Sr. Security Engineer I](https://www.opentoworkremote.com/view/1493655?utm_source=github.com&ref=github.com&) | Bellevue, WA, USA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://www.opentoworkremote.com/view/1504303?utm_source=github.com&ref=github.com&) |  -REMOTE, BULGARIA- | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Director, Finance Systems & ERP](https://www.opentoworkremote.com/view/1512358?utm_source=github.com&ref=github.com&) | -REMOTE, USA- | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Commercial Account Executive (Asia)](https://www.opentoworkremote.com/view/1291524?utm_source=github.com&ref=github.com&) | Singapore, SGP | :spiral_calendar: ️2026-12-01 |
+|  :office:  Smartsheet | [Commercial Account Executive (Remote Eligible - Costa Rica)](https://www.opentoworkremote.com/view/1366382?utm_source=github.com&ref=github.com&) | San Jose, CR | :spiral_calendar: ️2026-12-01 |
 |  :office:  Preply | [Senior Product Manager - Martech ](https://www.opentoworkremote.com/view/1511662?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-12-01 |
 |  :office:  Laravel | [Senior Infrastructure Engineer](https://www.opentoworkremote.com/view/1511436?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-12-01 |
 |  :office:  EUROPEAN DYNAMICS | [Front-End Web Developer](https://www.opentoworkremote.com/view/1511838?utm_source=github.com&ref=github.com&) | Athens, Attica, Greece, Greece | :spiral_calendar: ️2026-12-01 |
 |  :office:  Instacart | [Director of Product, Logistics](https://www.opentoworkremote.com/view/1492070?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Instacart | [Activation Sales Development Representative I](https://www.opentoworkremote.com/view/1400886?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Instacart | [Activation Sales Development Representative II](https://www.opentoworkremote.com/view/1419404?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Digital Product Manager, Site Experience](https://www.opentoworkremote.com/view/1512246?utm_source=github.com&ref=github.com&) | Culver City, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Sentinellabs | [Communications Specialist, Security Communications & Threat Content](https://www.opentoworkremote.com/view/1512311?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Esri | [Business Development Manager – Utilities & Telecom (APAC)](https://www.opentoworkremote.com/view/1511490?utm_source=github.com&ref=github.com&) | Singapore | :spiral_calendar: ️2026-12-01 |
 |  :office:  1Password | [Customer Success Manager](https://www.opentoworkremote.com/view/1511743?utm_source=github.com&ref=github.com&) | United Kingdom | :spiral_calendar: ️2026-12-01 |
 |  :office:  Esri | [Art Director, Team Lead - Digital/Web ](https://www.opentoworkremote.com/view/1511489?utm_source=github.com&ref=github.com&) | Redlands, CA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Labelbox | [Cyber Security Intern (contract) ](https://www.opentoworkremote.com/view/1470821?utm_source=github.com&ref=github.com&) | San Francisco Bay Area | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rebag | [Client Advisor - Sawgrass](https://www.opentoworkremote.com/view/1512242?utm_source=github.com&ref=github.com&) | Sunrise, FL | :spiral_calendar: ️2026-12-01 |
 |  :office:  DriveWealth | [Manager, Automation Site Reliability Engineering](https://www.opentoworkremote.com/view/1488650?utm_source=github.com&ref=github.com&) | Office - Chicago | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rebag | [Bilingual Sales Floor Associate PT - Sawgrass](https://www.opentoworkremote.com/view/1512241?utm_source=github.com&ref=github.com&) | Sunrise, FL | :spiral_calendar: ️2026-12-01 |
 |  :office:  EUROPEAN DYNAMICS | [Web Developer](https://www.opentoworkremote.com/view/1511427?utm_source=github.com&ref=github.com&) | Remote, Greece | :spiral_calendar: ️2026-12-01 |
 |  :office:  Fastly | [Senior Backend Software Engineer (APIs)](https://www.opentoworkremote.com/view/1491549?utm_source=github.com&ref=github.com&) | Denver, CO; San Francisco, CA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Nextdoor | [Principal Product Manager, Ads Marketplace & Optimization](https://www.opentoworkremote.com/view/1492671?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
@@ -315,23 +638,61 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Rehire | [ Asistente de Administración de Ventas – Pedidos y Picking ](https://www.opentoworkremote.com/view/1512045?utm_source=github.com&ref=github.com&) | Buenos Aires | :spiral_calendar: ️2026-12-01 |
 |  :office:  Rehire | [Inside Sales – Ventas B2B Industriales](https://www.opentoworkremote.com/view/1512044?utm_source=github.com&ref=github.com&) | Buenos Aires | :spiral_calendar: ️2026-12-01 |
 |  :office:  Method | [Senior Product Manager ](https://www.opentoworkremote.com/view/1323838?utm_source=github.com&ref=github.com&) | Mexico (Remote) | :spiral_calendar: ️2026-12-01 |
+|  :office:  Pathward | [Director, Accounting (Breakage Operations)](https://www.opentoworkremote.com/view/1499037?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Pathward | [Business Controls Analyst II (Network Compliance)](https://www.opentoworkremote.com/view/1493008?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Pathward | [Business Risk Program Director (Commercial Credit Advisor)](https://www.opentoworkremote.com/view/1493009?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Pathward | [Capital Markets Analyst – Warehouse Finance](https://www.opentoworkremote.com/view/1493012?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Pathward | [Analyst – Case Operations](https://www.opentoworkremote.com/view/1512179?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
 |  :office:  Ilia | [SR Engenharia de Automação de Testes](https://www.opentoworkremote.com/view/1503971?utm_source=github.com&ref=github.com&) | Brasil  | :spiral_calendar: ️2026-12-01 |
+|  :office:  Rumble | [Junior Finance Analyst](https://www.opentoworkremote.com/view/1512299?utm_source=github.com&ref=github.com&) | Toronto, ON | :spiral_calendar: ️2026-12-01 |
 |  :office:  Fender | [Production Expeditor, Mod Shop](https://www.opentoworkremote.com/view/1496813?utm_source=github.com&ref=github.com&) | Corona, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  SecurityScorecard | [Director of Brand & Comms](https://www.opentoworkremote.com/view/1512310?utm_source=github.com&ref=github.com&) | Hybrid/Remote (US) | :spiral_calendar: ️2026-12-01 |
 |  :office:  Precisely | [Renewal Account Manager II](https://www.opentoworkremote.com/view/1511938?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Ketryx | [Product Designer](https://www.opentoworkremote.com/view/1511879?utm_source=github.com&ref=github.com&) | Vienna, Austria | :spiral_calendar: ️2026-12-01 |
 |  :office:  Oklo | [Plant Manager](https://www.opentoworkremote.com/view/1511967?utm_source=github.com&ref=github.com&) | Idaho Falls, Idaho | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [General Application: You're Good at Everything](https://www.opentoworkremote.com/view/1347781?utm_source=github.com&ref=github.com&) | Los Angeles, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [*Future Store Manager Opportunities*](https://www.opentoworkremote.com/view/1362569?utm_source=github.com&ref=github.com&) | West | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Director, Accounting ](https://www.opentoworkremote.com/view/1456155?utm_source=github.com&ref=github.com&) | Vernon, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Assistant Store Manager-Houston Galleria, Houston, TX](https://www.opentoworkremote.com/view/1493240?utm_source=github.com&ref=github.com&) | Houston, TX | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Assistant Store Manager, Operations, Full-Time-  Georgetown](https://www.opentoworkremote.com/view/1493241?utm_source=github.com&ref=github.com&) | Washington, DC | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Director of Production, Accessories ](https://www.opentoworkremote.com/view/1493244?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Director, Product Development (Women's Apparel)](https://www.opentoworkremote.com/view/1493245?utm_source=github.com&ref=github.com&) | Vernon, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [District Manager - Future Opportunities/Various Locations](https://www.opentoworkremote.com/view/1493246?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Ecommerce Producer](https://www.opentoworkremote.com/view/1493247?utm_source=github.com&ref=github.com&) | Los Angeles, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [*Future Store Manager Opportunities*](https://www.opentoworkremote.com/view/1493249?utm_source=github.com&ref=github.com&) | Southeast | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [*Future Store Manager Opportunities in Paris*](https://www.opentoworkremote.com/view/1493250?utm_source=github.com&ref=github.com&) | Paris, France | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [General Applications - Product Development ](https://www.opentoworkremote.com/view/1493251?utm_source=github.com&ref=github.com&) | Vernon HQ  | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Assistant Store Manager, Full-Time - Hyde Park](https://www.opentoworkremote.com/view/1502203?utm_source=github.com&ref=github.com&) | Tampa, Florida, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Assistant Store Manager, Operations, Full-Time ](https://www.opentoworkremote.com/view/1502206?utm_source=github.com&ref=github.com&) | New York | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [Assistant Store Manager, Operations, Full-Time - Soho](https://www.opentoworkremote.com/view/1502207?utm_source=github.com&ref=github.com&) | New York City | :spiral_calendar: ️2026-12-01 |
+|  :office:  Reformation | [General Design Application](https://www.opentoworkremote.com/view/1512247?utm_source=github.com&ref=github.com&) | Los Angeles or NYC | :spiral_calendar: ️2026-12-01 |
+|  :office:  Skillsoft | [Principal, Employment Counsel](https://www.opentoworkremote.com/view/1493621?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Roofr | [Senior Director, Product Growth](https://www.opentoworkremote.com/view/1512283?utm_source=github.com&ref=github.com&) | Remote, United States, Canada | :spiral_calendar: ️2026-12-01 |
 |  :office:  Fireblocks | [Director of Operations, Payments EMEA](https://www.opentoworkremote.com/view/1511506?utm_source=github.com&ref=github.com&) | Zürich, Switzerland | :spiral_calendar: ️2026-12-01 |
+|  :office:  trivago | [International Media Buyer (EMEA)](https://www.opentoworkremote.com/view/1512341?utm_source=github.com&ref=github.com&) | Düsseldorf | :spiral_calendar: ️2026-12-01 |
+|  :office:  trivago | [International Media Buyer (Nordics)](https://www.opentoworkremote.com/view/1488879?utm_source=github.com&ref=github.com&) | Düsseldorf | :spiral_calendar: ️2026-12-01 |
+|  :office:  Proof | [Enterprise Account Manager, Creditors Rights & Collections (Remote)](https://www.opentoworkremote.com/view/1488370?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Pfm | [Biorepository Technician III](https://www.opentoworkremote.com/view/1512190?utm_source=github.com&ref=github.com&) | Frederick, MD, USA | :spiral_calendar: ️2026-12-01 |
+|  :office:  PrecisionMedicineGroup | [Biorepository Technician III](https://www.opentoworkremote.com/view/1512213?utm_source=github.com&ref=github.com&) | Frederick, MD, USA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Proof | [Legal Assistant (Greenbelt, MD)](https://www.opentoworkremote.com/view/1512225?utm_source=github.com&ref=github.com&) | Greenbelt, MD | :spiral_calendar: ️2026-12-01 |
 |  :office:  MariaDB | [Senior Software Engineer - Cloud Platform Engineering   ](https://www.opentoworkremote.com/view/1492346?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Muck Rack | [Growth Marketing Specialist](https://www.opentoworkremote.com/view/1511927?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Muck Rack | [Account Executive, Mid-Market ](https://www.opentoworkremote.com/view/1511926?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  EY Greece | [Front-End Developer](https://www.opentoworkremote.com/view/1511839?utm_source=github.com&ref=github.com&) | Patras, Greece, Greece | :spiral_calendar: ️2026-12-01 |
 |  :office:  Five9 | [Manager, Sales Development ](https://www.opentoworkremote.com/view/1511509?utm_source=github.com&ref=github.com&) | Irving, TX (Hybrid) | :spiral_calendar: ️2026-12-01 |
+|  :office:  PrecisionMedicineGroup | [Art Director, Healthcare Advertising](https://www.opentoworkremote.com/view/1512211?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Precisionaq | [Art Director, Healthcare Advertising](https://www.opentoworkremote.com/view/1512205?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  MyFitnessPal | [Sr. Ad Operations Manager](https://www.opentoworkremote.com/view/1511928?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  payabl. | [Senior Backend Developer (Services) - Relocation to Cyprus](https://www.opentoworkremote.com/view/1511208?utm_source=github.com&ref=github.com&) | Remote, Germany | :spiral_calendar: ️2026-12-01 |
 |  :office:  payabl. | [Senior Backend Developer (Services) - Relocation to Cyprus](https://www.opentoworkremote.com/view/1511209?utm_source=github.com&ref=github.com&) | Remote, Netherlands | :spiral_calendar: ️2026-12-01 |
 |  :office:  payabl. | [Senior Backend Developer (Services)](https://www.opentoworkremote.com/view/1511206?utm_source=github.com&ref=github.com&) | Remote, Poland | :spiral_calendar: ️2026-12-01 |
 |  :office:  payabl. | [Senior Backend Developer (Services)](https://www.opentoworkremote.com/view/1511207?utm_source=github.com&ref=github.com&) | Remote, Portugal | :spiral_calendar: ️2026-12-01 |
 |  :office:  Yell Ltd | [New Business Sales Executive - Remote - £29k OTE £50k + per annum](https://www.opentoworkremote.com/view/1511349?utm_source=github.com&ref=github.com&) | Remote, United Kingdom | :spiral_calendar: ️2026-12-01 |
+|  :office:  PagerDuty | [Senior FP&A Manager ](https://www.opentoworkremote.com/view/1492992?utm_source=github.com&ref=github.com&) | Atlanta | :spiral_calendar: ️2026-12-01 |
+|  :office:  Prizepicks | [Business Intelligence Analyst - Game Ops](https://www.opentoworkremote.com/view/1512217?utm_source=github.com&ref=github.com&) | Atlanta, GA preferred, Remote | :spiral_calendar: ️2026-12-01 |
+|  :office:  Prizepicks | [Data Platform Engineer ](https://www.opentoworkremote.com/view/1512218?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Prizepicks | [Director, Government Affairs - California](https://www.opentoworkremote.com/view/1512220?utm_source=github.com&ref=github.com&) | Remote, California | :spiral_calendar: ️2026-12-01 |
+|  :office:  Prizepicks | [Game Operations - Trading Analyst ](https://www.opentoworkremote.com/view/1512221?utm_source=github.com&ref=github.com&) | Atlanta, GA preferred, Remote | :spiral_calendar: ️2026-12-01 |
 |  :office:  NICE | [AI Product Owner](https://www.opentoworkremote.com/view/1511959?utm_source=github.com&ref=github.com&) | Israel - Raanana | :spiral_calendar: ️2026-12-01 |
 |  :office:  saas.group | [Associate Director - Investments](https://www.opentoworkremote.com/view/1501310?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
 |  :office:  saas.group | [Marketing Manager (m/w/d) als Elternzeitvertretung](https://www.opentoworkremote.com/view/1501311?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
@@ -355,14 +716,26 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Buynomics | [Revenue Operations Manager - Systems & Automation (m/f/d)](https://www.opentoworkremote.com/view/1496651?utm_source=github.com&ref=github.com&) | Spain | :spiral_calendar: ️2026-12-01 |
 |  :office:  Buynomics | [Revenue Operations Manager - Systems & Automation (m/f/d)](https://www.opentoworkremote.com/view/1496652?utm_source=github.com&ref=github.com&) | Germany | :spiral_calendar: ️2026-12-01 |
 |  :office:  Klaviyo | [Account Executive, Large Enterprise](https://www.opentoworkremote.com/view/1511881?utm_source=github.com&ref=github.com&) | San Diego, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Robinhood | [Capital Markets Intern (Summer 2027)](https://www.opentoworkremote.com/view/1512271?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-01 |
+|  :office:  Robinhood | [Corporate and Commercial Legal Intern (Summer 2027)](https://www.opentoworkremote.com/view/1512272?utm_source=github.com&ref=github.com&) | Washington, DC | :spiral_calendar: ️2026-12-01 |
+|  :office:  Robinhood | [Corporate Treasury Operations Intern (Summer 2027)](https://www.opentoworkremote.com/view/1512275?utm_source=github.com&ref=github.com&) | New York, NY; Washington, DC | :spiral_calendar: ️2026-12-01 |
+|  :office:  Robinhood | [Corporate Systems Intern (Summer 2027)](https://www.opentoworkremote.com/view/1512274?utm_source=github.com&ref=github.com&) | Menlo Park, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  Robinhood | [Crypto Compliance Intern (Summer 2027)](https://www.opentoworkremote.com/view/1512278?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-12-01 |
 |  :office:  Chainguard | [Enterprise Account Executive ](https://www.opentoworkremote.com/view/1477461?utm_source=github.com&ref=github.com&) | India - Remote | :spiral_calendar: ️2026-12-01 |
+|  :office:  Roblox | [Distinguished Engineer, Content Platform](https://www.opentoworkremote.com/view/1512282?utm_source=github.com&ref=github.com&) | San Mateo, CA, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Roblox | [Director, Product Management, Consumer Frontend](https://www.opentoworkremote.com/view/1512281?utm_source=github.com&ref=github.com&) | San Mateo, CA, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Simpplr | [Information Security Manager](https://www.opentoworkremote.com/view/1423104?utm_source=github.com&ref=github.com&) | Gurugram, India | :spiral_calendar: ️2026-12-01 |
+|  :office:  Roblox | [Critical Harms Investigations & Incident Management Specialist](https://www.opentoworkremote.com/view/1501403?utm_source=github.com&ref=github.com&) | San Mateo, CA, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  LiveKit | [Senior Infrastructure Engineer](https://www.opentoworkremote.com/view/1511367?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Nextroll | [Principal Strategic Account Executive](https://www.opentoworkremote.com/view/1484977?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Wmg | [Engineering Manager,  Financial Operations Engineering](https://www.opentoworkremote.com/view/1512448?utm_source=github.com&ref=github.com&) | Ontario | :spiral_calendar: ️2026-12-01 |
+|  :office:  WalkMe | [Event Manager - Contract](https://www.opentoworkremote.com/view/1512446?utm_source=github.com&ref=github.com&) | Raleigh | :spiral_calendar: ️2026-12-01 |
 |  :office:  OpenX | [Sr Account Manager (Temporary)](https://www.opentoworkremote.com/view/1511619?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  NIUM | [Country Compliance Officer and MLRO - Indonesia](https://www.opentoworkremote.com/view/1511618?utm_source=github.com&ref=github.com&) | Jakarta | :spiral_calendar: ️2026-12-01 |
 |  :office:  Momsmeals | [1st Shift Quality Assurance Technician](https://www.opentoworkremote.com/view/1511615?utm_source=github.com&ref=github.com&) | Grinnell, IA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Meesho | [Assistant Manager Finance – Logistics Intelligence](https://www.opentoworkremote.com/view/1511614?utm_source=github.com&ref=github.com&) | Bangalore, Karnataka | :spiral_calendar: ️2026-12-01 |
 |  :office:  Turnitin, LLC | [Senior Manager, Support Operations - Eastern Time Zone (USA Remote)](https://www.opentoworkremote.com/view/1511816?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
+|  :office:  Warner Music Group | [Senior Software Engineer,  Financial Operations Engineering](https://www.opentoworkremote.com/view/1512120?utm_source=github.com&ref=github.com&) | Canada Only | :spiral_calendar: ️2026-12-01 |
 |  :office:  NielsenIQ | [Manager, Customer Success - Innovation Practice](https://www.opentoworkremote.com/view/1511817?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  TRM Labs | [Recruiting Coordinator (Contract)](https://www.opentoworkremote.com/view/1511805?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-12-01 |
 |  :office:  Jibble Group | [Sales Development Representative (US/CA)](https://www.opentoworkremote.com/view/1511819?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
@@ -372,6 +745,12 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  MANTECH | [DevOps Engineer](https://www.opentoworkremote.com/view/1511809?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Meowtel | [Community Specialist (Support & Social Media) - Remote](https://www.opentoworkremote.com/view/1511818?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
 |  :office:  Contra | [Copy Writer](https://www.opentoworkremote.com/view/1511823?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-12-01 |
+|  :office:  Continental | [Specialist Global Travel & Fleet Administration (German Speaker)](https://www.opentoworkremote.com/view/1512082?utm_source=github.com&ref=github.com&) | Remote in Timișoara (Romania) | :spiral_calendar: ️2026-12-01 |
+|  :office:  Kyivstar | [Personal Data Protection Risk Assessment Specialist](https://www.opentoworkremote.com/view/1512083?utm_source=github.com&ref=github.com&) | Remote in Kyiv (Ukraine) | :spiral_calendar: ️2026-12-01 |
+|  :office:  Arista Networks | [NPI Materials Manager](https://www.opentoworkremote.com/view/1512089?utm_source=github.com&ref=github.com&) | Taipei, Taiwan | :spiral_calendar: ️2026-12-01 |
+|  :office:  Arista Networks | [Software Test Engineer Network Access & Security](https://www.opentoworkremote.com/view/1512090?utm_source=github.com&ref=github.com&) | Bengaluru, India | :spiral_calendar: ️2026-12-01 |
+|  :office:  City of Moreton Bay | [Senior ERP Business Analyst](https://www.opentoworkremote.com/view/1512084?utm_source=github.com&ref=github.com&) | Remote in Brisbane (Australia) | :spiral_calendar: ️2026-12-01 |
+|  :office:  City of Moreton Bay | [Theatre Technician](https://www.opentoworkremote.com/view/1512085?utm_source=github.com&ref=github.com&) | Remote in Brisbane (Australia) | :spiral_calendar: ️2026-12-01 |
 |  :office:  TravelPal | [Account Executive & SDR Team Lead (LATAM)](https://www.opentoworkremote.com/view/1511212?utm_source=github.com&ref=github.com&) | Remote, LATAM | :spiral_calendar: ️2026-12-01 |
 |  :office:  Thales | [Business Development Representative (German - French speaking)](https://www.opentoworkremote.com/view/1511331?utm_source=github.com&ref=github.com&) | France | :spiral_calendar: ️2026-12-01 |
 |  :office:  Parsons Corporation | [Logistics Specialist - TS/SCI required](https://www.opentoworkremote.com/view/1511330?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
@@ -414,6 +793,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Replit | [Director of Strategic Finance](https://www.opentoworkremote.com/view/1511371?utm_source=github.com&ref=github.com&) | Foster City, CA | :spiral_calendar: ️2026-11-30 |
 |  :office:  Profound | [GTM Enablement Manager](https://www.opentoworkremote.com/view/1511698?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-11-30 |
 |  :office:  AECOM | [Application Support Specialist - AECOM Hunt (Remote)](https://www.opentoworkremote.com/view/1511350?utm_source=github.com&ref=github.com&) | Phoenix, AZ | :spiral_calendar: ️2026-11-30 |
+|  :office:  PingCAP | [Senior Account Executive - Korea](https://www.opentoworkremote.com/view/1512201?utm_source=github.com&ref=github.com&) | Remote - South Korea | :spiral_calendar: ️2026-12-01 |
 |  :office:  Skydropx | [DevOps Engineer](https://www.opentoworkremote.com/view/1511372?utm_source=github.com&ref=github.com&) | Argentina | :spiral_calendar: ️2026-11-30 |
 |  :office:  GoFundMe | [Corporate Affairs Intern, Summer 2027](https://www.opentoworkremote.com/view/1511547?utm_source=github.com&ref=github.com&) | San Francisco, CA | :spiral_calendar: ️2026-12-01 |
 |  :office:  Zapier | [Sr. Manager, Analytics & Strategy](https://www.opentoworkremote.com/view/1511391?utm_source=github.com&ref=github.com&) | NAMER | :spiral_calendar: ️2026-11-30 |
@@ -424,8 +804,10 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  LiveKit | [Staff Developer Advocate – Content](https://www.opentoworkremote.com/view/1511366?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Bertelsmann-Jobs | [Junior Inventory Analyst, Publishing Operations, Penguin Random House (Open to Remote)](https://www.opentoworkremote.com/view/1511353?utm_source=github.com&ref=github.com&) | New York, New York (NY) | :spiral_calendar: ️2026-11-30 |
 |  :office:  Fender | [Sander, Neck Mill](https://www.opentoworkremote.com/view/1511500?utm_source=github.com&ref=github.com&) | Corona, CA | :spiral_calendar: ️2026-12-01 |
+|  :office:  ElevenLabs | [Account Executive - Enterprise - Financial Services](https://www.opentoworkremote.com/view/1512500?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Puzzle Consulting Services | [Contract Administrator - Latam](https://www.opentoworkremote.com/view/1511394?utm_source=github.com&ref=github.com&) | Honduras | :spiral_calendar: ️2026-11-30 |
 |  :office:  EnergyHub | [FP&A Analyst](https://www.opentoworkremote.com/view/1511477?utm_source=github.com&ref=github.com&) | Brooklyn, New York | :spiral_calendar: ️2026-12-01 |
+|  :office:  Sesolabor | [Customer Success Manager](https://www.opentoworkremote.com/view/1440923?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Runpod | [Technical Program Manager](https://www.opentoworkremote.com/view/1511389?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Coinbase | [Brand Partnership Associate, Sports](https://www.opentoworkremote.com/view/1511281?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-12-01 |
 |  :office:  Halter | [Product Specialist - Agriculture USA](https://www.opentoworkremote.com/view/1511387?utm_source=github.com&ref=github.com&) | Boulder, CO | :spiral_calendar: ️2026-11-30 |
@@ -436,6 +818,8 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Monks | [シニアコピーライター](https://www.opentoworkremote.com/view/1453953?utm_source=github.com&ref=github.com&) | Tokyo | :spiral_calendar: ️2026-11-30 |
 |  :office:  Playlist | [Inbound Sales Associate - German Speaking](https://www.opentoworkremote.com/view/1511397?utm_source=github.com&ref=github.com&) | Romania | :spiral_calendar: ️2026-11-30 |
 |  :office:  Playlist | [Inbound Sales Associate](https://www.opentoworkremote.com/view/1511398?utm_source=github.com&ref=github.com&) | Romania | :spiral_calendar: ️2026-11-30 |
+|  :office:  Public | [Sr Data Scientist](https://www.opentoworkremote.com/view/1512230?utm_source=github.com&ref=github.com&) | New York, New York | :spiral_calendar: ️2026-11-30 |
+|  :office:  Roofstock | [Maintenance Technician](https://www.opentoworkremote.com/view/1512286?utm_source=github.com&ref=github.com&) | Tampa, Florida, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  MNTN | [People Operations Contractor](https://www.opentoworkremote.com/view/1511913?utm_source=github.com&ref=github.com&) | United States  | :spiral_calendar: ️2026-11-30 |
 |  :office:  Puzzle Consulting Services | [Recruiter - Remote Honduras](https://www.opentoworkremote.com/view/1511395?utm_source=github.com&ref=github.com&) | Honduras | :spiral_calendar: ️2026-11-30 |
 |  :office:  Motive | [Junior Designer](https://www.opentoworkremote.com/view/1511920?utm_source=github.com&ref=github.com&) | Denver | :spiral_calendar: ️2026-11-30 |
@@ -446,6 +830,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  MNTN | [Principal Strategist, Ad Measurement](https://www.opentoworkremote.com/view/1511914?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Cloudflare | [Business Development Representative](https://www.opentoworkremote.com/view/1511272?utm_source=github.com&ref=github.com&) | Hybrid | :spiral_calendar: ️2026-11-30 |
 |  :office:  Sanity | [Head of Solution Engineering, Presales ](https://www.opentoworkremote.com/view/1511392?utm_source=github.com&ref=github.com&) | Remote in the United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  PagerDuty | [Enterprise Account Executive (San Francisco)](https://www.opentoworkremote.com/view/1492983?utm_source=github.com&ref=github.com&) | San Francisco | :spiral_calendar: ️2026-11-30 |
 |  :office:  Preply | [Staff Product Manager - Preply Pro and Strategic Projects](https://www.opentoworkremote.com/view/1511671?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-30 |
 |  :office:  Follett Software | [Expression of Interest: Outside Sales Consultant/Account Executive ](https://www.opentoworkremote.com/view/1458954?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Preply | [Staff Product Manager, Learner Home & Preply Pro launch](https://www.opentoworkremote.com/view/1511670?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-11-30 |
@@ -479,13 +864,17 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  GuidePoint Security | [Exposure Management Engineer - Northeast region (Remote)](https://www.opentoworkremote.com/view/1511556?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Babylist | [Staff Engineer, Site Reliability](https://www.opentoworkremote.com/view/1511237?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  BlackSky | [Mechanical Engineer ](https://www.opentoworkremote.com/view/1498568?utm_source=github.com&ref=github.com&) | Tukwila, WA | :spiral_calendar: ️2026-11-30 |
+|  :office:  Setpoint | [Implementation Manager](https://www.opentoworkremote.com/view/1477559?utm_source=github.com&ref=github.com&) | Austin or New York (Hybrid) | :spiral_calendar: ️2026-11-30 |
 |  :office:  Oddball | [QA/Test Engineer](https://www.opentoworkremote.com/view/1511966?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  CookUnity | [B2B Customer Onboarding & Success Specialist ](https://www.opentoworkremote.com/view/1511303?utm_source=github.com&ref=github.com&) | Latam (Remote) | :spiral_calendar: ️2026-11-30 |
 |  :office:  Billtrust | [Solution Consultant, Payments](https://www.opentoworkremote.com/view/1496613?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Behavox | [Senior Strategic Finance Analyst (FP&A)](https://www.opentoworkremote.com/view/1511240?utm_source=github.com&ref=github.com&) | Montreal | :spiral_calendar: ️2026-11-30 |
 |  :office:  Lucky Rabbit | [Ruby On Rails Developer](https://www.opentoworkremote.com/view/1511841?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  DISCO | [GTM Platform & Process Director](https://www.opentoworkremote.com/view/1511320?utm_source=github.com&ref=github.com&) | New York City, New York | :spiral_calendar: ️2026-11-30 |
+|  :office:  Osano | [Lifecycle Marketing Specialist](https://www.opentoworkremote.com/view/1512173?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  StockX | [Software Development Engineer in Test - Buyer Experience](https://www.opentoworkremote.com/view/1512328?utm_source=github.com&ref=github.com&) | Bangalore, India | :spiral_calendar: ️2026-11-30 |
 |  :office:  Litify | [Associate Technical Architect (AI Agents)](https://www.opentoworkremote.com/view/1511897?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  SonicWall | [Principal Product Manager- SD-WAN & SASE ((SMB & Channel Solutions))](https://www.opentoworkremote.com/view/1512380?utm_source=github.com&ref=github.com&) | Bengaluru, Karnataka, India | :spiral_calendar: ️2026-11-30 |
 |  :office:  Litify | [Director of Engineering (Law Firm Software)](https://www.opentoworkremote.com/view/1511898?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Litify | [Principal Data Scientist (AI)](https://www.opentoworkremote.com/view/1511899?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Preply | [Key Account Manager (Italian and Spanish)](https://www.opentoworkremote.com/view/1511674?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-11-30 |
@@ -495,10 +884,12 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Bloomreach | [Principal Solutions Consultant](https://www.opentoworkremote.com/view/1503165?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Pallet | [Deployment Strategist (AI/ML Product)](https://www.opentoworkremote.com/view/1484989?utm_source=github.com&ref=github.com&) | San Francisco or New York City | :spiral_calendar: ️2026-11-30 |
 |  :office:  Coursera | [Account Director, K-12 Education ](https://www.opentoworkremote.com/view/1511315?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  Truelogic | [Senior Production Designer - Advertising](https://www.opentoworkremote.com/view/1512486?utm_source=github.com&ref=github.com&) | LatAm | :spiral_calendar: ️2026-11-30 |
 |  :office:  Infuse | [Customer Success Representative (Contract)](https://www.opentoworkremote.com/view/1511545?utm_source=github.com&ref=github.com&) | Panama City, Panama, Panama | :spiral_calendar: ️2026-11-30 |
 |  :office:  Haufe Group | [Support Specialist (d/m/w) Steuerkanzleien - Remote](https://www.opentoworkremote.com/view/1511355?utm_source=github.com&ref=github.com&) | Freiburg im Breisgau, Germany | :spiral_calendar: ️2026-11-30 |
 |  :office:  Aviatrix | [Principal Solutions Engineer](https://www.opentoworkremote.com/view/1511234?utm_source=github.com&ref=github.com&) | Santa Clara, CA | :spiral_calendar: ️2026-11-30 |
 |  :office:  Elite Technology | [Senior Director, Company Operations](https://www.opentoworkremote.com/view/1511476?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  Raft | [Forward Deployed Engineer](https://www.opentoworkremote.com/view/1502201?utm_source=github.com&ref=github.com&) | Huntsville, AL | :spiral_calendar: ️2026-11-30 |
 |  :office:  Carvana | [Account Administrator](https://www.opentoworkremote.com/view/1500696?utm_source=github.com&ref=github.com&) | Cicero, NY | :spiral_calendar: ️2026-11-30 |
 |  :office:  Babylist | [Forklift Operator, Night Shift](https://www.opentoworkremote.com/view/1488595?utm_source=github.com&ref=github.com&) | Commercial Point, OH | :spiral_calendar: ️2026-11-30 |
 |  :office:  Hudl | [Account Manager - High School](https://www.opentoworkremote.com/view/1480407?utm_source=github.com&ref=github.com&) | Lincoln, NE, United States | :spiral_calendar: ️2026-11-30 |
@@ -523,6 +914,8 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Fiskaly | [Technical Customer Success Manager (all genders)](https://www.opentoworkremote.com/view/1511507?utm_source=github.com&ref=github.com&) | Vienna, Vienna, Austria | :spiral_calendar: ️2026-11-30 |
 |  :office:  Muck Rack | [Social Media Manager](https://www.opentoworkremote.com/view/1492514?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Corelight | [Customer Success Manager, Federal](https://www.opentoworkremote.com/view/1511304?utm_source=github.com&ref=github.com&) | North America  | :spiral_calendar: ️2026-11-30 |
+|  :office:  Particle41 | [Lead DevOps Engineer](https://www.opentoworkremote.com/view/1481857?utm_source=github.com&ref=github.com&) | USA - Remote  | :spiral_calendar: ️2026-11-30 |
+|  :office:  Place | [Sales Discovery Representative (Brivity)](https://www.opentoworkremote.com/view/1407296?utm_source=github.com&ref=github.com&) | Bellingham, WA | :spiral_calendar: ️2026-11-30 |
 |  :office:  Preply | [Director of Product - MarTech](https://www.opentoworkremote.com/view/1511673?utm_source=github.com&ref=github.com&) | Barcelona | :spiral_calendar: ️2026-11-30 |
 |  :office:  GiveDirectly | [Senior Software Engineer (Remote)](https://www.opentoworkremote.com/view/1511543?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-30 |
 |  :office:  Forter | [Technical Support Engineer - English & Mandarin](https://www.opentoworkremote.com/view/1511534?utm_source=github.com&ref=github.com&) | Singapore - Singapore  | :spiral_calendar: ️2026-11-30 |
@@ -530,12 +923,16 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Follett Software | [Manager, Sales Development](https://www.opentoworkremote.com/view/1511533?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Carwow | [Sales & Key Account Manager (m/w/d)](https://www.opentoworkremote.com/view/1511171?utm_source=github.com&ref=github.com&) | Munich | :spiral_calendar: ️2026-11-30 |
 |  :office:  Highmetric | [Director of AI and Enterprise Architecture](https://www.opentoworkremote.com/view/1501224?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-30 |
+|  :office:  Sesolabor | [Travel Logistics Support](https://www.opentoworkremote.com/view/1406247?utm_source=github.com&ref=github.com&) | Hybrid Monterrey, MX | :spiral_calendar: ️2026-11-30 |
 |  :office:  n8n | [Low-touch Customer Success Manager (Remote - EMEA)](https://www.opentoworkremote.com/view/1511382?utm_source=github.com&ref=github.com&) | Germany | :spiral_calendar: ️2026-11-30 |
+|  :office:  SquareSpace | [Staff Software Engineer, Revenue Systems](https://www.opentoworkremote.com/view/1512327?utm_source=github.com&ref=github.com&) | New York City; Remote | :spiral_calendar: ️2026-11-30 |
 |  :office:  Moniepoint | [Branch Experience Manager - Ibadan](https://www.opentoworkremote.com/view/1511918?utm_source=github.com&ref=github.com&) | Remote, Nigeria | :spiral_calendar: ️2026-11-30 |
 |  :office:  Moniepoint | [Branch Experience Manager - Abuja](https://www.opentoworkremote.com/view/1511915?utm_source=github.com&ref=github.com&) | Remote, Nigeria | :spiral_calendar: ️2026-11-30 |
 |  :office:  Moniepoint | [Branch Experience Manager - Enugu](https://www.opentoworkremote.com/view/1511917?utm_source=github.com&ref=github.com&) | Remote, Nigeria | :spiral_calendar: ️2026-11-30 |
 |  :office:  Moniepoint | [Branch Experience Manager - Ado -Ekiti](https://www.opentoworkremote.com/view/1511916?utm_source=github.com&ref=github.com&) | Remote, Nigeria | :spiral_calendar: ️2026-11-30 |
 |  :office:  Ubisoft | [Full Stack Developer (WordPress - PHP - Angular)](https://www.opentoworkremote.com/view/1511161?utm_source=github.com&ref=github.com&) | Bucharest, Romania | :spiral_calendar: ️2026-11-30 |
+|  :office:  Pfm | [Clinical Research Associate II](https://www.opentoworkremote.com/view/1512193?utm_source=github.com&ref=github.com&) | Remote, Spain | :spiral_calendar: ️2026-11-30 |
+|  :office:  PathAI | [Senior/Staff Software Engineer, ML Ops](https://www.opentoworkremote.com/view/1483374?utm_source=github.com&ref=github.com&) | Boston, MA | :spiral_calendar: ️2026-11-30 |
 |  :office:  Celonis | [Applied AI Engineer - Technology Consultant](https://www.opentoworkremote.com/view/1490613?utm_source=github.com&ref=github.com&) | New York, US, New York | :spiral_calendar: ️2026-11-30 |
 |  :office:  Celonis | [AI and Value Transformation Consultant - Defence & Government - SC cleared](https://www.opentoworkremote.com/view/1501035?utm_source=github.com&ref=github.com&) | London, United Kingdom | :spiral_calendar: ️2026-11-30 |
 |  :office:  Celonis | [AI & Value Transformation Consultant (Supply Chain & Manufacturing)](https://www.opentoworkremote.com/view/1501037?utm_source=github.com&ref=github.com&) | London, United Kingdom | :spiral_calendar: ️2026-11-30 |
@@ -557,6 +954,12 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Labelbox | [Member of Technical Staff](https://www.opentoworkremote.com/view/1488086?utm_source=github.com&ref=github.com&) | San Francisco Bay Area | :spiral_calendar: ️2026-11-30 |
 |  :office:  Labelbox | [Senior Accounts Receivable Analyst  ](https://www.opentoworkremote.com/view/1499414?utm_source=github.com&ref=github.com&) | Remote, India | :spiral_calendar: ️2026-11-30 |
 |  :office:  Labelbox | [Frontier Data Lead](https://www.opentoworkremote.com/view/1501259?utm_source=github.com&ref=github.com&) | San Francisco Bay Area | :spiral_calendar: ️2026-11-30 |
+|  :office:  SonicWall | [Senior Director / Director of Software Engineering - Security Service Edge (SSE) & Zero Trust](https://www.opentoworkremote.com/view/1512382?utm_source=github.com&ref=github.com&) | Pune, Maharashtra, India  | :spiral_calendar: ️2026-11-30 |
+|  :office:  SonicWall | [Senior Principal Data Engineer](https://www.opentoworkremote.com/view/1512383?utm_source=github.com&ref=github.com&) | Pune, Maharashtra, India | :spiral_calendar: ️2026-11-30 |
+|  :office:  Zartis | [Product Owner](https://www.opentoworkremote.com/view/1512450?utm_source=github.com&ref=github.com&) | European Union | :spiral_calendar: ️2026-11-30 |
+|  :office:  WorkWave | [Principal Financial Analyst, FP&A](https://www.opentoworkremote.com/view/1512449?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  WalkMe | [Partner Solution Advisor](https://www.opentoworkremote.com/view/1512447?utm_source=github.com&ref=github.com&) | Tokyo | :spiral_calendar: ️2026-11-30 |
+|  :office:  Voltus | [Energy Markets Analyst](https://www.opentoworkremote.com/view/1512445?utm_source=github.com&ref=github.com&) | Remote, United States, Canada | :spiral_calendar: ️2026-11-30 |
 |  :office:  RainFocus | [Contracts Administrator](https://www.opentoworkremote.com/view/1512029?utm_source=github.com&ref=github.com&) | Lindon, UT | :spiral_calendar: ️2026-11-30 |
 |  :office:  PointClickCare | [(Canada) Customer Success Manager - Great Lakes](https://www.opentoworkremote.com/view/1512025?utm_source=github.com&ref=github.com&) | Mississauga | :spiral_calendar: ️2026-11-30 |
 |  :office:  PointClickCare | [(US) Customer Success Manager - Great Lakes](https://www.opentoworkremote.com/view/1512026?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
@@ -564,6 +967,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  GoodLeap | [Customer Care Advisor](https://www.opentoworkremote.com/view/1511348?utm_source=github.com&ref=github.com&) | West Roseville, CA | :spiral_calendar: ️2026-11-30 |
 |  :office:  Apryse | [Project Manager, Business Transformation](https://www.opentoworkremote.com/view/1511808?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Matillion | [Director, Partner Marketing Programs](https://www.opentoworkremote.com/view/1511790?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
+|  :office:  Nagarro | [Associate Principal Engineer - SAP FICO Consultant](https://www.opentoworkremote.com/view/1512121?utm_source=github.com&ref=github.com&) | Canada Only | :spiral_calendar: ️2026-11-30 |
 |  :office:  SGS | [Vice President Sales, Connectivity and Products North America](https://www.opentoworkremote.com/view/1511791?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  McGovern | [Digital Communications Associate](https://www.opentoworkremote.com/view/1511792?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-30 |
 |  :office:  Snap Dental Labs | [Dental CAD Designer - Crowns (exocad / 3Shape)](https://www.opentoworkremote.com/view/1511062?utm_source=github.com&ref=github.com&) | Europe Only | :spiral_calendar: ️2026-11-30 |
@@ -621,6 +1025,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Community Sports Partners | [Email and SMS Marketing - Sports Sales Coordinator](https://www.opentoworkremote.com/view/1511078?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-29 |
 |  :office:  Community Sports Partners | [Email & SMS Marketer](https://www.opentoworkremote.com/view/1511079?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-29 |
 |  :office:  Gympass | [Client Sales Enterprise Account Executive](https://www.opentoworkremote.com/view/1501770?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
+|  :office:  trivago | [Software Engineer - AI & Productivity Solutions](https://www.opentoworkremote.com/view/1495970?utm_source=github.com&ref=github.com&) | Düsseldorf | :spiral_calendar: ️2026-11-29 |
 |  :office:  AG Consulting Partners, Inc. | [Internal Communications Project Manager (Consultant)](https://www.opentoworkremote.com/view/1510389?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
 |  :office:  Jfrog | [Director of Product Management, AI Security](https://www.opentoworkremote.com/view/1511874?utm_source=github.com&ref=github.com&) | Tel Aviv, Israel | :spiral_calendar: ️2026-11-29 |
 |  :office:  National Vision | [Remote Optometrist ](https://www.opentoworkremote.com/view/1511641?utm_source=github.com&ref=github.com&) | Atlanta, GA | :spiral_calendar: ️2026-11-29 |
@@ -640,6 +1045,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Altisource | [Specialist, Trustee Operations](https://www.opentoworkremote.com/view/1511071?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
 |  :office:  Averna | [Test Equipment Planner (English version)](https://www.opentoworkremote.com/view/1511072?utm_source=github.com&ref=github.com&) | Canada Only | :spiral_calendar: ️2026-11-29 |
 |  :office:  Xplor | [Financial Accountant (12 Month FTC)](https://www.opentoworkremote.com/view/1511055?utm_source=github.com&ref=github.com&) | UK Only | :spiral_calendar: ️2026-11-29 |
+|  :office:  Arista Networks | [BIOS Senior/Lead Software Engineer](https://www.opentoworkremote.com/view/1512122?utm_source=github.com&ref=github.com&) | Canada Only | :spiral_calendar: ️2026-11-29 |
 |  :office:  Allara | [Telehealth FNP](https://www.opentoworkremote.com/view/1510382?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
 |  :office:  Prointegrate | [Military Operations & IHL Expert](https://www.opentoworkremote.com/view/1510383?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
 |  :office:  Playlab | [Head of Machine Learning](https://www.opentoworkremote.com/view/1510384?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
@@ -675,12 +1081,6 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  AFRY | [Erfaren energisamordnare](https://www.opentoworkremote.com/view/1511113?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-29 |
 |  :office:  blp | [Associate Project Manager](https://www.opentoworkremote.com/view/1511098?utm_source=github.com&ref=github.com&) | Munich | :spiral_calendar: ️2026-11-29 |
 |  :office:  Pure Storage | [Senior Quality Assurance Engineer - Salesforce + CPQ](https://www.opentoworkremote.com/view/1511112?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-29 |
-|  :office:  Jobgether | [Sr. Product Analyst - Agency Operating System](https://www.opentoworkremote.com/view/1511089?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-29 |
-|  :office:  Jobgether | [Enterprise Account Director - Remote (Chicago)](https://www.opentoworkremote.com/view/1511099?utm_source=github.com&ref=github.com&) | Chicago | :spiral_calendar: ️2026-11-29 |
-|  :office:  Jobgether | [Instructor de Matemática, Física y Química - Modalidad Virtual](https://www.opentoworkremote.com/view/1511101?utm_source=github.com&ref=github.com&) | Philadelphia | :spiral_calendar: ️2026-11-29 |
-|  :office:  Jobgether | [Principal Cybersecurity Expert](https://www.opentoworkremote.com/view/1511102?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
-|  :office:  Jobgether | [Digital Campaigns & Experience Manager](https://www.opentoworkremote.com/view/1511103?utm_source=github.com&ref=github.com&) | Raleigh | :spiral_calendar: ️2026-11-29 |
-|  :office:  Jobgether | [Technology Integration Lead](https://www.opentoworkremote.com/view/1511104?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
 |  :office:  Jobgether | [Enterprise Account Director](https://www.opentoworkremote.com/view/1511082?utm_source=github.com&ref=github.com&) | Indianapolis | :spiral_calendar: ️2026-11-29 |
 |  :office:  Jobgether | [Enterprise Account Director - Remote (Austin)](https://www.opentoworkremote.com/view/1511083?utm_source=github.com&ref=github.com&) | Austin | :spiral_calendar: ️2026-11-29 |
 |  :office:  Jobgether | [Instructor de Matemática, Física y Química - Modalidad Virtual](https://www.opentoworkremote.com/view/1511084?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-29 |
@@ -688,6 +1088,12 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Jobgether | [Principal Cybersecurity Expert](https://www.opentoworkremote.com/view/1511086?utm_source=github.com&ref=github.com&) | Austin | :spiral_calendar: ️2026-11-29 |
 |  :office:  Jobgether | [Clinical Informatics SME](https://www.opentoworkremote.com/view/1511087?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-29 |
 |  :office:  Jobgether | [Director, Global Strategic Partnerships (Amazon Web Service)](https://www.opentoworkremote.com/view/1511088?utm_source=github.com&ref=github.com&) | Atlanta | :spiral_calendar: ️2026-11-29 |
+|  :office:  Jobgether | [Sr. Product Analyst - Agency Operating System](https://www.opentoworkremote.com/view/1511089?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-29 |
+|  :office:  Jobgether | [Enterprise Account Director - Remote (Chicago)](https://www.opentoworkremote.com/view/1511099?utm_source=github.com&ref=github.com&) | Chicago | :spiral_calendar: ️2026-11-29 |
+|  :office:  Jobgether | [Instructor de Matemática, Física y Química - Modalidad Virtual](https://www.opentoworkremote.com/view/1511101?utm_source=github.com&ref=github.com&) | Philadelphia | :spiral_calendar: ️2026-11-29 |
+|  :office:  Jobgether | [Principal Cybersecurity Expert](https://www.opentoworkremote.com/view/1511102?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
+|  :office:  Jobgether | [Digital Campaigns & Experience Manager](https://www.opentoworkremote.com/view/1511103?utm_source=github.com&ref=github.com&) | Raleigh | :spiral_calendar: ️2026-11-29 |
+|  :office:  Jobgether | [Technology Integration Lead](https://www.opentoworkremote.com/view/1511104?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-29 |
 |  :office:  Gruve | [Customer Success Manager - Cybersecurity Services](https://www.opentoworkremote.com/view/1511100?utm_source=github.com&ref=github.com&) | Pune | :spiral_calendar: ️2026-11-29 |
 |  :office:  Talan | [Business Analyst Front Office _ taux non linéaires - H/F](https://www.opentoworkremote.com/view/1511081?utm_source=github.com&ref=github.com&) | Paris | :spiral_calendar: ️2026-11-29 |
 |  :office:  BackMarket | [Senior Product Manager - Qualification & Self-Service (Customer Care)](https://www.opentoworkremote.com/view/1511110?utm_source=github.com&ref=github.com&) | Paris | :spiral_calendar: ️2026-11-29 |
@@ -777,6 +1183,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  MariaDB | [Senior Analytics AI Platform Engineer](https://www.opentoworkremote.com/view/1508661?utm_source=github.com&ref=github.com&) | Remote -- Romania | :spiral_calendar: ️2026-11-27 |
 |  :office:  CITECH | [Développeur PHP / Laravel / Symfony – Marketplace Bancaire (H/F)](https://www.opentoworkremote.com/view/1511162?utm_source=github.com&ref=github.com&) | Strasbourg, France | :spiral_calendar: ️2026-11-27 |
 |  :office:  SupportYourApp | [(fluent English) Customer Support Consultant, fintech (remotely)](https://www.opentoworkremote.com/view/1510197?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-27 |
+|  :office:  n8n | [Group Product Manager - AI Experience](https://www.opentoworkremote.com/view/1512506?utm_source=github.com&ref=github.com&) | Germany | :spiral_calendar: ️2026-11-27 |
 |  :office:  Gradle | [Senior Engineering Manager](https://www.opentoworkremote.com/view/1510685?utm_source=github.com&ref=github.com&) | Europe | :spiral_calendar: ️2026-11-27 |
 |  :office:  Kalepa | [Strategic Partnerships Manager](https://www.opentoworkremote.com/view/1510721?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-27 |
 |  :office:  Cognition | [Regional Sales Director - Digital Native](https://www.opentoworkremote.com/view/1512059?utm_source=github.com&ref=github.com&) | Singapore | :spiral_calendar: ️2026-11-27 |
@@ -852,9 +1259,11 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Sourceability | [Purchasing Assistant, China](https://www.opentoworkremote.com/view/1493463?utm_source=github.com&ref=github.com&) | China | :spiral_calendar: ️2026-11-27 |
 |  :office:  GoDaddy | [AI Implementation Specialist - AI Engineer](https://www.opentoworkremote.com/view/1510674?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-27 |
 |  :office:  BitGo | [Data Scientist](https://www.opentoworkremote.com/view/1428213?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-27 |
+|  :office:  Sourceability | [Sales Administrator](https://www.opentoworkremote.com/view/1504927?utm_source=github.com&ref=github.com&) | Shanghai | :spiral_calendar: ️2026-11-27 |
 |  :office:  Bloomreach | [Senior/Staff Software Engineer, Data Pipeline ](https://www.opentoworkremote.com/view/1510554?utm_source=github.com&ref=github.com&) | Slovakia | :spiral_calendar: ️2026-11-27 |
 |  :office:  Bloomreach | [Senior/Staff Software Engineer, Data Pipeline ](https://www.opentoworkremote.com/view/1510555?utm_source=github.com&ref=github.com&) | Czechia | :spiral_calendar: ️2026-11-27 |
 |  :office:  Zinnia | [Product Manager (Technical) - Identity & Access Management](https://www.opentoworkremote.com/view/1495103?utm_source=github.com&ref=github.com&) | Pune, Maharashtra, India | :spiral_calendar: ️2026-11-27 |
+|  :office:  SonicWall | [Lead AI/ML Engineer – Security AI & LLMs](https://www.opentoworkremote.com/view/1493686?utm_source=github.com&ref=github.com&) | Pune, Maharashtra, India  | :spiral_calendar: ️2026-11-27 |
 |  :office:  BitGo | [Data Engineer - E3](https://www.opentoworkremote.com/view/1454467?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-27 |
 |  :office:  Digicert | [Application Security Engineer](https://www.opentoworkremote.com/view/1414306?utm_source=github.com&ref=github.com&) | Bangalore | :spiral_calendar: ️2026-11-27 |
 |  :office:  Zinnia | [FP&A Systems & Transformation Lead](https://www.opentoworkremote.com/view/1510937?utm_source=github.com&ref=github.com&) | Pune, Maharashtra, India | :spiral_calendar: ️2026-11-27 |
@@ -910,7 +1319,6 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  SigNoz | [Growth Engineer, Open Source](https://www.opentoworkremote.com/view/1510204?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-27 |
 |  :office:  AbbVie | [Coordenador(a) de Planejamento Financeiro - Allergan Aesthetics](https://www.opentoworkremote.com/view/1510200?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-27 |
 |  :office:  Bounteous | [Intermediate Java Developer](https://www.opentoworkremote.com/view/1510206?utm_source=github.com&ref=github.com&) | Montreal | :spiral_calendar: ️2026-11-27 |
-|  :office:  NaturalMotion Games | [Senior Meta Designer - Unannouced Project](https://www.opentoworkremote.com/view/1510323?utm_source=github.com&ref=github.com&) | London, UK; Remote, UK | :spiral_calendar: ️2026-11-27 |
 |  :office:  Companion Group | [Senior Tools Engineer](https://www.opentoworkremote.com/view/1510096?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-27 |
 |  :office:  Companion Group | [Graphic Designer](https://www.opentoworkremote.com/view/1510097?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-27 |
 |  :office:  Companion Group | [Video Editor](https://www.opentoworkremote.com/view/1510098?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-27 |
@@ -921,10 +1329,12 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Visiolab | [Full Cycle Sales Lead - Australia & New Zealand](https://www.opentoworkremote.com/view/1510104?utm_source=github.com&ref=github.com&) | Remote, Australia, New Zealand | :spiral_calendar: ️2026-11-27 |
 |  :office:  IMG | [Multiplatform Production Lead](https://www.opentoworkremote.com/view/1510105?utm_source=github.com&ref=github.com&) | Remote - India | :spiral_calendar: ️2026-11-27 |
 |  :office:  IMG | [Multiplatform Producer](https://www.opentoworkremote.com/view/1510106?utm_source=github.com&ref=github.com&) | Remote - India | :spiral_calendar: ️2026-11-27 |
+|  :office:  NaturalMotion Games | [Senior Meta Designer - Unannouced Project](https://www.opentoworkremote.com/view/1510323?utm_source=github.com&ref=github.com&) | London, UK; Remote, UK | :spiral_calendar: ️2026-11-27 |
 |  :office:  Appian | [Associate Solution Analyst](https://www.opentoworkremote.com/view/1510510?utm_source=github.com&ref=github.com&) | Sydney, Australia | :spiral_calendar: ️2026-11-27 |
 |  :office:  NICE | [Cloud Operations Engineer](https://www.opentoworkremote.com/view/1510756?utm_source=github.com&ref=github.com&) | India - Pune | :spiral_calendar: ️2026-11-27 |
 |  :office:  Jfrog | [Business Development Representative](https://www.opentoworkremote.com/view/1509956?utm_source=github.com&ref=github.com&) | Bengaluru | :spiral_calendar: ️2026-11-27 |
 |  :office:  Law Offices of Sabrina Li | [Paralegal Supervisor (U.S. Immigration)](https://www.opentoworkremote.com/view/1509914?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-26 |
+|  :office:  Oportun | [Member Loyalty Representative (R14387)](https://www.opentoworkremote.com/view/1512166?utm_source=github.com&ref=github.com&) | San Pablo, CA | :spiral_calendar: ️2026-11-27 |
 |  :office:  BEON.tech | [GCP Cloud Engineer](https://www.opentoworkremote.com/view/1509915?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-26 |
 |  :office:  Coupang | [[쿠팡] 광고 영업 팀장 (중소형 광고주)](https://www.opentoworkremote.com/view/1511307?utm_source=github.com&ref=github.com&) | Seoul, South Korea | :spiral_calendar: ️2026-11-27 |
 |  :office:  Hopper | [Growth Product Manager, HTS Media](https://www.opentoworkremote.com/view/1510148?utm_source=github.com&ref=github.com&) | Toronto - Remote | :spiral_calendar: ️2026-11-26 |
@@ -959,6 +1369,7 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  refurbed | [Senior AI Engineer (f/m/x)](https://www.opentoworkremote.com/view/1488805?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
 |  :office:  refurbed | [Catalogue Expert (f/m/x) - remote (12 month fixed)](https://www.opentoworkremote.com/view/1493252?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
 |  :office:  refurbed | [SEA Manager (f/m/x) - remote](https://www.opentoworkremote.com/view/1499062?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
+|  :office:  refurbed | [Senior Backend Engineer (f/m/x) - remote](https://www.opentoworkremote.com/view/1502210?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
 |  :office:  AppDirect | [Channel Sales Manager](https://www.opentoworkremote.com/view/1511144?utm_source=github.com&ref=github.com&) | Montreal, Canada | :spiral_calendar: ️2026-11-26 |
 |  :office:  We are META | [Data Engineer](https://www.opentoworkremote.com/view/1510094?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
 |  :office:  We are META | [Senior AI Engineer](https://www.opentoworkremote.com/view/1510093?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
@@ -999,417 +1410,15 @@ I would love to maintain this list up-to-date. Keep me motivated :star_struck: b
 |  :office:  Platinumlist | [Lead AI Engineer (Full-Stack)](https://www.opentoworkremote.com/view/1509703?utm_source=github.com&ref=github.com&) | Remote, India | :spiral_calendar: ️2026-11-26 |
 |  :office:  Slice | [Social Media Coordinator (Part-time)](https://www.opentoworkremote.com/view/1502260?utm_source=github.com&ref=github.com&) | Debar, Ohrid, Skopje  | :spiral_calendar: ️2026-11-26 |
 |  :office:  Slice | [Supervisor, Phone Operations](https://www.opentoworkremote.com/view/1510296?utm_source=github.com&ref=github.com&) | Debar, Prishtina | :spiral_calendar: ️2026-11-26 |
+|  :office:  Slice | [Trainer, Customer Support & Phone Teams](https://www.opentoworkremote.com/view/1512352?utm_source=github.com&ref=github.com&) | Skopje, Ohrid, Debar, Pristina | :spiral_calendar: ️2026-11-26 |
 |  :office:  Simpplr | [Senior Customer Success Manager](https://www.opentoworkremote.com/view/1499574?utm_source=github.com&ref=github.com&) | India (Remote) | :spiral_calendar: ️2026-11-26 |
 |  :office:  SimilarWeb | [Full Stack Developer - Relocation to Prague ](https://www.opentoworkremote.com/view/1510288?utm_source=github.com&ref=github.com&) | Warsaw | :spiral_calendar: ️2026-11-26 |
+|  :office:  Slice | [Customer Experience Representative - Part Time](https://www.opentoworkremote.com/view/1469311?utm_source=github.com&ref=github.com&) | Skopje | :spiral_calendar: ️2026-11-26 |
+|  :office:  Slice | [Senior Customer Experience Representative](https://www.opentoworkremote.com/view/1493632?utm_source=github.com&ref=github.com&) | Pristina | :spiral_calendar: ️2026-11-26 |
+|  :office:  Slice | [Software Developer, DevEx (Stateful Systems)](https://www.opentoworkremote.com/view/1504302?utm_source=github.com&ref=github.com&) | Remote - UK or North Macedonia | :spiral_calendar: ️2026-11-26 |
+|  :office:  Slice | [Software Developer, Services](https://www.opentoworkremote.com/view/1506591?utm_source=github.com&ref=github.com&) | United Kingdom  | :spiral_calendar: ️2026-11-26 |
 |  :office:  Slice | [Global People Operations Specialist](https://www.opentoworkremote.com/view/1510295?utm_source=github.com&ref=github.com&) | UK Remote | :spiral_calendar: ️2026-11-26 |
 |  :office:  Slice | [Talent Acquisition Partner - GTM](https://www.opentoworkremote.com/view/1510297?utm_source=github.com&ref=github.com&) | Prishtina, Kosovo | :spiral_calendar: ️2026-11-26 |
-|  :office:  Proton | [Product Engineer (Linux)](https://www.opentoworkremote.com/view/1510228?utm_source=github.com&ref=github.com&) | Barcelona; Geneva; London;  | :spiral_calendar: ️2026-11-26 |
-|  :office:  Proton | [Product Engineer (Windows)](https://www.opentoworkremote.com/view/1510229?utm_source=github.com&ref=github.com&) | Barcelona; Geneva;  | :spiral_calendar: ️2026-11-26 |
-|  :office:  Lush | [Forklift Operator - Contract](https://www.opentoworkremote.com/view/1489580?utm_source=github.com&ref=github.com&) | Toronto, Ontario | :spiral_calendar: ️2026-11-26 |
-|  :office:  Celonis | [Analytics Engineer_IC2](https://www.opentoworkremote.com/view/1510574?utm_source=github.com&ref=github.com&) | Bangalore, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  OKX | [Affiliate Business Development Manager, CIS](https://www.opentoworkremote.com/view/1463247?utm_source=github.com&ref=github.com&) | Ukraine (Remote) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Intercom | [AI Infrastructure Engineer](https://www.opentoworkremote.com/view/1489546?utm_source=github.com&ref=github.com&) | London, England | :spiral_calendar: ️2026-11-26 |
-|  :office:  Power Digital | [CPG Paid Advertising Strategist, Client Experience](https://www.opentoworkremote.com/view/1500093?utm_source=github.com&ref=github.com&) | Remote - Colombia | :spiral_calendar: ️2026-11-26 |
-|  :office:  Luno | [Head of Privacy](https://www.opentoworkremote.com/view/1509983?utm_source=github.com&ref=github.com&) | Cape Town & Johannesburg | :spiral_calendar: ️2026-11-26 |
-|  :office:  Mejuri | [Integrated Marketing Manager- 12 Months](https://www.opentoworkremote.com/view/1509997?utm_source=github.com&ref=github.com&) | Toronto | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gympass | [CX Agent Analyt  - Vaga Afirmativa para Pessoas com Deficiência](https://www.opentoworkremote.com/view/1510701?utm_source=github.com&ref=github.com&) | Brazil (São Paulo - Hybrid) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gympass | [Analista de Suporte ao Cliente (CX)  - Vaga Afirmativa para Pessoas com Deficiência](https://www.opentoworkremote.com/view/1501766?utm_source=github.com&ref=github.com&) | Brazil (São Paulo - Hybrid) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gympass | [Analista de Experiência do Cliente  - Vaga Afirmativa para Pessoas com Deficiência](https://www.opentoworkremote.com/view/1501765?utm_source=github.com&ref=github.com&) | Brazil (Remote) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gympass | [Analista de Atendimento ao Cliente  - Vaga Afirmativa para Pessoas com Deficiência](https://www.opentoworkremote.com/view/1491789?utm_source=github.com&ref=github.com&) | Brazil (São Paulo - Hybrid) | :spiral_calendar: ️2026-11-26 |
-|  :office:  GuidePoint Security | [Cloud Security Engineer - Mid-Atlantic region (Remote)](https://www.opentoworkremote.com/view/1511553?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  SumUp | [Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti](https://www.opentoworkremote.com/view/1510466?utm_source=github.com&ref=github.com&) | Lucca, Italy | :spiral_calendar: ️2026-11-26 |
-|  :office:  SumUp | [Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti](https://www.opentoworkremote.com/view/1510467?utm_source=github.com&ref=github.com&) | Pisa, Italy | :spiral_calendar: ️2026-11-26 |
-|  :office:  Wavemm1 | [Account Supervisor](https://www.opentoworkremote.com/view/1510921?utm_source=github.com&ref=github.com&) | Banjul, The Gambia | :spiral_calendar: ️2026-11-26 |
-|  :office:  Monzo | [Creator Marketing Executive](https://www.opentoworkremote.com/view/1510014?utm_source=github.com&ref=github.com&) | Cardiff, London or Remote (UK) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Wonderful | [Site CTO](https://www.opentoworkremote.com/view/1511167?utm_source=github.com&ref=github.com&) | Denmark | :spiral_calendar: ️2026-11-26 |
-|  :office:  InMobi | [Lead - Deal desk, Global Revenue Services](https://www.opentoworkremote.com/view/1509940?utm_source=github.com&ref=github.com&) | Bangalore | :spiral_calendar: ️2026-11-26 |
-|  :office:  Proton | [DevOps Engineer ](https://www.opentoworkremote.com/view/1493137?utm_source=github.com&ref=github.com&) | Paris;Geneva;Barcelona | :spiral_calendar: ️2026-11-26 |
-|  :office:  Proton | [DevOps Engineer - Platform ](https://www.opentoworkremote.com/view/1510223?utm_source=github.com&ref=github.com&) | Paris;Geneva;Barcelona | :spiral_calendar: ️2026-11-26 |
-|  :office:  Jfrog | [Director of Product Marketing, Governance](https://www.opentoworkremote.com/view/1510719?utm_source=github.com&ref=github.com&) | Tel Aviv/ Netanya, Israel | :spiral_calendar: ️2026-11-26 |
-|  :office:  66degrees | [GWS Deployment Lead](https://www.opentoworkremote.com/view/1511134?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-26 |
-|  :office:  Moniepoint | [Branch Experience Manager - Kaduna](https://www.opentoworkremote.com/view/1510010?utm_source=github.com&ref=github.com&) | Kaduna, Nigeria | :spiral_calendar: ️2026-11-26 |
-|  :office:  Grupo QuintoAndar | [Especialista de Tesouraria](https://www.opentoworkremote.com/view/1510231?utm_source=github.com&ref=github.com&) | São Paulo, São Paulo, Brazil | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gympass | [Client Success Executive (m/f/d)](https://www.opentoworkremote.com/view/1510699?utm_source=github.com&ref=github.com&) | Germany (Berlin- Hybrid) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Logos | [DevOps Engineer (DST)](https://www.opentoworkremote.com/view/1496919?utm_source=github.com&ref=github.com&) | Remote (Worldwide) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Lastpass | [Senior Frontend Engineer](https://www.opentoworkremote.com/view/1509965?utm_source=github.com&ref=github.com&) | Remote - Portugal | :spiral_calendar: ️2026-11-26 |
-|  :office:  Lastpass | [Senior Frontend Engineer](https://www.opentoworkremote.com/view/1509964?utm_source=github.com&ref=github.com&) | Remote - Hungary | :spiral_calendar: ️2026-11-26 |
-|  :office:  InMobi | [Senior Associate - Deal Desk](https://www.opentoworkremote.com/view/1510716?utm_source=github.com&ref=github.com&) | Bangalore | :spiral_calendar: ️2026-11-26 |
-|  :office:  Klaviyo | [Commercial Account Executive, France](https://www.opentoworkremote.com/view/1511882?utm_source=github.com&ref=github.com&) | Dublin, IE | :spiral_calendar: ️2026-11-26 |
-|  :office:  Klaviyo | [Commercial Account Executive - DACH](https://www.opentoworkremote.com/view/1509960?utm_source=github.com&ref=github.com&) | Dublin, IE | :spiral_calendar: ️2026-11-26 |
-|  :office:  xDesign | [PMO / Delivery Manager Support](https://www.opentoworkremote.com/view/1510471?utm_source=github.com&ref=github.com&) | Bulgaria; Kosovo | :spiral_calendar: ️2026-11-26 |
-|  :office:  DoiT | [Associate Forward Deployed Engineer - Delivery ](https://www.opentoworkremote.com/view/1510618?utm_source=github.com&ref=github.com&) | Remote Israel | :spiral_calendar: ️2026-11-26 |
-|  :office:  GoDaddy | [DevFest 2027 Senior Software Engineer](https://www.opentoworkremote.com/view/1510676?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-26 |
-|  :office:  GoDaddy | [DevFest 2027 Senior FullStack Software Engineer](https://www.opentoworkremote.com/view/1510675?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-26 |
-|  :office:  Anaplan | [Associate Support Analyst - Level 3 Support](https://www.opentoworkremote.com/view/1511139?utm_source=github.com&ref=github.com&) | Sydney, Australia | :spiral_calendar: ️2026-11-26 |
-|  :office:  HiringCafe | [Founding Backend / Infra Engineer](https://www.opentoworkremote.com/view/1509888?utm_source=github.com&ref=github.com&) | Cupertino | :spiral_calendar: ️2026-11-26 |
-|  :office:  Feedzai | [Engineering Manager - Risk Experience ](https://www.opentoworkremote.com/view/1510648?utm_source=github.com&ref=github.com&) | Portugal | :spiral_calendar: ️2026-11-26 |
-|  :office:  Emplifi | [SVP Sales - North America](https://www.opentoworkremote.com/view/1481766?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Nearform | [Senior Data Engineer ](https://www.opentoworkremote.com/view/1355812?utm_source=github.com&ref=github.com&) | Italy | :spiral_calendar: ️2026-11-26 |
-|  :office:  Zinnia | [Senior Product Manager (Technical) - Case Management](https://www.opentoworkremote.com/view/1495108?utm_source=github.com&ref=github.com&) | Noida, Uttar Pradesh, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  Sentinellabs | [Deployment Customer Success Manager (Implementation Success Specialist)](https://www.opentoworkremote.com/view/1510788?utm_source=github.com&ref=github.com&) | Czech Republic | :spiral_calendar: ️2026-11-26 |
-|  :office:  Ivanti | [Site Reliability Engineer](https://www.opentoworkremote.com/view/1500138?utm_source=github.com&ref=github.com&) | Hyderabad, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  Ivanti | [Site Reliability Engineer (Night Shift, 1:30am to 10:30am IST)](https://www.opentoworkremote.com/view/1510496?utm_source=github.com&ref=github.com&) | Hyderabad, India - Remote | :spiral_calendar: ️2026-11-26 |
-|  :office:  Flohealth | [Office Administrator](https://www.opentoworkremote.com/view/1510433?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-26 |
-|  :office:  SumUp | [Backend Engineer - Cards](https://www.opentoworkremote.com/view/1511128?utm_source=github.com&ref=github.com&) | Berlin, Germany | :spiral_calendar: ️2026-11-26 |
-|  :office:  Jfrog | [Director of Product Marketing, Governance](https://www.opentoworkremote.com/view/1510720?utm_source=github.com&ref=github.com&) | London, UK | :spiral_calendar: ️2026-11-26 |
-|  :office:  Collibra | [VP, Product Marketing & Executive Thought Leadership](https://www.opentoworkremote.com/view/1511300?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  FourKites | [Intern - Community & Documentation ](https://www.opentoworkremote.com/view/1509790?utm_source=github.com&ref=github.com&) | Chennai | :spiral_calendar: ️2026-11-26 |
-|  :office:  FourKites | [Senior Data Scientist](https://www.opentoworkremote.com/view/1498804?utm_source=github.com&ref=github.com&) | Chennai or Remote, India  | :spiral_calendar: ️2026-11-26 |
-|  :office:  Awin | [Marketing Assistant](https://www.opentoworkremote.com/view/1510519?utm_source=github.com&ref=github.com&) | Iași, Iași, Romania | :spiral_calendar: ️2026-11-26 |
-|  :office:  AvePoint | [Customer Lifecycle Marketing Manager](https://www.opentoworkremote.com/view/1510518?utm_source=github.com&ref=github.com&) | London, United Kingdom | :spiral_calendar: ️2026-11-26 |
-|  :office:  2K | [Associate Feature Lead](https://www.opentoworkremote.com/view/1510483?utm_source=github.com&ref=github.com&) | Chengdu, Sichuan, China | :spiral_calendar: ️2026-11-26 |
-|  :office:  Spektrum | [CIS Architect](https://www.opentoworkremote.com/view/1510801?utm_source=github.com&ref=github.com&) | Norfolk, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  OKX | [Assistant VIP Relationship Manager ](https://www.opentoworkremote.com/view/1510057?utm_source=github.com&ref=github.com&) | Poland (Remote) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Axonius | [Senior Product Security Architect](https://www.opentoworkremote.com/view/1510425?utm_source=github.com&ref=github.com&) | Tel Aviv, Israel | :spiral_calendar: ️2026-11-26 |
-|  :office:  TypeSafe AI | [Founding Account Executive](https://www.opentoworkremote.com/view/1509887?utm_source=github.com&ref=github.com&) | San Francisco Office | :spiral_calendar: ️2026-11-26 |
-|  :office:  OKX | [ Business Development Manager (Romania)](https://www.opentoworkremote.com/view/1510058?utm_source=github.com&ref=github.com&) | Bucharest, Bucharest, Romania | :spiral_calendar: ️2026-11-26 |
-|  :office:  Coursera | [Account Lead - C4X](https://www.opentoworkremote.com/view/1510607?utm_source=github.com&ref=github.com&) | Singapore | :spiral_calendar: ️2026-11-26 |
-|  :office:  66degrees | [Associate Cloud Architect](https://www.opentoworkremote.com/view/1510494?utm_source=github.com&ref=github.com&) | Bengaluru, Pune | :spiral_calendar: ️2026-11-26 |
-|  :office:  OpenRouter | [Scaled Partner Development Manager, Provider Acceleration](https://www.opentoworkremote.com/view/1509884?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Decagon | [IT Engineer](https://www.opentoworkremote.com/view/1509886?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-26 |
-|  :office:  Plata Card | [Agente de Cobranza Telefónica con experiencia ](https://www.opentoworkremote.com/view/1488788?utm_source=github.com&ref=github.com&) | Mexico | :spiral_calendar: ️2026-11-26 |
-|  :office:  National Vision | [Remote Optometrist ](https://www.opentoworkremote.com/view/1511642?utm_source=github.com&ref=github.com&) | Stratford, CT | :spiral_calendar: ️2026-11-26 |
-|  :office:  Nextiva | [XBert AI Customer Implementation Specialist](https://www.opentoworkremote.com/view/1510041?utm_source=github.com&ref=github.com&) | Scottsdale, Onsite | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Design Implementation Consultant (AP)](https://www.opentoworkremote.com/view/1482719?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Deal Desk Analyst](https://www.opentoworkremote.com/view/1475101?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Agent Product Builder](https://www.opentoworkremote.com/view/1479043?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Delivery Director ](https://www.opentoworkremote.com/view/1511564?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Analyst – Strategic Alliances](https://www.opentoworkremote.com/view/1476772?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Agent Developer Test III](https://www.opentoworkremote.com/view/1464023?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  HighRadius | [Associate Architect - Site Reliability](https://www.opentoworkremote.com/view/1480093?utm_source=github.com&ref=github.com&) | Hyderabad, Telangana, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  CI&T | [[29753] - Tableau Specialist - Contract UK](https://www.opentoworkremote.com/view/1510968?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-26 |
-|  :office:  Zeta | [Intern](https://www.opentoworkremote.com/view/1510990?utm_source=github.com&ref=github.com&) | Bangalore - WF | :spiral_calendar: ️2026-11-26 |
-|  :office:  Vendavo | [Lead Software Engineer (.NET), iCPQ](https://www.opentoworkremote.com/view/1510330?utm_source=github.com&ref=github.com&) | Hyderabad, IN | :spiral_calendar: ️2026-11-26 |
-|  :office:  Vendavo | [Principal Automation QA Engineer](https://www.opentoworkremote.com/view/1510332?utm_source=github.com&ref=github.com&) | Bengaluru, IN | :spiral_calendar: ️2026-11-26 |
-|  :office:  Vendavo | [Senior Software Engineer (.NET), Pricepoint](https://www.opentoworkremote.com/view/1510333?utm_source=github.com&ref=github.com&) | Hyderabad, IN | :spiral_calendar: ️2026-11-26 |
-|  :office:  Vendavo | [Technical Support Engineer II – Channel Data Management (CDM)](https://www.opentoworkremote.com/view/1510335?utm_source=github.com&ref=github.com&) | Hyderabad, IN | :spiral_calendar: ️2026-11-26 |
-|  :office:  Saviynt | [Commercial Legal Counsel](https://www.opentoworkremote.com/view/1510125?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-26 |
-|  :office:  SAIT | [Educational Laboratory Technologist lll (Aviation)](https://www.opentoworkremote.com/view/1510123?utm_source=github.com&ref=github.com&) | Calgary, AB | :spiral_calendar: ️2026-11-26 |
-|  :office:  SAIT | [Administrative Assistant I](https://www.opentoworkremote.com/view/1510989?utm_source=github.com&ref=github.com&) | Calgary, AB | :spiral_calendar: ️2026-11-26 |
-|  :office:  NIUM | [Database Administrator](https://www.opentoworkremote.com/view/1510985?utm_source=github.com&ref=github.com&) | Malta | :spiral_calendar: ️2026-11-26 |
-|  :office:  NIUM | [DevOps Engineer](https://www.opentoworkremote.com/view/1510986?utm_source=github.com&ref=github.com&) | Malta | :spiral_calendar: ️2026-11-26 |
-|  :office:  NIUM | [Data Engineer II](https://www.opentoworkremote.com/view/1509868?utm_source=github.com&ref=github.com&) | Mumbai | :spiral_calendar: ️2026-11-26 |
-|  :office:  Mulberry | [Concession Leader](https://www.opentoworkremote.com/view/1509866?utm_source=github.com&ref=github.com&) | Selfridges, Birmingham | :spiral_calendar: ️2026-11-26 |
-|  :office:  Mable | [Risk and Compliance Manager](https://www.opentoworkremote.com/view/1509862?utm_source=github.com&ref=github.com&) | Brisbane | :spiral_calendar: ️2026-11-26 |
-|  :office:  FamPay | [Backend Engineering Intern](https://www.opentoworkremote.com/view/1510975?utm_source=github.com&ref=github.com&) | Bengaluru | :spiral_calendar: ️2026-11-26 |
-|  :office:  Dnb | [Account Director, Public Sector - m/f/d (R-20125)](https://www.opentoworkremote.com/view/1510973?utm_source=github.com&ref=github.com&) | Frankfurt - Germany | :spiral_calendar: ️2026-11-26 |
-|  :office:  TTEC Digital | [Senior Principal Architect](https://www.opentoworkremote.com/view/1511068?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Matillion | [Senior Pricing & Analytics Manager](https://www.opentoworkremote.com/view/1511058?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Dun & Bradstreet | [Pursuit & Channel Operations Manager (R-20201)](https://www.opentoworkremote.com/view/1511059?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Protective Life | [Reinsurance Accountant II - Specialty P&C](https://www.opentoworkremote.com/view/1511060?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Massive Rocket | [Recruiter](https://www.opentoworkremote.com/view/1511061?utm_source=github.com&ref=github.com&) | UK Only | :spiral_calendar: ️2026-11-26 |
-|  :office:  Welo Data | [Brazilian Subject Matter Expert in Fashion & Style](https://www.opentoworkremote.com/view/1511041?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Silverback Strategies | [Senior Motion & Graphic Designer (Remote)](https://www.opentoworkremote.com/view/1510191?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Brillio | [Project Manager - R01573664](https://www.opentoworkremote.com/view/1510196?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Bybit | [VIP Relationship Manager, Italy](https://www.opentoworkremote.com/view/1509692?utm_source=github.com&ref=github.com&) | Europe Only | :spiral_calendar: ️2026-11-26 |
-|  :office:  Abnormal | [Software Engineer I - Backend](https://www.opentoworkremote.com/view/1509697?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-11-26 |
-|  :office:  Everpure | [Global Account Manager, Strategic Accounts (Nordics)](https://www.opentoworkremote.com/view/1511042?utm_source=github.com&ref=github.com&) | Europe Only | :spiral_calendar: ️2026-11-26 |
-|  :office:  N4 Studio | [Senior Webflow Project Manager (Contract)](https://www.opentoworkremote.com/view/1509693?utm_source=github.com&ref=github.com&) | Canada Only | :spiral_calendar: ️2026-11-26 |
-|  :office:  Volga Partners | [Transcriptionist Reviewer - Telugu (Freelance)](https://www.opentoworkremote.com/view/1509698?utm_source=github.com&ref=github.com&) | Asia Only | :spiral_calendar: ️2026-11-26 |
-|  :office:  CONCEPT SERVICES, LTD | [Account Manager - Fully Remote](https://www.opentoworkremote.com/view/1511043?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Yodo1 | [Office Administrator & Team Engagement Coordinator](https://www.opentoworkremote.com/view/1510133?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  Yodo1 | [Art Manager (Creative Services)](https://www.opentoworkremote.com/view/1510134?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  SafetyWing | [Head of Strategic Finance](https://www.opentoworkremote.com/view/1509881?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  Grant Thornton Belgium | [Accountancy & Business Advisory Supervisor](https://www.opentoworkremote.com/view/1510381?utm_source=github.com&ref=github.com&) | Remote in Brussels (Belgium) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Fidelity International | [Manager - Business Analyst](https://www.opentoworkremote.com/view/1510369?utm_source=github.com&ref=github.com&) | Gurgaon, Bengaluru, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  CERN | [Senior Fundraising Officer - Strategic Philanthropy](https://www.opentoworkremote.com/view/1510372?utm_source=github.com&ref=github.com&) | Geneva, Switzerland | :spiral_calendar: ️2026-11-26 |
-|  :office:  CERN | [Applied Physicist - ATLAS Tier-0 Operations and Coordination](https://www.opentoworkremote.com/view/1510373?utm_source=github.com&ref=github.com&) | Remote in Geneva (Switzerland) | :spiral_calendar: ️2026-11-26 |
-|  :office:  CERN | [Lead Full-Stack Software Engineer (Glance Project)](https://www.opentoworkremote.com/view/1510374?utm_source=github.com&ref=github.com&) | Geneva, Switzerland | :spiral_calendar: ️2026-11-26 |
-|  :office:  University of Cambridge | [Senior Software Engineer](https://www.opentoworkremote.com/view/1510375?utm_source=github.com&ref=github.com&) | Remote in United Kingdom | :spiral_calendar: ️2026-11-26 |
-|  :office:  Imagemaker | [Desarrollador Oracle Co](https://www.opentoworkremote.com/view/1509917?utm_source=github.com&ref=github.com&) | Remote, LATAM | :spiral_calendar: ️2026-11-26 |
-|  :office:  Agilent Technologies | [Account Manager](https://www.opentoworkremote.com/view/1509823?utm_source=github.com&ref=github.com&) | China | :spiral_calendar: ️2026-11-26 |
-|  :office:  Wurl, LLC | [Senior Software Engineer, Ad Platform](https://www.opentoworkremote.com/view/1509828?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Care Access | [Senior Associate, Strategic Finance](https://www.opentoworkremote.com/view/1509822?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  wex | [Sr. Accounts Receivable Specialist](https://www.opentoworkremote.com/view/1509832?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Nordic Global | [HB Senior Application Advisor](https://www.opentoworkremote.com/view/1509829?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Engineered Intelligence Inc. | [Full-Stack Software Developer, Senior/Intermediate (multiple roles) (hybrid, mul](https://www.opentoworkremote.com/view/1509824?utm_source=github.com&ref=github.com&) | Canada | :spiral_calendar: ️2026-11-26 |
-|  :office:  Infovista | [Account Director (Network Testing & Planning)](https://www.opentoworkremote.com/view/1509831?utm_source=github.com&ref=github.com&) | Ireland | :spiral_calendar: ️2026-11-26 |
-|  :office:  Datavail | [Senior Technical Specialist](https://www.opentoworkremote.com/view/1509821?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-26 |
-|  :office:  Fortive | [Regulatory Affairs & Quality Assurance Specialist, MEA](https://www.opentoworkremote.com/view/1509826?utm_source=github.com&ref=github.com&) | Portugal | :spiral_calendar: ️2026-11-26 |
-|  :office:  Wade Trim | [Senior Electrical Engineer Substation Protection and Control](https://www.opentoworkremote.com/view/1509827?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Eminence Core Solutions LLP | [Freelance Social Media Expert](https://www.opentoworkremote.com/view/1509837?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-26 |
-|  :office:  Everway | [Customer Experience Manager (Renewals)](https://www.opentoworkremote.com/view/1509830?utm_source=github.com&ref=github.com&) | United Kingdom | :spiral_calendar: ️2026-11-26 |
-|  :office:  Devoted Health | [Community Guide: Case Manager](https://www.opentoworkremote.com/view/1509825?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  PeteHealth | [MSK Teletherapy Physical Therapist / PTA — New Bern, NC](https://www.opentoworkremote.com/view/1509834?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  QIMA | [Quality Control Inspector (Part time / Freelance)](https://www.opentoworkremote.com/view/1509930?utm_source=github.com&ref=github.com&) | Samsun | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Supply Chain Co-Founder / CTO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509933?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Fintech Co-Founder / COO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509934?utm_source=github.com&ref=github.com&) | Des Moines | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Fintech Co-Founder / CEO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509935?utm_source=github.com&ref=github.com&) | Remote, Europe, Americas | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Fintech Co-Founder / CTO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509936?utm_source=github.com&ref=github.com&) | Europe | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Renewable Energy Co-Founder / CEO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509918?utm_source=github.com&ref=github.com&) | Remote, Europe, Americas | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Logistics Co-Founder / CEO (100% remote) (m/f/d)](https://www.opentoworkremote.com/view/1509919?utm_source=github.com&ref=github.com&) | Memphis | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [HealthTech Co-Founder / COO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509922?utm_source=github.com&ref=github.com&) | New Haven | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Fintech Co-Founder / CTO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509923?utm_source=github.com&ref=github.com&) | Stockholm | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Fintech Co-Founder / COO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509924?utm_source=github.com&ref=github.com&) | Richmond | :spiral_calendar: ️2026-11-26 |
-|  :office:  EWOR | [Fintech Co-Founder / CEO (100 % remote) (m/f/d)](https://www.opentoworkremote.com/view/1509925?utm_source=github.com&ref=github.com&) | Remote, Europe, Americas | :spiral_calendar: ️2026-11-26 |
-|  :office:  Flock | [Broker Development Manager](https://www.opentoworkremote.com/view/1509921?utm_source=github.com&ref=github.com&) | Leeds | :spiral_calendar: ️2026-11-26 |
-|  :office:  Talan | [Développeur Confirmé Full Stack Java Angular / React (F/H) - CDI - Niort](https://www.opentoworkremote.com/view/1509931?utm_source=github.com&ref=github.com&) | Niort | :spiral_calendar: ️2026-11-26 |
-|  :office:  Talan | [Stage de fin d'études - Administrateur Systèmes SAP & Technologies Émergentes (H/F)](https://www.opentoworkremote.com/view/1509932?utm_source=github.com&ref=github.com&) | Toulouse | :spiral_calendar: ️2026-11-26 |
-|  :office:  Jacobs Douwe Egberts | [Maintenance Engineer](https://www.opentoworkremote.com/view/1509927?utm_source=github.com&ref=github.com&) | Netherlands | :spiral_calendar: ️2026-11-26 |
-|  :office:  Devoteam | [Azure Cloud Engineer](https://www.opentoworkremote.com/view/1509929?utm_source=github.com&ref=github.com&) | Remote, Belgium | :spiral_calendar: ️2026-11-26 |
-|  :office:  Version1 | [ServiceNow Developer](https://www.opentoworkremote.com/view/1509928?utm_source=github.com&ref=github.com&) | Bengaluru | :spiral_calendar: ️2026-11-26 |
-|  :office:  Everience | [Responsable d'Agence - Expérience en ESN obligatoire (H/F)](https://www.opentoworkremote.com/view/1509926?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  Coupa Software | [Sr Director, AI & Data Platform (15+ Years) - 11980](https://www.opentoworkremote.com/view/1509920?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  League One Volleyball | [Social & YouTube Match Editor](https://www.opentoworkremote.com/view/1509838?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  League One Volleyball | [Fan Experience Coordinator (Temporary)](https://www.opentoworkremote.com/view/1509839?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Spectrum Life | [Bid Writer](https://www.opentoworkremote.com/view/1509840?utm_source=github.com&ref=github.com&) | Remote - UK | :spiral_calendar: ️2026-11-26 |
-|  :office:  Thrill Labs | [Engineering Manager](https://www.opentoworkremote.com/view/1509841?utm_source=github.com&ref=github.com&) | Remote from EU | :spiral_calendar: ️2026-11-26 |
-|  :office:  Thrill Labs | [Senior Front End Engineer](https://www.opentoworkremote.com/view/1509842?utm_source=github.com&ref=github.com&) | Remote from EU | :spiral_calendar: ️2026-11-26 |
-|  :office:  Truemed | [Senior AI Engineer](https://www.opentoworkremote.com/view/1509843?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  Scoreplay | [Senior Product Manager](https://www.opentoworkremote.com/view/1509844?utm_source=github.com&ref=github.com&) | Western Europe - Remote | :spiral_calendar: ️2026-11-26 |
-|  :office:  Scoreplay | [Senior Account Executive](https://www.opentoworkremote.com/view/1509845?utm_source=github.com&ref=github.com&) | US - NYC office (or remote) | :spiral_calendar: ️2026-11-26 |
-|  :office:  Arketa | [Sales Development Representative](https://www.opentoworkremote.com/view/1509846?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Arketa | [Controller](https://www.opentoworkremote.com/view/1509847?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  HyperHug | [Senior VFX Artist](https://www.opentoworkremote.com/view/1509848?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-26 |
-|  :office:  Improbable | [General Application](https://www.opentoworkremote.com/view/1509849?utm_source=github.com&ref=github.com&) | Remote - International | :spiral_calendar: ️2026-11-26 |
-|  :office:  Wheel | [Senior Product Manager](https://www.opentoworkremote.com/view/1509850?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gamechanger | [Staff Data Engineer](https://www.opentoworkremote.com/view/1509851?utm_source=github.com&ref=github.com&) | GameChanger Remote - US | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gamechanger | [Staff Software Engineer](https://www.opentoworkremote.com/view/1509852?utm_source=github.com&ref=github.com&) | GameChanger Remote - US | :spiral_calendar: ️2026-11-26 |
-|  :office:  Gamechanger | [Principal Software Engineer](https://www.opentoworkremote.com/view/1509853?utm_source=github.com&ref=github.com&) | GameChanger Remote - US | :spiral_calendar: ️2026-11-26 |
-|  :office:  Practice Better | [Customer Onboarding Manager](https://www.opentoworkremote.com/view/1510107?utm_source=github.com&ref=github.com&) | Remote - Canada | :spiral_calendar: ️2026-11-26 |
-|  :office:  AlayaCare | [Professional Services Consultant (U.S. Skilled Care)](https://www.opentoworkremote.com/view/1510108?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Practice Better | [Senior Full Stack Developer](https://www.opentoworkremote.com/view/1510109?utm_source=github.com&ref=github.com&) | Remote - Canada | :spiral_calendar: ️2026-11-26 |
-|  :office:  Rush Street Interactive | [Product Manager, Casino](https://www.opentoworkremote.com/view/1510110?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Rush Street Interactive | [Digital Media Specialist](https://www.opentoworkremote.com/view/1510111?utm_source=github.com&ref=github.com&) | Canada - Remote | :spiral_calendar: ️2026-11-26 |
-|  :office:  Rush Street Interactive | [Senior Software Engineer, Services](https://www.opentoworkremote.com/view/1510112?utm_source=github.com&ref=github.com&) | Canada - Remote | :spiral_calendar: ️2026-11-26 |
-|  :office:  Rush Street Interactive | [Data Platform Enablement Lead](https://www.opentoworkremote.com/view/1510113?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Rush Street Interactive | [Digital Media Specialist](https://www.opentoworkremote.com/view/1510114?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Stack Builders | [Remote Contractor - Senior Full-Stack TypeScript Developer](https://www.opentoworkremote.com/view/1509712?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  Runpod | [Software Engineer (Full-Stack) - Multiple Levels ](https://www.opentoworkremote.com/view/1509890?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  dunnhumby | [Instructional Designer](https://www.opentoworkremote.com/view/1509740?utm_source=github.com&ref=github.com&) | Gurgaon | :spiral_calendar: ️2026-11-26 |
-|  :office:  Hark | [Business Development, Manager](https://www.opentoworkremote.com/view/1511122?utm_source=github.com&ref=github.com&) | San Jose  | :spiral_calendar: ️2026-11-26 |
-|  :office:  Localcoin | [Director of Engineering, Innovations](https://www.opentoworkremote.com/view/1509798?utm_source=github.com&ref=github.com&) | Canada | :spiral_calendar: ️2026-11-26 |
-|  :office:  Cohere | [Payroll Analyst](https://www.opentoworkremote.com/view/1511174?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Blue View Builder | [Senior Estimator](https://www.opentoworkremote.com/view/1509713?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  Rehire | [Multimedia Designer – (El Salvador)](https://www.opentoworkremote.com/view/1510353?utm_source=github.com&ref=github.com&) | El Salvador | :spiral_calendar: ️2026-11-25 |
-|  :office:  Supabase | [Engineering Productivity Engineer](https://www.opentoworkremote.com/view/1510149?utm_source=github.com&ref=github.com&) | Remote, Global | :spiral_calendar: ️2026-11-25 |
-|  :office:  XBOW | [Product Marketing Lead](https://www.opentoworkremote.com/view/1509896?utm_source=github.com&ref=github.com&) | US remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  The Mobile-First Company | [Senior/Staff Mobile Engineer ](https://www.opentoworkremote.com/view/1509882?utm_source=github.com&ref=github.com&) | Buenos Aires | :spiral_calendar: ️2026-11-25 |
-|  :office:  OKX | [Controls & Governance Manager - OKX SG](https://www.opentoworkremote.com/view/1510762?utm_source=github.com&ref=github.com&) | Singapore, Singapore | :spiral_calendar: ️2026-11-26 |
-|  :office:  The Mobile-First Company | [Fullstack Engineer ](https://www.opentoworkremote.com/view/1509883?utm_source=github.com&ref=github.com&) | Buenos Aires | :spiral_calendar: ️2026-11-25 |
-|  :office:  Ahrefs | [Accountant](https://www.opentoworkremote.com/view/1481650?utm_source=github.com&ref=github.com&) | Singapore | :spiral_calendar: ️2026-11-26 |
-|  :office:  Hauler Hero | [Senior DevSecOps Engineer](https://www.opentoworkremote.com/view/1509897?utm_source=github.com&ref=github.com&) | Eastern Europe | :spiral_calendar: ️2026-11-25 |
-|  :office:  Aleph | [Senior Performance Marketing Manager](https://www.opentoworkremote.com/view/1509885?utm_source=github.com&ref=github.com&) | Americas | :spiral_calendar: ️2026-11-25 |
-|  :office:  Konecranes | [Product Delivery Manager - Remote, USA](https://www.opentoworkremote.com/view/1509876?utm_source=github.com&ref=github.com&) | Remote, UNITED STATES | :spiral_calendar: ️2026-11-25 |
-|  :office:  Securly13 | [Senior SDET (Python, Playwright, pytest)](https://www.opentoworkremote.com/view/1501421?utm_source=github.com&ref=github.com&) | Pune City, Maharashtra, India | :spiral_calendar: ️2026-11-26 |
-|  :office:  madebyone | [Growth and Marketing Lead - LATAM](https://www.opentoworkremote.com/view/1509705?utm_source=github.com&ref=github.com&) | Remote, Malta | :spiral_calendar: ️2026-11-25 |
-|  :office:  madebyone | [Growth and Marketing Lead - LATAM](https://www.opentoworkremote.com/view/1509706?utm_source=github.com&ref=github.com&) | Remote, Peru | :spiral_calendar: ️2026-11-25 |
-|  :office:  Telixus | [Cyclotron Engineer](https://www.opentoworkremote.com/view/1501520?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  Notion | [Head of Global Security Assurance](https://www.opentoworkremote.com/view/1510139?utm_source=github.com&ref=github.com&) | San Francisco, California | :spiral_calendar: ️2026-11-25 |
-|  :office:  Appier | [Digital Marketing Manager](https://www.opentoworkremote.com/view/1510512?utm_source=github.com&ref=github.com&) | Taipei, Taiwan | :spiral_calendar: ️2026-11-26 |
-|  :office:  Coupang | [[쿠팡] 시니어 통번역사 (한영 / 육휴대체)](https://www.opentoworkremote.com/view/1511313?utm_source=github.com&ref=github.com&) | Seoul, South Korea | :spiral_calendar: ️2026-11-26 |
-|  :office:  Discord | [Data Engineer](https://www.opentoworkremote.com/view/1509731?utm_source=github.com&ref=github.com&) | San Francisco Bay Area | :spiral_calendar: ️2026-11-26 |
-|  :office:  Halter | [Production Equipment Engineering Manager](https://www.opentoworkremote.com/view/1510365?utm_source=github.com&ref=github.com&) | Auckland | :spiral_calendar: ️2026-11-25 |
-|  :office:  Blue Stout | [Shopify Plus Developer (Remote - US Time Zones) (NO US CANDIDATES)](https://www.opentoworkremote.com/view/1509714?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  ClickUp | [Director, Demand Generation](https://www.opentoworkremote.com/view/1509891?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Airbnb | [Creative Lead, Design](https://www.opentoworkremote.com/view/1511132?utm_source=github.com&ref=github.com&) | San Francisco, CA | :spiral_calendar: ️2026-11-26 |
-|  :office:  Altruist | [Senior Back End Engineer, Data](https://www.opentoworkremote.com/view/1493823?utm_source=github.com&ref=github.com&) | Los Angeles, CA | :spiral_calendar: ️2026-11-26 |
-|  :office:  Altruist | [Senior Back End Engineer, Data](https://www.opentoworkremote.com/view/1493824?utm_source=github.com&ref=github.com&) | San Francisco, CA | :spiral_calendar: ️2026-11-26 |
-|  :office:  Cloudflare | [Business Development Representative - Korea](https://www.opentoworkremote.com/view/1503269?utm_source=github.com&ref=github.com&) | Hybrid | :spiral_calendar: ️2026-11-26 |
-|  :office:  Netskope | [Manager, Solutions Engineer (Healthcare)](https://www.opentoworkremote.com/view/1510027?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  HiringCafe | [Founding Full-stack / Product Engineer](https://www.opentoworkremote.com/view/1509676?utm_source=github.com&ref=github.com&) | Cupertino | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [Security and Compliance Internship - Summer 2027](https://www.opentoworkremote.com/view/1510074?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  OpenSesame | [Partnerships Internship - Summer 2027](https://www.opentoworkremote.com/view/1510069?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  OpenSesame | [Marketing Internship - Summer 2027](https://www.opentoworkremote.com/view/1510068?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  OpenSesame | [Legal Internship - Summer 2027](https://www.opentoworkremote.com/view/1510067?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  OpenSesame | [Customer Success Internship - Summer 2027](https://www.opentoworkremote.com/view/1510066?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-26 |
-|  :office:  John Snow Labs | [Healthcare Data Scientist (Remote, International](https://www.opentoworkremote.com/view/1509879?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  FIXD Automotive | [Account Executive - Remote](https://www.opentoworkremote.com/view/1509702?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [Accounting & Finance Internship - Summer 2027](https://www.opentoworkremote.com/view/1510065?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Job Mobz | [Recruiter (Remote, Contract)](https://www.opentoworkremote.com/view/1509880?utm_source=github.com&ref=github.com&) | Raleigh, NC | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [People Team Internship - Summer 2027](https://www.opentoworkremote.com/view/1510070?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [Product Internship - Summer 2027](https://www.opentoworkremote.com/view/1510071?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [Sales Internship - Summer 2027](https://www.opentoworkremote.com/view/1510072?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [Software Engineering Internship - Summer 2027](https://www.opentoworkremote.com/view/1510075?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenSesame | [Sales Operations Internship - Summer 2027](https://www.opentoworkremote.com/view/1510073?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Wizeline | [Senior AI Engineer (Barcelona-Spain)](https://www.opentoworkremote.com/view/1510910?utm_source=github.com&ref=github.com&) | Barcelona - Spain | :spiral_calendar: ️2026-11-25 |
-|  :office:  Travoom | [Principal Backend Architect – Rust & Distributed Systems](https://www.opentoworkremote.com/view/1510132?utm_source=github.com&ref=github.com&) | Austin, TX | :spiral_calendar: ️2026-11-25 |
-|  :office:  Coinbase | [Customer Support Specialist ll](https://www.opentoworkremote.com/view/1511290?utm_source=github.com&ref=github.com&) | Hyderabad, India | :spiral_calendar: ️2026-11-25 |
-|  :office:  BerlinRosen | [Account Coordinator, DigiTech](https://www.opentoworkremote.com/view/1510534?utm_source=github.com&ref=github.com&) | New York, N.Y. | :spiral_calendar: ️2026-11-25 |
-|  :office:  Altruist | [Senior Back End Engineer, Platform](https://www.opentoworkremote.com/view/1489289?utm_source=github.com&ref=github.com&) | San Francisco, CA | :spiral_calendar: ️2026-11-25 |
-|  :office:  Altruist | [Senior Back End Engineer, Platform](https://www.opentoworkremote.com/view/1489288?utm_source=github.com&ref=github.com&) | Los Angeles, CA | :spiral_calendar: ️2026-11-25 |
-|  :office:  Impiricus | [VP, Strategic Partnerships (Pharma / MarTech)](https://www.opentoworkremote.com/view/1498870?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cargomatic | [Port Dispatcher/Driver Manager ](https://www.opentoworkremote.com/view/1487038?utm_source=github.com&ref=github.com&) | Savannah, GA | :spiral_calendar: ️2026-11-25 |
-|  :office:  DriveWealth | [AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027](https://www.opentoworkremote.com/view/1511454?utm_source=github.com&ref=github.com&) | Office - Chicago; Office - NYC | :spiral_calendar: ️2026-11-25 |
-|  :office:  DriveWealth | [AI Consulting Associate Program (AI CAP) Engineering Intern, Summer 2027](https://www.opentoworkremote.com/view/1499327?utm_source=github.com&ref=github.com&) | Office - Chicago; Office - NYC | :spiral_calendar: ️2026-11-25 |
-|  :office:  DriveWealth | [AI Consulting Associate Program (AI CAP) Brokerage Intern, Summer 2027](https://www.opentoworkremote.com/view/1498713?utm_source=github.com&ref=github.com&) | Office - Chicago | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cosine | [Chief Deployment Officer / Head of Deployment](https://www.opentoworkremote.com/view/1511678?utm_source=github.com&ref=github.com&) | London Office | :spiral_calendar: ️2026-11-25 |
-|  :office:  Varicent | [Senior Manager, FP&A](https://www.opentoworkremote.com/view/1510903?utm_source=github.com&ref=github.com&) | Toronto, Ontario, Canada  | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Cyber Defense Operations Director](https://www.opentoworkremote.com/view/1509747?utm_source=github.com&ref=github.com&) | Montreal,Quebec,Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  BlackSky | [Sr SW Engineer, Ground & Control Services ](https://www.opentoworkremote.com/view/1511242?utm_source=github.com&ref=github.com&) | Seattle, WA; Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Vice President, Finance](https://www.opentoworkremote.com/view/1496885?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Patient Engagement Associate II](https://www.opentoworkremote.com/view/1497358?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Director, Business Development](https://www.opentoworkremote.com/view/1498865?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [In-Home Registered Nurse, Acute Care (Hybrid)](https://www.opentoworkremote.com/view/1498866?utm_source=github.com&ref=github.com&) | Memphis, Tennessee (Hybrid) | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Paramedic (Certified/Licensed)](https://www.opentoworkremote.com/view/1498867?utm_source=github.com&ref=github.com&) | Waco, Texas, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Paramedic (Certified/Licensed)](https://www.opentoworkremote.com/view/1498868?utm_source=github.com&ref=github.com&) | Austin, Texas, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Principal Security Engineer ](https://www.opentoworkremote.com/view/1503974?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Coding & Billing Specialist](https://www.opentoworkremote.com/view/1509820?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Manager, Software Engineering](https://www.opentoworkremote.com/view/1488718?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Paramedic (Licensed/Certified), Float](https://www.opentoworkremote.com/view/1492031?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Principal Software Engineer](https://www.opentoworkremote.com/view/1492033?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Imagine Pediatrics | [Vice President, Business Development](https://www.opentoworkremote.com/view/1496884?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Oklo | [People Operations Associate ](https://www.opentoworkremote.com/view/1510054?utm_source=github.com&ref=github.com&) | Remote, Eastern Time Zone | :spiral_calendar: ️2026-11-25 |
-|  :office:  Galileo | [Manager, Licensing and Credentialing](https://www.opentoworkremote.com/view/1509792?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Customer Success Manager (Enterprise) (Position located in Melbourne, Australia)](https://www.opentoworkremote.com/view/1486286?utm_source=github.com&ref=github.com&) | Melbourne, Victoria, Australia | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Account Manager (ENT/Strategic) (Remote) (Austin, Texas)](https://www.opentoworkremote.com/view/1492169?utm_source=github.com&ref=github.com&) | Austin, Texas | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)](https://www.opentoworkremote.com/view/1492170?utm_source=github.com&ref=github.com&) | Chicago, Illinois | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Customer Success Manager (Tech Touch & SMB)](https://www.opentoworkremote.com/view/1492177?utm_source=github.com&ref=github.com&) | Tokyo, Japan | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Customer Success Team Lead (Tech Touch) (Hybrid) (Fluent in English)](https://www.opentoworkremote.com/view/1492179?utm_source=github.com&ref=github.com&) | São Paulo, Brazil | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Cybersecurity Threat Researcher (Hybrid)](https://www.opentoworkremote.com/view/1492180?utm_source=github.com&ref=github.com&) | Arlington, Virginia | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Director Account Executives (ENT)](https://www.opentoworkremote.com/view/1508096?utm_source=github.com&ref=github.com&) | Clearwater, Florida | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [HR Business Partner (Remote)](https://www.opentoworkremote.com/view/1510723?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  KnowBe4 | [Multimedia Designer Summer Internship (Hybrid)](https://www.opentoworkremote.com/view/1510724?utm_source=github.com&ref=github.com&) | Clearwater, Florida | :spiral_calendar: ️2026-11-25 |
-|  :office:  Socket | [Account Executive, Japan](https://www.opentoworkremote.com/view/1509889?utm_source=github.com&ref=github.com&) | Japan | :spiral_calendar: ️2026-11-25 |
-|  :office:  Backblaze | [Sr. Manager, Software Engineering ](https://www.opentoworkremote.com/view/1506275?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  SpecterOps | [Strategic Partner Account Manager, East ](https://www.opentoworkremote.com/view/1510799?utm_source=github.com&ref=github.com&) | Remote, United States  | :spiral_calendar: ️2026-11-25 |
-|  :office:  Lithic | [Engineering Manager, Analytics](https://www.opentoworkremote.com/view/1509978?utm_source=github.com&ref=github.com&) | Remote, United States, Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  TuxCare | [Sales Engineer (LATAM, remote work)](https://www.opentoworkremote.com/view/1509707?utm_source=github.com&ref=github.com&) | Remote, Brazil | :spiral_calendar: ️2026-11-25 |
-|  :office:  TuxCare | [Sales Engineer (LATAM, remote work)](https://www.opentoworkremote.com/view/1509708?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  Mozilla | [Certificate Authority Program Steward ](https://www.opentoworkremote.com/view/1510015?utm_source=github.com&ref=github.com&) | Remote Spain | :spiral_calendar: ️2026-11-25 |
-|  :office:  Vanta | [Customer Success Manager, Upmarket - EMEA](https://www.opentoworkremote.com/view/1511170?utm_source=github.com&ref=github.com&) | London, UK | :spiral_calendar: ️2026-11-25 |
-|  :office:  Coder | [Senior Sales Development Representative (Australia)](https://www.opentoworkremote.com/view/1510153?utm_source=github.com&ref=github.com&) | Australia | :spiral_calendar: ️2026-11-25 |
-|  :office:  GuidePoint Security | [Account Executive (Rhode Island) ](https://www.opentoworkremote.com/view/1509810?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Lovable | [Security Engineer, Corporate](https://www.opentoworkremote.com/view/1511004?utm_source=github.com&ref=github.com&) | Stockholm | :spiral_calendar: ️2026-11-25 |
-|  :office:  Smart Apartment Data | [Collections Officer - Outbound Calls (Remote, LATAM)](https://www.opentoworkremote.com/view/1509710?utm_source=github.com&ref=github.com&) | Remote, Honduras | :spiral_calendar: ️2026-11-25 |
-|  :office:  Smart Apartment Data | [Collections Officer - Outbound Calls (Remote, LATAM)](https://www.opentoworkremote.com/view/1509711?utm_source=github.com&ref=github.com&) | Remote, Colombia | :spiral_calendar: ️2026-11-25 |
-|  :office:  Coinbase | [Concierge Specialist III](https://www.opentoworkremote.com/view/1511287?utm_source=github.com&ref=github.com&) | Remote - UK | :spiral_calendar: ️2026-11-25 |
-|  :office:  Digicert | [RAS Senior Product Manager](https://www.opentoworkremote.com/view/1511326?utm_source=github.com&ref=github.com&) | Sunnyvale, California | :spiral_calendar: ️2026-11-25 |
-|  :office:  Digicert | [Principal Software Engineer](https://www.opentoworkremote.com/view/1496760?utm_source=github.com&ref=github.com&) | US CA Sunnyvale | :spiral_calendar: ️2026-11-25 |
-|  :office:  Neo Group | [Head of Marketing - LATAM](https://www.opentoworkremote.com/view/1509709?utm_source=github.com&ref=github.com&) | Remote, Brazil | :spiral_calendar: ️2026-11-25 |
-|  :office:  Coinbase | [EDD Analyst III](https://www.opentoworkremote.com/view/1511292?utm_source=github.com&ref=github.com&) | Dublin, Ireland | :spiral_calendar: ️2026-11-25 |
-|  :office:  Postscript | [Lead Product Counsel (AI, Data & Privacy)](https://www.opentoworkremote.com/view/1510217?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Blue View Builder | [Structural Engineer](https://www.opentoworkremote.com/view/1509715?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  Billtrust | [Director of Revenue](https://www.opentoworkremote.com/view/1510537?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Collibra | [Senior Enterprise AI Account Executive — Deasy Labs](https://www.opentoworkremote.com/view/1503293?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  SumUp | [Android Engineer](https://www.opentoworkremote.com/view/1484103?utm_source=github.com&ref=github.com&) | São Paulo, São Paulo, Brazil | :spiral_calendar: ️2026-11-25 |
-|  :office:  LaunchDarkly | [GTM AI Engineer](https://www.opentoworkremote.com/view/1509968?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Sanity | [Staff Forward Deployed Engineer](https://www.opentoworkremote.com/view/1509895?utm_source=github.com&ref=github.com&) | Remote in the United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Brave | [Enterprise Business Development Manager, India](https://www.opentoworkremote.com/view/1476198?utm_source=github.com&ref=github.com&) | India | :spiral_calendar: ️2026-11-25 |
-|  :office:  Evolution Cloud Services | [Business Development Executive ](https://www.opentoworkremote.com/view/1509751?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Censys | [Channel Account Manager, West](https://www.opentoworkremote.com/view/1510575?utm_source=github.com&ref=github.com&) | Remote- West Coast | :spiral_calendar: ️2026-11-25 |
-|  :office:  Gympass | [Client Success Account Executive](https://www.opentoworkremote.com/view/1510698?utm_source=github.com&ref=github.com&) | US (NY - Hybrid) | :spiral_calendar: ️2026-11-25 |
-|  :office:  Pfm | [Clinical Project Manager / Senior Clinical Project Manager](https://www.opentoworkremote.com/view/1493041?utm_source=github.com&ref=github.com&) | Remote, Hungary | :spiral_calendar: ️2026-11-25 |
-|  :office:  Unbounce | [Security & Compliance Lead](https://www.opentoworkremote.com/view/1510886?utm_source=github.com&ref=github.com&) | Remote, Canada or US | :spiral_calendar: ️2026-11-25 |
-|  :office:  Duolingo | [Principal AI Research Engineer](https://www.opentoworkremote.com/view/1510624?utm_source=github.com&ref=github.com&) | New York, NY; Pittsburgh, PA | :spiral_calendar: ️2026-11-25 |
-|  :office:  BerlinRosen | [Account Director, Crisis Communications](https://www.opentoworkremote.com/view/1510535?utm_source=github.com&ref=github.com&) | New York, N.Y. | :spiral_calendar: ️2026-11-25 |
-|  :office:  Clutch | [Car Detailer](https://www.opentoworkremote.com/view/1510590?utm_source=github.com&ref=github.com&) | Etobicoke, Ontario, Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  ARHS | [Développeur Full Stack Angular / PHP (h/f)](https://www.opentoworkremote.com/view/1510130?utm_source=github.com&ref=github.com&) | Luxembourg, Luxembourg | :spiral_calendar: ️2026-11-25 |
-|  :office:  Instacart | [Ads Ops, Off Platform, Manager](https://www.opentoworkremote.com/view/1509950?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cosine | [Strategic Accounts Director](https://www.opentoworkremote.com/view/1511677?utm_source=github.com&ref=github.com&) | London Office | :spiral_calendar: ️2026-11-25 |
-|  :office:  Unbounce | [Support Coach, Tier I (CRM)](https://www.opentoworkremote.com/view/1510887?utm_source=github.com&ref=github.com&) | Remote, Canada or US | :spiral_calendar: ️2026-11-25 |
-|  :office:  Lifted | [Senior Manager, Demand Generation](https://www.opentoworkremote.com/view/1509973?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  Dropbox | [Backend Product Software Engineer](https://www.opentoworkremote.com/view/1511130?utm_source=github.com&ref=github.com&) | Remote - Mexico | :spiral_calendar: ️2026-11-25 |
-|  :office:  SecurityScorecard | [Staff Software Engineer, AI (Squad Lead)](https://www.opentoworkremote.com/view/1510269?utm_source=github.com&ref=github.com&) | Remote, Brazil, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  Lifted | [Senior Manager, Content & Brand](https://www.opentoworkremote.com/view/1509972?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  GeneDx | [Director, People Strategy](https://www.opentoworkremote.com/view/1509794?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  GoDaddy | [Manager, Data Centers](https://www.opentoworkremote.com/view/1491666?utm_source=github.com&ref=github.com&) | France | :spiral_calendar: ️2026-11-25 |
-|  :office:  SecurityScorecard | [Senior Collections Engineer, Threat Intelligence](https://www.opentoworkremote.com/view/1510268?utm_source=github.com&ref=github.com&) | Remote (CAN/LATAM) | :spiral_calendar: ️2026-11-25 |
-|  :office:  Weave | [Staff Software Engineer](https://www.opentoworkremote.com/view/1510922?utm_source=github.com&ref=github.com&) | San Francisco Bay Area, CA | :spiral_calendar: ️2026-11-25 |
-|  :office:  Enova | [Capital Markets Analyst (Hybrid)](https://www.opentoworkremote.com/view/1509745?utm_source=github.com&ref=github.com&) | Chicago, IL | :spiral_calendar: ️2026-11-25 |
-|  :office:  Homeward | [Business Development Representative](https://www.opentoworkremote.com/view/1499348?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  LogicGate | [Senior Marketing Ops & Analytics Manager - Bellevue, WA](https://www.opentoworkremote.com/view/1509982?utm_source=github.com&ref=github.com&) | Bellevue, WA | :spiral_calendar: ️2026-11-25 |
-|  :office:  Lithic | [Senior Compliance Analyst](https://www.opentoworkremote.com/view/1509979?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cordance | [Data Architect ](https://www.opentoworkremote.com/view/1510605?utm_source=github.com&ref=github.com&) | Pune, Maharashtra, India | :spiral_calendar: ️2026-11-25 |
-|  :office:  Devoted Studios | [Podcast Producer (Part-Time)](https://www.opentoworkremote.com/view/1509716?utm_source=github.com&ref=github.com&) | Remote, Argentina | :spiral_calendar: ️2026-11-25 |
-|  :office:  Litify | [Senior Product Manager, AI Call Intelligence](https://www.opentoworkremote.com/view/1492288?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Pinterest | [Compliance Specialist II](https://www.opentoworkremote.com/view/1511933?utm_source=github.com&ref=github.com&) | São Paulo, BR | :spiral_calendar: ️2026-11-25 |
-|  :office:  Salesloft | [Regional Vice President, Enterprise Account Management](https://www.opentoworkremote.com/view/1510464?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Esri | [Account Manager - AEC](https://www.opentoworkremote.com/view/1510631?utm_source=github.com&ref=github.com&) | San Antonio, TX | :spiral_calendar: ️2026-11-25 |
-|  :office:  Nextdoor | [Client Partner, Central ](https://www.opentoworkremote.com/view/1511956?utm_source=github.com&ref=github.com&) | US MN Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Nextdoor | [Client Partner, NY](https://www.opentoworkremote.com/view/1484284?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-11-25 |
-|  :office:  Honor | [ Senior Care Solutions Specialist ](https://www.opentoworkremote.com/view/1509815?utm_source=github.com&ref=github.com&) | Remote Position | :spiral_calendar: ️2026-11-25 |
-|  :office:  Clutch | [Inventory Photographer](https://www.opentoworkremote.com/view/1510593?utm_source=github.com&ref=github.com&) | Etobicoke, Ontario, Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  Future | [Registered Dietitian](https://www.opentoworkremote.com/view/1509791?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Virtru | [Data Warehouse & Analytics Architect](https://www.opentoworkremote.com/view/1483464?utm_source=github.com&ref=github.com&) | Washington, DC - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Virtru | [Senior Software Engineer](https://www.opentoworkremote.com/view/1489116?utm_source=github.com&ref=github.com&) | Washington, DC - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Virtru | [Technical Writer](https://www.opentoworkremote.com/view/1489118?utm_source=github.com&ref=github.com&) | Washington, DC - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Virtru | [Staff Site Reliability Engineer (SRE)](https://www.opentoworkremote.com/view/1499833?utm_source=github.com&ref=github.com&) | Washington, DC - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Workleap | [Staff Security Operations Specialist](https://www.opentoworkremote.com/view/1499846?utm_source=github.com&ref=github.com&) | Canada - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  AppDirect | [Account Executive, PartnerStack](https://www.opentoworkremote.com/view/1511142?utm_source=github.com&ref=github.com&) | Calgary, Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  Honor | [Care Solutions Consultant](https://www.opentoworkremote.com/view/1498846?utm_source=github.com&ref=github.com&) | Remote Position | :spiral_calendar: ️2026-11-25 |
-|  :office:  AlphaSights | [Associate, Client Service, Finnish Speaker, 2027](https://www.opentoworkremote.com/view/1510503?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-25 |
-|  :office:  HugeInc | [Senior Data Engineer](https://www.opentoworkremote.com/view/1497356?utm_source=github.com&ref=github.com&) | Colombia | :spiral_calendar: ️2026-11-25 |
-|  :office:  Enova | [Manager, Revenue Operations (Hybrid)](https://www.opentoworkremote.com/view/1510629?utm_source=github.com&ref=github.com&) | Denver, CO | :spiral_calendar: ️2026-11-25 |
-|  :office:  Datadog | [Certification Program Lead](https://www.opentoworkremote.com/view/1510612?utm_source=github.com&ref=github.com&) | New York, New York, USA | :spiral_calendar: ️2026-11-25 |
-|  :office:  PathAI | [Senior Product Quality & Regulatory Specialist](https://www.opentoworkremote.com/view/1510213?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  TripActions | [Account Executive  - Dutch speaking](https://www.opentoworkremote.com/view/1510873?utm_source=github.com&ref=github.com&) | Amsterdam, NL | :spiral_calendar: ️2026-11-25 |
-|  :office:  SpotMe | [Account Director (US - Remote)](https://www.opentoworkremote.com/view/1494283?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Twitch | [Head of Music, Twitch](https://www.opentoworkremote.com/view/1510884?utm_source=github.com&ref=github.com&) | Los Angeles, CA | :spiral_calendar: ️2026-11-25 |
-|  :office:  Ensono | [Facilities Specialist](https://www.opentoworkremote.com/view/1491330?utm_source=github.com&ref=github.com&) | Kings Mountain, NC | :spiral_calendar: ️2026-11-25 |
-|  :office:  Elite Technology | [Customer Account Manager](https://www.opentoworkremote.com/view/1509743?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Fictiv | [Director; Sales, Inventory & Operations Planning (SIOP) (Remote)](https://www.opentoworkremote.com/view/1509765?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Roblox | [Developer Engagement Team  (Contract)](https://www.opentoworkremote.com/view/1510253?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  EVB | [SAP Concur Specialist](https://www.opentoworkremote.com/view/1510349?utm_source=github.com&ref=github.com&) | Remote, OTHER | :spiral_calendar: ️2026-11-25 |
-|  :office:  Future | [Staff Backend Engineer ](https://www.opentoworkremote.com/view/1441526?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  Chainguard | [Cyber Defense Manager](https://www.opentoworkremote.com/view/1510577?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Fleetio | [Staff Product Manager, Parts](https://www.opentoworkremote.com/view/1509778?utm_source=github.com&ref=github.com&) | Remote - USA, CAN, MEX | :spiral_calendar: ️2026-11-25 |
-|  :office:  Trace3 | [Account Executive ](https://www.opentoworkremote.com/view/1496177?utm_source=github.com&ref=github.com&) | California | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Cinematics Director](https://www.opentoworkremote.com/view/1465459?utm_source=github.com&ref=github.com&) | BLANK,BLANK,Multiple Locations | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Director, Product Management (Discovery, Search, Personalization)](https://www.opentoworkremote.com/view/1485677?utm_source=github.com&ref=github.com&) | BLANK,BLANK,Multiple Locations | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Hard Surface Outsource Lead](https://www.opentoworkremote.com/view/1491341?utm_source=github.com&ref=github.com&) | BLANK,BLANK,Multiple Locations | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Influencer Marketing Director](https://www.opentoworkremote.com/view/1491343?utm_source=github.com&ref=github.com&) | BLANK,BLANK,Multiple Locations | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Director, Production (Licensed IP and Partner Titles - Fortnite Ecosystem)](https://www.opentoworkremote.com/view/1501100?utm_source=github.com&ref=github.com&) | London,England,United Kingdom | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Director, Production (Licensed IP and Partner Titles - Fortnite Ecosystem)](https://www.opentoworkremote.com/view/1501101?utm_source=github.com&ref=github.com&) | BLANK,BLANK,Multiple Locations | :spiral_calendar: ️2026-11-25 |
-|  :office:  Epic Games | [Gaming Threat Intelligence Analyst](https://www.opentoworkremote.com/view/1511487?utm_source=github.com&ref=github.com&) | BLANK,BLANK,Multiple Locations | :spiral_calendar: ️2026-11-25 |
-|  :office:  Rithum | [Director, Field Marketing](https://www.opentoworkremote.com/view/1510244?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Oyster | [Payroll Specialist (France)](https://www.opentoworkremote.com/view/1509892?utm_source=github.com&ref=github.com&) | EMEA | :spiral_calendar: ️2026-11-25 |
-|  :office:  TripActions | [Applied AI Engineering Lead](https://www.opentoworkremote.com/view/1510874?utm_source=github.com&ref=github.com&) | New York, NY | :spiral_calendar: ️2026-11-25 |
-|  :office:  SmarterDx | [Associate Manager, Events Marketing ](https://www.opentoworkremote.com/view/1510299?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Rithum | [Senior Strategic Account Executive (Accounts 1 billion+)](https://www.opentoworkremote.com/view/1510247?utm_source=github.com&ref=github.com&) | United Kingdom - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Mejuri | [Floor Lead (Retail) (Full-time)](https://www.opentoworkremote.com/view/1509995?utm_source=github.com&ref=github.com&) | 12 South, Nashville | :spiral_calendar: ️2026-11-25 |
-|  :office:  Preply | [IT Systems Engineer](https://www.opentoworkremote.com/view/1511660?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-25 |
-|  :office:  NMI | [Senior Product Owner ](https://www.opentoworkremote.com/view/1510044?utm_source=github.com&ref=github.com&) | Remote, UK | :spiral_calendar: ️2026-11-25 |
-|  :office:  Joya | [ Aide à domicile véhiculé H/F](https://www.opentoworkremote.com/view/1511125?utm_source=github.com&ref=github.com&) | Gardanne | :spiral_calendar: ️2026-11-25 |
-|  :office:  66degrees | [Enterprise Account Executive, West](https://www.opentoworkremote.com/view/1440322?utm_source=github.com&ref=github.com&) | San Francisco, US | :spiral_calendar: ️2026-11-25 |
-|  :office:  66degrees | [Benefits Specialist](https://www.opentoworkremote.com/view/1489869?utm_source=github.com&ref=github.com&) | Chicago, IL | :spiral_calendar: ️2026-11-25 |
-|  :office:  66degrees | [Enterprise Account Executive, East](https://www.opentoworkremote.com/view/1489870?utm_source=github.com&ref=github.com&) | Atlanta, GA | :spiral_calendar: ️2026-11-25 |
-|  :office:  66degrees | [Associate Delivery Consultant, Gradient Specialist](https://www.opentoworkremote.com/view/1493893?utm_source=github.com&ref=github.com&) | Chicago, IL | :spiral_calendar: ️2026-11-25 |
-|  :office:  66degrees | [Google Workspace Deployment Engineer, Contract](https://www.opentoworkremote.com/view/1511133?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Rithum | [Executive Assistant - C-suite](https://www.opentoworkremote.com/view/1510245?utm_source=github.com&ref=github.com&) | Dallas - Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  NMI | [Senior Staff Software Engineer](https://www.opentoworkremote.com/view/1510046?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  NMI | [Senior Staff Software Engineer](https://www.opentoworkremote.com/view/1510045?utm_source=github.com&ref=github.com&) | Remote, Canada  | :spiral_calendar: ️2026-11-25 |
-|  :office:  Zable | [Junior Legal Counsel](https://www.opentoworkremote.com/view/1511710?utm_source=github.com&ref=github.com&) | London | :spiral_calendar: ️2026-11-25 |
-|  :office:  Nearform | [Senior Data Engineer ](https://www.opentoworkremote.com/view/1510021?utm_source=github.com&ref=github.com&) | UK | :spiral_calendar: ️2026-11-25 |
-|  :office:  MongoDB | [2027 - Summer Software Engineer Intern, Dublin](https://www.opentoworkremote.com/view/1498814?utm_source=github.com&ref=github.com&) | Dublin | :spiral_calendar: ️2026-11-25 |
-|  :office:  MongoDB | [2027 - Finance Intern, San Francisco](https://www.opentoworkremote.com/view/1509799?utm_source=github.com&ref=github.com&) | San Francisco | :spiral_calendar: ️2026-11-25 |
-|  :office:  Riskified | [Account Executive - Emerging Products](https://www.opentoworkremote.com/view/1510243?utm_source=github.com&ref=github.com&) | Tel Aviv | :spiral_calendar: ️2026-11-25 |
-|  :office:  Launchpad Technologies | [Accountant](https://www.opentoworkremote.com/view/1500048?utm_source=github.com&ref=github.com&) | Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  Moniepoint | [Branch Experience Manager - PortHarcourt](https://www.opentoworkremote.com/view/1510011?utm_source=github.com&ref=github.com&) | Remote, Nigeria | :spiral_calendar: ️2026-11-25 |
-|  :office:  Evelyn Partners | [Paraplanner (remote)](https://www.opentoworkremote.com/view/1509624?utm_source=github.com&ref=github.com&) | n/a, United Kingdom | :spiral_calendar: ️2026-11-25 |
-|  :office:  Oddball | [Delivery Manager](https://www.opentoworkremote.com/view/1510052?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Fleetio | [Implementation Manager - Enterprise](https://www.opentoworkremote.com/view/1509777?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Oshi Health | [Senior Manager, Revenue Cycle Management](https://www.opentoworkremote.com/view/1510430?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  SpotMe | [Business Development Manager - Life Sciences](https://www.opentoworkremote.com/view/1482733?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  AppDirect | [Account Executive, PartnerStack](https://www.opentoworkremote.com/view/1511143?utm_source=github.com&ref=github.com&) | Toronto, Canada | :spiral_calendar: ️2026-11-25 |
-|  :office:  Oddball | [COBOL/CWF Business Rule SME](https://www.opentoworkremote.com/view/1510051?utm_source=github.com&ref=github.com&) | Remote, United States | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spire | [North America End User Technology Lead](https://www.opentoworkremote.com/view/1510804?utm_source=github.com&ref=github.com&) | Boulder, Colorado | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cloudflare | [Business Development Representative - Spanish Speaking](https://www.opentoworkremote.com/view/1511276?utm_source=github.com&ref=github.com&) | Hybrid | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cloudflare | [Business Development Representative - Spanish and Portuguese Speaking](https://www.opentoworkremote.com/view/1511275?utm_source=github.com&ref=github.com&) | Hybrid | :spiral_calendar: ️2026-11-25 |
-|  :office:  Cloudflare | [Business Development Representative - Spanish and Italian Speaking](https://www.opentoworkremote.com/view/1511274?utm_source=github.com&ref=github.com&) | Hybrid | :spiral_calendar: ️2026-11-25 |
-|  :office:  Innovecs | [Front End Developer](https://www.opentoworkremote.com/view/1509946?utm_source=github.com&ref=github.com&) | Ukraine, Europe, Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spektrum | [Cyber Security Detection Engineer & SOC Escalation Analyst](https://www.opentoworkremote.com/view/1494258?utm_source=github.com&ref=github.com&) | Mons, Belgium | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spektrum | [Cyber Security Officer / Section Head](https://www.opentoworkremote.com/view/1494259?utm_source=github.com&ref=github.com&) | Ramstein, Germany | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spektrum | [CIS Operations Technician](https://www.opentoworkremote.com/view/1499715?utm_source=github.com&ref=github.com&) | Izmir, Türkiye | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spektrum | [Configuration Manager](https://www.opentoworkremote.com/view/1499721?utm_source=github.com&ref=github.com&) | Izmir, Turkey | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spektrum | [Azure Data Engineer](https://www.opentoworkremote.com/view/1510800?utm_source=github.com&ref=github.com&) | Remote. :earth_americas: | :spiral_calendar: ️2026-11-25 |
-|  :office:  Spektrum | [Cyber Security Specialist](https://www.opentoworkremote.com/view/1510802?utm_source=github.com&ref=github.com&) | Izmir, Turkey | :spiral_calendar: ️2026-11-25 |
-|  :office:  Innovecs | [Senior Engineer, AI and Agents](https://www.opentoworkremote.com/view/1509947?utm_source=github.com&ref=github.com&) | Ukraine, Europe, Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenUp | [Business Development Representative DACH](https://www.opentoworkremote.com/view/1510077?utm_source=github.com&ref=github.com&) | Amsterdam | :spiral_calendar: ️2026-11-25 |
-|  :office:  Emplifi | [Account Manager - DACH](https://www.opentoworkremote.com/view/1509744?utm_source=github.com&ref=github.com&) | London / Munich / Prague | :spiral_calendar: ️2026-11-25 |
-|  :office:  Carwow | [Business Development Representative (m/w/d)](https://www.opentoworkremote.com/view/1510361?utm_source=github.com&ref=github.com&) | Munich | :spiral_calendar: ️2026-11-25 |
-|  :office:  OpenUp | [Business Development Representative BNLX](https://www.opentoworkremote.com/view/1510076?utm_source=github.com&ref=github.com&) | Amsterdam | :spiral_calendar: ️2026-11-25 |
-|  :office:  Innovecs | [Senior Engineer, Data and ML Platform](https://www.opentoworkremote.com/view/1509948?utm_source=github.com&ref=github.com&) | Ukraine, Europe, Remote | :spiral_calendar: ️2026-11-25 |
-|  :office:  Infuse | [Client Success Representative (Remote, Contract)](https://www.opentoworkremote.com/view/1509801?utm_source=github.com&ref=github.com&) | Serbia | :spiral_calendar: ️2026-11-25 |
-|  :office:  Infuse | [Client Success Representative (Remote, Contract)](https://www.opentoworkremote.com/view/1509800?utm_source=github.com&ref=github.com&) | Portugal | :spiral_calendar: ️2026-11-25 |
-|  :office:  Fleetio | [Associate Customer Support Specialist](https://www.opentoworkremote.com/view/1509776?utm_source=github.com&ref=github.com&) | Remote - USA, CAN | :spiral_calendar: ️2026-11-25 |
-|  :office:  OPSWAT | [Account Manager](https://www.opentoworkremote.com/view/1510764?utm_source=github.com&ref=github.com&) | São Paulo, Sao Paulo, Brazil | :spiral_calendar: ️2026-11-25 |
-|  :office:  Dept | [AEP Enterprise Architect](https://www.opentoworkremote.com/view/1489395?utm_source=github.com&ref=github.com&) | London; United Kingdom | :spiral_calendar: ️2026-11-25 |
-|  :office:  Dept | [Account Director (Experience & Engineering)](https://www.opentoworkremote.com/view/1510429?utm_source=github.com&ref=github.com&) | Copenhagen; Denmark | :spiral_calendar: ️2026-11-25 |
-|  :office:  Simpplr | [Architect/ Senior Architect-Backend ](https://www.opentoworkremote.com/view/1510277?utm_source=github.com&ref=github.com&) | Gurugram, India | :spiral_calendar: ️2026-11-25 |
-|  :office:  Fiskaly | [Head of Legal](https://www.opentoworkremote.com/view/1509771?utm_source=github.com&ref=github.com&) | Vienna, Vienna, Austria | :spiral_calendar: ️2026-11-25 |
-|  :office:  project44 | [Project Manager- Carrier Onboarding](https://www.opentoworkremote.com/view/1510219?utm_source=github.com&ref=github.com&) | Bengaluru, India | :spiral_calendar: ️2026-11-25 |
-|  :office:  OKX | [Community Manager ](https://www.opentoworkremote.com/view/1510059?utm_source=github.com&ref=github.com&) | Poland (Remote); Sliema, Malta | :spiral_calendar: ️2026-11-25 |
 
 ## 🌟 Star History
 
